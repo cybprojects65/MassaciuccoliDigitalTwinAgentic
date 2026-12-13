@@ -2,3 +2,5 @@
 /data_agent_runs/
 /embedding_cache.bin
 /risk_importance_agent_runs/
+/risk_variation_agent_runs/
+/scenario_rf_8b05859bb20ee8c56cd1b03ee50efb79199362c10d0894188d018e7b5123197d.bin

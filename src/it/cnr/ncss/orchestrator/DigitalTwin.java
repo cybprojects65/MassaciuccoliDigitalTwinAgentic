@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?";
+		String query = "What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

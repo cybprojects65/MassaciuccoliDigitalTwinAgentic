@@ -1,28 +1,29 @@
-Which environmental variables contribute most to ecosystem risk under changing climatic conditions?
-How does precipitation change affect ecosystem risk in the Massaciuccoli basin?
-Does precipitation directly determine ecosystem risk?
-Does biodiversity alone determine ecosystem risk?
-Does biodiversity directly determine ecosystem risk?
-Does temperature alone control ecosystem risk?
-Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?
-Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
-Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?
-How does biodiversity influence ecosystem risk in the Massaciuccoli basin?
-Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
-What factors drive ecosystem risk?
-What are the three environmental variables that most influence ecosystem risk?
-Which climate-related variable has the strongest impact on ecosystem risk?
-How does tree cover influence ecosystem risk?
-How does temperature affect ecosystem risk in the lake basin?
-How does evapotranspiration affect ecosystem risk?
-How does precipitation affect ecosystem risk?
-Which environmental variables should be prioritized to reduce ecosystem risk under climate change?
-Which variables are most important for ecosystem health?
-How does biodiversity affect ecosystem stability?
-How does tree cover affect ecosystem stability?
-How does biodiversity affect ecosystem resilience?
-Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?
 Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.
 Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation
 How could increasing temperature affect the Massaciuccoli lake ecosystem?
 How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?
+How does ecosystem risk change when grassland cover decreases by 50%?
+What is the ecosystem risk if tree cover increases by 70% across the basin?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?
+What is the ecosystem risk if evapotranspiration increases substantially?
+What is the ecosystem risk if evapotranspiration increases by 25%?
+What is the ecosystem risk if tree cover decreases substantially?
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+What happens to ecosystem risk when tree cover increases from 30% to 70%?
+What happens to ecosystem risk when evapotranspiration increases by 25%?
+How does ecosystem risk change when temperature increases by 1°C?
+How does ecosystem risk change when temperature increases by 2°C?
+How does ecosystem risk change when precipitation decreases by 10%?
+How does ecosystem risk change when precipitation decreases by 30%?
+How does ecosystem risk change when biodiversity decreases by 10%?
+How does ecosystem risk change when biodiversity decreases by 50%?
+How does ecosystem risk change when tree cover decreases by 20%?
+How does ecosystem risk change when tree cover increases by 20%?
+What is the ecosystem risk if biodiversity declines by 30%?
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover
+What is the ecosystem risk if temperature increases by 3°C but tree cover also increases significantly?
+What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?

@@ -22,10 +22,27 @@ import it.cnr.ncss.utils.StringUtilsDTO;
 import it.cnr.ncss.utils.UtilsDTO;
 
 public class RiskVariationTask extends AbstractTask {
+    private final RiskVariationAgent agent;
+    private final java.nio.file.Path traceDirectory;
+    private final ThreadLocal<RiskVariationAgent.Result> lastResult = new ThreadLocal<>();
+    public RiskVariationAgent.Result getLastResult() { return lastResult.get(); }
+    private ScenarioEngine loadScenario(String question) throws Exception {
+        java.nio.file.Path path = java.nio.file.Path.of(conf.getProperty("knowledge_base_data"));
+        ScenarioData data = ScenarioData.fromCsv(java.nio.file.Files.readAllBytes(path), path.getFileName().toString(),
+            conf.getProperty("longitude_column"), conf.getProperty("latitude_column"), conf.getProperty("risk_column"), conf.getProperty("high_risk_label"));
+        return new ScenarioEngine(data, new RandomForestScenarioModel(java.nio.file.Path.of(conf.getProperty("cache_folder"))), question);
+    }
+    RiskVariationTask(Llm ollama, RiskVariationAgent agent, java.nio.file.Path traces) throws Exception {
+        super(ollama); this.agent = agent; this.traceDirectory = traces;
+    }
+
 
 	public RiskVariationTask(Llm ollama) throws Exception {
 		super(ollama);
 		answerFile = conf.getProperty("risk_variation_answer");
+        agent = new RiskVariationAgent((prompt, schema) -> ollama.sendStructured(prompt, schema, 192),
+            prompt -> ollama.sendBoundedText(prompt, 1536), this::loadScenario, 16);
+        traceDirectory = java.nio.file.Path.of(conf.getProperty("cache_folder"), "risk_variation_agent_runs");
 	}
 
 	public String information_extraction_json;
@@ -33,7 +50,9 @@ public class RiskVariationTask extends AbstractTask {
 	SimplifiedSimulationResultReport simpleReport;
 	private String raw;
 
-	public SimplifiedSimulationResultReport projectRiskVariation(SimulationScenario simulation) throws Exception{
+	/** Legacy compatibility for RiskComparisonTask only. Its comparison workflow is not migrated by this patch. */
+    @Deprecated
+    public SimplifiedSimulationResultReport projectRiskVariation(SimulationScenario simulation) throws Exception{
 
 		String risk_column = conf.getProperty("risk_column");
 
@@ -173,56 +192,38 @@ public class RiskVariationTask extends AbstractTask {
 		return simpleReport;
 	}
 	
-	@Override
-	public String handle(String question) throws Exception {
-
-		System.out.println("[RISK VARIATION] informationRetrieval through LLM");
-
-		information_extraction_json = llm.sendRequestWithJsonOutputString(question,
-				this.conf.getProperty("risk_variation_extraction_prompt"));
-		ObjectMapper mapper = new ObjectMapper();
-		SimulationScenario simulation = (SimulationScenario) mapper.readValue(information_extraction_json,
-				SimulationScenario.class);
-		
-		simpleReport = projectRiskVariation(simulation);
-
-		String answer = generateAnswer(question);
-		return answer;
-
-	}
-
-	@Override
-	public String generateAnswer(String query) {
-
-		System.out.println("\n[RISK VARIATION] ANSWER QUERY START");
-
-		try {
-			raw = "";
-			if (simpleReport == null) {
-				raw = "";
-				return raw;
-			} else {
-
-				raw = "";
-				raw += formatInterpretationSummary(simpleReport);
-
-				System.out.println("\n[RISK VARIATION] RAW ANSWER: \n" + raw);
-
-				System.out.println("\n[RISK VARIATION] ANSWER QUERY END");
-
-				String answer = super.generateAnswer(query);
-
-				answer += "\n\n**Technical details**\n\n" + raw;
-
-				return answer.trim();
-
-			}
-		} catch (Exception e) {
-			System.out.println("[RISK VARIATION ERROR] " + e.getMessage());
-			return "An error occurred while generating the answer for risk variation request.";
-		}
-
-	}
+    /** Main user-request path: model-directed scenario tools, not the legacy extraction prompt. */
+    @Override public String handle(String question) throws Exception {
+        lastResult.remove(); RiskVariationAgent.Result result = agent.run(question); lastResult.set(result);
+        java.nio.file.Files.createDirectories(traceDirectory);
+        java.nio.file.Path target = traceDirectory.resolve(result.requestId() + ".json");
+        java.nio.file.Path temporary = traceDirectory.resolve(result.requestId() + ".tmp");
+        java.nio.file.Files.writeString(temporary, DataAgent.json(result.trace()), java.nio.charset.StandardCharsets.UTF_8);
+        try { java.nio.file.Files.move(temporary, target, java.nio.file.StandardCopyOption.ATOMIC_MOVE, java.nio.file.StandardCopyOption.REPLACE_EXISTING); }
+        catch (java.nio.file.AtomicMoveNotSupportedException ex) { java.nio.file.Files.move(temporary, target, java.nio.file.StandardCopyOption.REPLACE_EXISTING); }
+        System.out.println("[RISK-VARIATION-AGENT] status=" + result.status() + " trace=" + target);
+        return result.answer();
+    }
+    @Override public String generateAnswer(String question) {
+        try { return handle(question); }
+        catch (Exception ex) { return "The risk-variation request could not be completed or its execution trace saved."; }
+    }
+    public static void main(String[] args) throws Exception {
+        RiskVariationTask task = new RiskVariationTask(new Llm());
+        if (args.length == 2 && args[0].equals("--batch")) {
+            List<java.util.Map<String,Object>> results = new ArrayList<>();
+            for (String line : java.nio.file.Files.readAllLines(java.nio.file.Path.of(args[1]))) {
+                String question = line.strip(); if (question.isEmpty()) continue;
+                String answer = task.handle(question); RiskVariationAgent.Result result = task.getLastResult();
+                results.add(java.util.Map.of("question", question, "answer", answer, "status", result.status(), "request_id", result.requestId()));
+                System.out.println("QUESTION: " + question + "\nANSWER: " + answer);
+            }
+            java.nio.file.Path folder = task.traceDirectory.resolveSibling("risk_variation_agent_batches"); java.nio.file.Files.createDirectories(folder);
+            java.nio.file.Path report = folder.resolve(UUID.randomUUID() + ".json");
+            java.nio.file.Files.writeString(report, DataAgent.json(results));
+            System.out.println("[RISK-VARIATION-AGENT] Batch report: " + report);
+        } else System.out.println(task.handle(args.length == 0 ? "What is the ecosystem risk if tree cover increases by 70% across the basin?" : String.join(" ", args)));
+    }
 
 	public static String formatInterpretationSummary(SimplifiedSimulationResultReport simpleReport) {
 

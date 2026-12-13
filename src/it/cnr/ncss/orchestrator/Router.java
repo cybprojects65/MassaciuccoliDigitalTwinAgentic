@@ -51,11 +51,11 @@ public class Router {
               Which environmental pressures are most relevant for ecosystem risk?
               Which environmental conditions are associated with lower ecosystem risk?
               Which environmental variables contribute most to ecosystem risk?
-            RISK_VARIATION: Estimate risk under ONE QUANTIFIED hypothetical scenario with explicit
-              numerical changes and units. One scenario can change one or several variables.
-              Unquantified qualitative assessments belong to RISK_IMPORTANCE. A request explicitly
-              requiring a numerical simulation but omitting needed parameters may require clarification.
-              Missing magnitudes do not make a single scenario a comparison.
+           RISK_VARIATION: Estimate risk under ONE hypothetical scenario. One scenario can change
+              one or several variables. Explicit "What is the ecosystem risk if ...", "What happens to
+              ecosystem risk when ...", and "Assess ecosystem risk under a scenario ..." requests belong
+              here, including when a magnitude is missing or says substantially/significantly.
+              Quantified requests are simulated; missing magnitudes require clarification in this task.
             RISK_COMPARISON: Compare TWO OR MORE scenarios, pressures or interventions for risk.
               Several simultaneous changes within one scenario belong to RISK_VARIATION.
             ENM: Species-specific habitat suitability, habitat drivers, fragmentation, connectivity,
