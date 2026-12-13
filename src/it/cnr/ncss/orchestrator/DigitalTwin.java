@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "What factors drive changes in vegetation productivity?";
+		String query = "Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

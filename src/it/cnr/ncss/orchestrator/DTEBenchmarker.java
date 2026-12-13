@@ -16,7 +16,7 @@ import java.util.List;
 	        );
 
 	        Path benchmarkResults = Paths.get(
-	            "C:\\Users\\ashto\\eclipse-workspace\\DigitalTwinAgentic\\question_batch_processing\\Agentic_data_QA.csv"
+	            "C:\\Users\\ashto\\eclipse-workspace\\DigitalTwinAgentic\\question_batch_processing\\Agentic_QA.csv"
 	        );
 
 	        List<String> queries = Files.readAllLines(
