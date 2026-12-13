@@ -1,0 +1,7 @@
+Which environmental variables are available in the dataset?
+Which environmental variables are explicitly included in the dataset?
+Which environmental stressors are explicitly measured in the dataset?
+Which variables in the dataset capture the main ecological dynamics of the basin?
+Which aspects of ecosystem functioning are represented in the dataset?
+Which ecological variables are represented in the dataset?
+Which ecological variables are available in the dataset for ecosystem assessment?
