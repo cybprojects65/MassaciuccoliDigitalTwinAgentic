@@ -129,7 +129,10 @@ public class DigitalTwin {
 		// of ecosystem resilience.";
 		//String query = "Which variables in the dataset capture the main ecological dynamics of the basin?";
 		 //String query = "How does biodiversity affect ecosystem stability?";
-		String query = "Which environmental variables are available in the dataset?";
+		
+		//FAULTY QUERIES:
+		
+		String query = "What factors drive changes in vegetation productivity?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

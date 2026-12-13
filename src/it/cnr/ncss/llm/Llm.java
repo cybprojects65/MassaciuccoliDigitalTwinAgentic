@@ -133,6 +133,14 @@ public class Llm {
         return sendInternal(query, schema, outputTokens);
     }
 
+    /** Bounded plain-text reporting, separate from small JSON tool decisions. */
+    public String sendBoundedText(String query, int outputTokens) throws Exception {
+        if (outputTokens < 1 || outputTokens > 4096) {
+            throw new IllegalArgumentException("Invalid text generation limits");
+        }
+        return sendInternal(query, null, outputTokens);
+    }
+
     private String sendInternal(String query, Object schema, Integer outputTokens) throws Exception {
 
 		System.out.println("[OLLAMA] model: " + modelInUse.name);
@@ -153,8 +161,8 @@ public class Llm {
 		req.options.put("top_p", Double.parseDouble(config.getProperty("top_p")));
 		req.options.put("seed", 42);
 		req.think = false;
-        if (schema != null) {
-            req.format = schema;
+        if (schema != null) req.format = schema;
+        if (outputTokens != null) {
             req.options.put("num_predict", outputTokens);
             req.options.put("temperature", 0.0);
             req.options.put("repeat_penalty", 1.1);
@@ -179,7 +187,7 @@ public class Llm {
 		System.out.println("[LLM] sending query");
 		long t0 = System.currentTimeMillis();
 
-		if (schema != null) {
+		if (outputTokens != null) {
             request = HttpRequest.newBuilder().uri(URI.create(llm_url))
                     .timeout(java.time.Duration.ofSeconds(60))
                     .header("Content-Type", "application/json")
@@ -191,13 +199,14 @@ public class Llm {
 		System.out.println("[LLM] answer generated in " + (t1 - t0) + "ms");
 
 		String jsonResponse = response.body();
-        if (schema != null && (response.statusCode() < 200 || response.statusCode() >= 300)) {
+        if (outputTokens != null && (response.statusCode() < 200 || response.statusCode() >= 300)) {
             throw new IllegalStateException("Structured LLM request returned HTTP " + response.statusCode());
         }
 		OllamaResponse responseObj = parseOllamaResponse(jsonResponse);
-        if (schema != null && (!responseObj.done || "length".equals(responseObj.done_reason)
+        if (outputTokens != null && (!responseObj.done || "length".equals(responseObj.done_reason)
                 || responseObj.response == null || responseObj.response.isBlank())) {
-            throw new IllegalStateException("Structured LLM response was incomplete or empty");
+            System.out.println("[LLM-BOUNDED-REJECTED] " + jsonResponse);
+            throw new IllegalStateException("Bounded LLM response was incomplete or empty");
         }
 
 		if (response.statusCode() < 200 || response.statusCode() >= 300) {

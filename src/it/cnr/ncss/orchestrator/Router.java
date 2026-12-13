@@ -41,6 +41,8 @@ public class Router {
             DATA: Dataset inventory, available variables, current measurements, descriptive overview.
             CORRELATION: Associations between measured variables, biodiversity or productivity;
               questions about their relationships, including whether association establishes causation.
+              also queries about what factors drive changes in specific variables different from ecosystem risk, 
+              e.g., What factors drive changes in vegetation productivity?
             RISK_IMPORTANCE: Drivers, explanations or rankings for existing ecosystem risk,
               health, stability or resilience; no proposed scenario is being simulated.
             RISK_VARIATION: Estimate risk under ONE hypothetical scenario. That scenario can change

@@ -1,123 +1,75 @@
 package it.cnr.ncss.detectors.tasks;
 
-import java.io.File;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
-import java.util.List;
+import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
+import java.time.Instant;
 
 import it.cnr.ncss.llm.Llm;
 import it.cnr.ncss.utils.LiveUpdateFile;
-import it.cnr.ncss.utils.StringUtilsDTO;
-import it.cnr.ncss.utils.UtilsDTO;
 
+/** An agentic DATA task: the LLM chooses data tools and decides when to finish. */
 public class DataTask extends AbstractTask {
+    private final DataAgent agent;
+    private final Path traceDirectory;
+    private final ThreadLocal<DataAgent.Result> lastResult = new ThreadLocal<>();
 
-	public StringBuffer availableData;
-	public StringBuffer compliantData;
+    public DataTask(Llm ollama) throws Exception {
+        super(ollama);
+        answerFile = conf.getProperty("data_answer"); // Retain the existing task interface/configuration.
+        agent = new DataAgent((prompt, schema) -> ollama.sendStructured(prompt, schema, 128),
+                prompt -> ollama.sendBoundedText(prompt, 1536), DataTask::loadLiveSnapshot, 8);
+        traceDirectory = Path.of("cache", "data_agent_runs");
+    }
 
-	public DataTask(Llm ollama) throws Exception {
-		super(ollama);
-		answerFile = conf.getProperty("data_answer");
-	}
+    // Test seam: the controller and CSV/statistics code remain real; only I/O/models are replaced.
+    DataTask(Llm ollama, DataAgent agent, Path traceDirectory) throws Exception {
+        super(ollama);
+        this.agent = agent;
+        this.traceDirectory = traceDirectory;
+    }
 
-	@Override
-	public String handle(String question) throws Exception {
+    private static DataTable loadLiveSnapshot() throws Exception {
+        // LiveUpdateFile writes a shared cache file. Capture bytes while holding the same
+        // lock for every DATA request, then analyze this immutable snapshot throughout.
+        synchronized (LiveUpdateFile.class) {
+            Path path = new LiveUpdateFile().getLiveData().toPath();
+            return DataTable.fromCsv(Files.readAllBytes(path), path.getFileName().toString(), Instant.now());
+        }
+    }
 
-		System.out.println("[DATA] getting the data from remote url");
-		// download the remote file
-		LiveUpdateFile liveFile = new LiveUpdateFile();
-		File liveData = liveFile.getLiveData();
+    public DataAgent.Result getLastResult() { return lastResult.get(); }
 
-		// get the header
-		List<String> lines = Files.readAllLines(liveData.toPath());
-		String header = lines.get(0);
-		String headers[] = header.split(",");
+    @Override public String handle(String question) throws Exception {
+        lastResult.remove();
+        DataAgent.Result result = agent.run(question);
+        lastResult.set(result);
+        Files.createDirectories(traceDirectory);
+        Path target = traceDirectory.resolve(result.requestId() + ".json");
+        Path temporary = traceDirectory.resolve(result.requestId() + ".tmp");
+        Files.writeString(temporary, DataAgent.json(result.trace()), StandardCharsets.UTF_8);
+        try {
+            Files.move(temporary, target, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
+        } catch (AtomicMoveNotSupportedException ex) {
+            Files.move(temporary, target, StandardCopyOption.REPLACE_EXISTING);
+        }
+        System.out.println("[DATA-AGENT] status=" + result.status() + " trace=" + target);
+        return result.answer();
+    }
 
-		List<String> target_variables = llm.normalizeFeatureNameSetToReference(question, headers);
-		int num_var = headers.length;
+    /** Run only the DATA agent, without router selection or outer context generation. */
+    public static void main(String[] args) throws Exception {
+        String question = args.length == 0 ? "Which environmental variables are available in the dataset?"
+                : String.join(" ", args);
+        DataTask task = new DataTask(new Llm());
+        System.out.println(task.handle(question));
+        System.out.println("[DATA-AGENT] Final status: " + task.getLastResult().status());
+    }
 
-		System.out.println("[DATA] Nvars in the live data: " + num_var + "; Vars compliant with the query ("
-				+ target_variables.size() + "): " + target_variables);
-
-		compliantData = new StringBuffer();
-
-		for (String target_variable : target_variables) {
-			int i = 0;
-			for (String head : headers) {
-				if (target_variable.equals(head)) {
-					double average = UtilsDTO.averageColumn(lines, i);
-					compliantData.append(head + ": " + UtilsDTO.formatNumber(average) + "\n");
-					break;
-				}
-				i++;
-			}
-
-		}
-
-		availableData = new StringBuffer();
-		int i = 0;
-		for (String head : headers) {
-			double average = UtilsDTO.averageColumn(lines, i);
-			availableData.append(head + ": " + UtilsDTO.formatNumber(average) + "\n");
-			i++;
-		}
-
-		String answer = generateAnswer(question);
-		return answer;
-	}
-
-	@Override
-	public String generateAnswer(String query) {
-
-		System.out.println("\n[DATA] ANSWER QUERY START");
-
-		try {
-			String raw = "";
-
-			if (compliantData.length() > 0) {
-
-				raw = "Here are the current average data that most comply to the request:\n";
-				raw += compliantData + "\n";
-				raw += "Additionally, the overall variables and related averages currently available are the following:\n";
-			} else {
-				raw = "The overall variables and related averages currently available are the following:\n";
-			}
-
-			raw += availableData + "\n";
-
-			if (raw == null || raw.isBlank() || raw.contains("Interpretation not available")) {
-				return "Please, reformulate the question";
-			}
-
-			System.out.println("\n[DATA] ANSWER QUERY END");
-
-			return raw.trim();
-
-		} catch (Exception e) {
-			System.out.println("[DATA ERROR] " + e.getMessage());
-			return "An error occurred while generating the answer for data request.";
-		}
-
-	}
-
-	@Override
-	public String buildPrompt(String query, List<String> docs, String promptFile) throws Exception {
-
-		String context = "";
-		if (docs != null) {
-			context = String.join("\n\n", docs.stream().toList());
-		}
-
-		String promptText = StringUtilsDTO.getText(new File(answerFile));
-
-		promptText = promptText.replace("{{AVAILABLE_DATA}}", availableData);
-		promptText = promptText.replace("{{USER_REQUEST}}", query);
-		promptText = promptText.replace("CONTEXTUAL_INFORMATION", context);
-
-		String prompt = """
-				%s
-				""".formatted(promptText);
-
-		System.out.println("[DATA] prompt:\n" + prompt);
-		return prompt;
-	}
+    @Override public String generateAnswer(String question) {
+        try { return handle(question); }
+        catch (Exception ex) { return "The data request could not be completed or its execution trace saved."; }
+    }
 }
