@@ -1,0 +1,14 @@
+I'm the Massaciuccoli Lake Digital Twin. You can ask for information on the ecosystem, such as:
+• Which environmental variables are most influential in increasing ecosystem risk?
+• What factors drive biodiversity loss in the lake system?
+• How does temperature affect precipitation in the lake basin?
+• What happens to ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+• Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%
+• Which scenario is worse: temperature +3°C or precipitation −20%?
+• Compare two scenarios: one with increased tree cover (70%) and one with reduced biodiversity (−30%)
+• Retrieve the latest average temperature change data
+• Show the latest environmental conditions
+
+Ask for stored values to retrieve data, associations to explore relationships, predictor contributions to explain risk, one hypothetical scenario to predict risk, or two explicit scenarios to compare risk. For habitat suitability, specify the species of interest.
+
+I will answer concisely, as if I were a scientist.

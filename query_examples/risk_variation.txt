@@ -1,0 +1,413 @@
+Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation.
+Assess ecosystem risk under a scenario with increased evapotranspiration, reduced grassland cover and lower species richness.
+Assess ecosystem risk under a scenario with higher temperature, reduced tree cover and declining vegetation productivity.
+Assess ecosystem risk under a scenario with increased land imperviousness, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced grassland presence, lower tree-cover density and increased temperature.
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover.
+Assess ecosystem risk under a scenario with reduced precipitation and increased evapotranspiration.
+Assess ecosystem risk under a scenario with lower biodiversity and reduced vegetation productivity.
+Assess ecosystem risk under a scenario with increasing land-use pressure and declining tree cover.
+Assess ecosystem risk under a scenario with warmer conditions, drier climate and reduced habitat cover.
+Assess ecosystem risk under a scenario with increased evapotranspiration and lower grassland cover.
+Assess ecosystem risk under a scenario with reduced tree cover and increased impervious surface.
+Assess ecosystem risk under a scenario with lower species richness and declining grassland presence.
+Assess ecosystem risk under a scenario with higher temperature and lower precipitation.
+Assess ecosystem risk under a scenario with reduced vegetation productivity and decreased precipitation.
+Assess ecosystem risk under a scenario with recent tree-cover loss and increasing evapotranspiration.
+Assess ecosystem risk under a scenario with recent grassland loss and higher temperature.
+Assess ecosystem risk under a scenario with artificial land-cover expansion and reduced biodiversity.
+Assess ecosystem risk under a scenario with lower tree-cover density and reduced precipitation.
+How does ecosystem risk change when grassland cover decreases by 10%?
+How does ecosystem risk change when grassland cover decreases by 20%?
+How does ecosystem risk change when grassland cover decreases by 30%?
+How does ecosystem risk change when grassland cover decreases by 40%?
+How does ecosystem risk change when grassland cover decreases by 50%?
+How does ecosystem risk change when grassland cover decreases by 60%?
+How does ecosystem risk change when grassland cover increases by 20%?
+How does ecosystem risk change when grassland cover increases by 50%?
+How does ecosystem risk change when tree cover decreases by 10%?
+How does ecosystem risk change when tree cover decreases by 20%?
+How does ecosystem risk change when tree cover decreases by 30%?
+How does ecosystem risk change when tree cover decreases by 40%?
+How does ecosystem risk change when tree cover decreases by 50%?
+How does ecosystem risk change when tree cover increases by 20%?
+How does ecosystem risk change when tree cover increases by 40%?
+How does ecosystem risk change when tree cover increases by 70%?
+How does ecosystem risk change when biodiversity decreases by 10%?
+How does ecosystem risk change when biodiversity decreases by 20%?
+How does ecosystem risk change when biodiversity decreases by 30%?
+How does ecosystem risk change when biodiversity decreases by 50%?
+How does ecosystem risk change when biodiversity decreases by 60%?
+How does ecosystem risk change when biodiversity increases by 10%?
+How does ecosystem risk change when biodiversity increases by 25%?
+How does ecosystem risk change when precipitation decreases by 10%?
+How does ecosystem risk change when precipitation decreases by 20%?
+How does ecosystem risk change when precipitation decreases by 30%?
+How does ecosystem risk change when precipitation decreases by 50%?
+How does ecosystem risk change when precipitation increases by 10%?
+How does ecosystem risk change when precipitation increases by 25%?
+How does ecosystem risk change when evapotranspiration increases by 10%?
+How does ecosystem risk change when evapotranspiration increases by 20%?
+How does ecosystem risk change when evapotranspiration increases by 25%?
+How does ecosystem risk change when evapotranspiration increases by 50%?
+How does ecosystem risk change when evapotranspiration decreases by 15%?
+How does ecosystem risk change when land imperviousness increases by 10%?
+How does ecosystem risk change when land imperviousness increases by 25%?
+How does ecosystem risk change when land imperviousness increases by 35%?
+How does ecosystem risk change when vegetation productivity decreases by 20%?
+How does ecosystem risk change when vegetation productivity increases by 20%?
+How does ecosystem risk change when vegetation productivity decreases by 25%?
+How does ecosystem risk change when vegetation productivity increases by 25%?
+What is the ecosystem risk if temperature increases by 1°C and precipitation decreases by 10%?
+What is the ecosystem risk if temperature increases by 2°C and precipitation decreases by 10%?
+What is the ecosystem risk if temperature increases by 2°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 30%?
+What is the ecosystem risk if temperature increases by 4°C and precipitation decreases by 40%?
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?
+What is the ecosystem risk if temperature decreases by 2°C but precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 2°C but tree cover also increases significantly?
+What is the ecosystem risk if temperature increases by 3°C but grassland cover also expands?
+What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?
+What is the ecosystem risk if temperature increases by 3°C, evapotranspiration increases by 25%, and precipitation decreases by 20%?
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?
+What is the ecosystem risk if tree cover declines by 30% and land imperviousness increases by 20%?
+What is the ecosystem risk if species richness declines by 40% and temperature increases by 2°C?
+What is the ecosystem risk if precipitation decreases by 30% while grassland cover increases?
+What is the ecosystem risk if evapotranspiration rises and biodiversity remains stable?
+What is the ecosystem risk if tree cover declines but vegetation productivity increases?
+What is the ecosystem risk if land imperviousness increases while precipitation decreases?
+What is the ecosystem risk if grassland presence decreases while tree cover increases?
+Can you assess ecosystem risk if climatic stress increases but habitat cover improves?
+Can you assess ecosystem risk if habitat degradation worsens but biodiversity remains stable?
+Can you assess ecosystem risk if biodiversity improves but evapotranspiration increases?
+Can you assess ecosystem risk if tree cover declines while grassland cover expands?
+Can you assess ecosystem risk if grassland cover declines while precipitation remains stable?
+Can you assess ecosystem risk if precipitation declines while temperature remains stable?
+Can you assess ecosystem risk if temperature rises while precipitation remains stable?
+Can you assess ecosystem risk if land imperviousness increases by 15%?
+Can you assess ecosystem risk if land imperviousness increases by 35%?
+Can you assess ecosystem risk if vegetation productivity decreases by 25%?
+Can you assess ecosystem risk if vegetation productivity increases by 25%?
+Can you assess ecosystem risk if species richness increases by 20%?
+Can you assess ecosystem risk if species richness decreases by 40%?
+Can you assess ecosystem risk if grassland cover increases by 30%?
+Can you assess ecosystem risk if grassland cover decreases by 30%?
+How would a drier climate scenario influence ecosystem risk in the Massaciuccoli basin?
+How would a warmer climate scenario influence ecosystem risk in the Massaciuccoli basin?
+How would increasing land imperviousness affect ecosystem risk?
+How would decreasing land imperviousness affect ecosystem risk?
+How would loss of grassland presence affect the high-risk prediction?
+How would an increase in tree-cover density affect the ecosystem-risk assessment?
+How would a reduction in species richness affect ecosystem risk?
+How would stronger evapotranspiration anomalies affect the basin?
+How would recent land-use change affect ecosystem risk?
+How would recent tree-cover-density change affect ecosystem risk?
+How would recent grassland-presence change affect ecosystem risk?
+How would combined biodiversity loss and climate drying affect ecosystem risk?
+How would increased temperature and increased evapotranspiration affect ecosystem risk?
+How would decreased precipitation and decreased tree cover affect ecosystem risk?
+How would higher grassland presence influence predicted ecosystem risk?
+How would lower tree-cover density influence predicted ecosystem risk?
+How would more artificial land-use conditions influence ecosystem risk?
+How would more natural land-cover conditions influence ecosystem risk?
+How would declining vegetation productivity influence ecosystem risk?
+How would increasing vegetation productivity influence ecosystem risk?
+Assess ecosystem risk under a scenario with 20% less precipitation and 30% less tree cover.
+Assess ecosystem risk under a scenario with 3°C warming and 40% lower biodiversity.
+Assess ecosystem risk under a scenario with 25% higher evapotranspiration and reduced grassland presence.
+Assess ecosystem risk under a scenario with 50% lower species richness and increased land imperviousness.
+Assess ecosystem risk under a scenario with increased temperature, higher evapotranspiration, reduced precipitation and lower habitat cover.
+Assess ecosystem risk under a scenario with reduced tree-cover density and lower vegetation productivity.
+Assess ecosystem risk under a scenario with increased grassland cover and reduced precipitation.
+Assess ecosystem risk under a scenario with lower grassland presence and increased evapotranspiration.
+Assess ecosystem risk under a scenario with recent land-cover change and reduced biodiversity.
+Assess ecosystem risk under a scenario with increasing artificial surfaces and declining habitat quality.
+Assess ecosystem risk under a scenario with higher tree cover and lower precipitation.
+Assess ecosystem risk under a scenario with lower tree cover and higher precipitation.
+Assess ecosystem risk under a scenario with increasing species richness and reduced evapotranspiration.
+Assess ecosystem risk under a scenario with reduced species richness and higher evapotranspiration.
+Assess ecosystem risk under a scenario with stable temperature but strong precipitation decline.
+Assess ecosystem risk under a scenario with stable precipitation but strong temperature increase.
+Assess ecosystem risk under a scenario with grassland loss, tree-cover loss and biodiversity decline.
+Assess ecosystem risk under a scenario with grassland gain, tree-cover gain and biodiversity recovery.
+Assess ecosystem risk under a scenario with increased climatic stress and improved habitat cover.
+Assess ecosystem risk under a scenario with reduced climatic stress but worsening land-use pressure.
+Assess ecosystem risk under a scenario with decreased precipitation, increased evapotranspiration and declining vegetation productivity.
+Assess ecosystem risk under a scenario with warming, biodiversity loss and expansion of artificial land cover.
+Assess ecosystem risk under a scenario with cooling, precipitation decline and reduced grassland cover.
+Assess ecosystem risk under a scenario with higher temperature, lower tree cover and higher land imperviousness.
+Assess ecosystem risk under a scenario with lower temperature, increased tree cover and improved grassland presence.
+What is the ecosystem risk if tree cover increases by 70% across the basin?
+What is the ecosystem risk if evapotranspiration increases substantially?
+What is the ecosystem risk if tree cover decreases substantially?
+What is the ecosystem risk if biodiversity declines by 30%?
+What is the ecosystem risk if grassland cover decreases by 50% and evapotranspiration increases by 25%?
+What is the ecosystem risk if precipitation decreases by 20% and vegetation productivity declines?
+What is the ecosystem risk if temperature increases by 3°C and land imperviousness increases by 25%?
+What is the ecosystem risk if tree cover increases by 40% but biodiversity decreases by 30%?
+What is the ecosystem risk if grassland cover expands while temperature increases?
+Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation
+How could increasing temperature affect the Massaciuccoli lake ecosystem?
+How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?
+How does ecosystem risk change when grassland cover decreases by 50%?
+What is the ecosystem risk if tree cover increases by 70% across the basin?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?
+What is the ecosystem risk if evapotranspiration increases substantially?
+What is the ecosystem risk if evapotranspiration increases by 25%?
+What is the ecosystem risk if tree cover decreases substantially?
+How does ecosystem risk change when temperature increases by 1°C?
+How does ecosystem risk change when temperature increases by 2°C?
+How does ecosystem risk change when precipitation decreases by 10%?
+How does ecosystem risk change when precipitation decreases by 30%?
+How does ecosystem risk change when biodiversity decreases by 10%?
+How does ecosystem risk change when biodiversity decreases by 50%?
+How does ecosystem risk change when tree cover decreases by 20%?
+How does ecosystem risk change when tree cover increases by 20%?
+What is the ecosystem risk if biodiversity declines by 30%?
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover
+What is the ecosystem risk if temperature increases by 3°C but tree cover also increases significantly?
+What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?
+Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation.
+Assess ecosystem risk under a scenario with increased evapotranspiration, reduced grassland cover and lower species richness.
+Assess ecosystem risk under a scenario with higher temperature, reduced tree cover and declining vegetation productivity.
+Assess ecosystem risk under a scenario with increased land imperviousness, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced grassland presence, lower tree-cover density and increased temperature.
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover.
+Assess ecosystem risk under a scenario with reduced precipitation and increased evapotranspiration.
+Assess ecosystem risk under a scenario with lower biodiversity and reduced vegetation productivity.
+Assess ecosystem risk under a scenario with increasing land-use pressure and declining tree cover.
+Assess ecosystem risk under a scenario with warmer conditions, drier climate and reduced habitat cover.
+Assess ecosystem risk under a scenario with increased evapotranspiration and lower grassland cover.
+Assess ecosystem risk under a scenario with reduced tree cover and increased impervious surface.
+Assess ecosystem risk under a scenario with lower species richness and declining grassland presence.
+Assess ecosystem risk under a scenario with higher temperature and lower precipitation.
+Assess ecosystem risk under a scenario with reduced vegetation productivity and decreased precipitation.
+Assess ecosystem risk under a scenario with recent tree-cover loss and increasing evapotranspiration.
+Assess ecosystem risk under a scenario with recent grassland loss and higher temperature.
+Assess ecosystem risk under a scenario with artificial land-cover expansion and reduced biodiversity.
+Assess ecosystem risk under a scenario with lower tree-cover density and reduced precipitation.
+How does ecosystem risk change when grassland cover decreases by 10%?
+How does ecosystem risk change when grassland cover decreases by 20%?
+How does ecosystem risk change when grassland cover decreases by 30%?
+How does ecosystem risk change when grassland cover decreases by 40%?
+How does ecosystem risk change when grassland cover decreases by 50%?
+How does ecosystem risk change when grassland cover decreases by 60%?
+How does ecosystem risk change when grassland cover increases by 20%?
+How does ecosystem risk change when grassland cover increases by 50%?
+How does ecosystem risk change when tree cover decreases by 10%?
+How does ecosystem risk change when tree cover decreases by 20%?
+How does ecosystem risk change when tree cover decreases by 30%?
+How does ecosystem risk change when tree cover decreases by 40%?
+How does ecosystem risk change when tree cover decreases by 50%?
+How does ecosystem risk change when tree cover increases by 20%?
+How does ecosystem risk change when tree cover increases by 40%?
+How does ecosystem risk change when tree cover increases by 70%?
+How does ecosystem risk change when biodiversity decreases by 10%?
+How does ecosystem risk change when biodiversity decreases by 20%?
+How does ecosystem risk change when biodiversity decreases by 30%?
+How does ecosystem risk change when biodiversity decreases by 50%?
+How does ecosystem risk change when biodiversity decreases by 60%?
+How does ecosystem risk change when biodiversity increases by 10%?
+How does ecosystem risk change when biodiversity increases by 25%?
+How does ecosystem risk change when precipitation decreases by 10%?
+How does ecosystem risk change when precipitation decreases by 20%?
+How does ecosystem risk change when precipitation decreases by 30%?
+How does ecosystem risk change when precipitation decreases by 50%?
+How does ecosystem risk change when precipitation increases by 10%?
+How does ecosystem risk change when precipitation increases by 25%?
+How does ecosystem risk change when evapotranspiration increases by 10%?
+How does ecosystem risk change when evapotranspiration increases by 20%?
+How does ecosystem risk change when evapotranspiration increases by 25%?
+How does ecosystem risk change when evapotranspiration increases by 50%?
+How does ecosystem risk change when evapotranspiration decreases by 15%?
+How does ecosystem risk change when land imperviousness increases by 10%?
+How does ecosystem risk change when land imperviousness increases by 25%?
+How does ecosystem risk change when land imperviousness increases by 35%?
+How does ecosystem risk change when vegetation productivity decreases by 20%?
+How does ecosystem risk change when vegetation productivity increases by 20%?
+How does ecosystem risk change when vegetation productivity decreases by 25%?
+How does ecosystem risk change when vegetation productivity increases by 25%?
+What is the ecosystem risk if temperature increases by 1°C and precipitation decreases by 10%?
+What is the ecosystem risk if temperature increases by 2°C and precipitation decreases by 10%?
+What is the ecosystem risk if temperature increases by 2°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 30%?
+What is the ecosystem risk if temperature increases by 4°C and precipitation decreases by 40%?
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?
+What is the ecosystem risk if temperature decreases by 2°C but precipitation decreases by 20%?
+What is the ecosystem risk if temperature increases by 2°C but tree cover also increases significantly?
+What is the ecosystem risk if temperature increases by 3°C but grassland cover also expands?
+What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?
+What is the ecosystem risk if temperature increases by 3°C, evapotranspiration increases by 25%, and precipitation decreases by 20%?
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?
+What is the ecosystem risk if tree cover declines by 30% and land imperviousness increases by 20%?
+What is the ecosystem risk if species richness declines by 40% and temperature increases by 2°C?
+What is the ecosystem risk if precipitation decreases by 30% while grassland cover increases?
+What is the ecosystem risk if evapotranspiration rises and biodiversity remains stable?
+What is the ecosystem risk if tree cover declines but vegetation productivity increases?
+What is the ecosystem risk if land imperviousness increases while precipitation decreases?
+What is the ecosystem risk if grassland presence decreases while tree cover increases?
+Can you assess ecosystem risk if climatic stress increases but habitat cover improves?
+Can you assess ecosystem risk if habitat degradation worsens but biodiversity remains stable?
+Can you assess ecosystem risk if biodiversity improves but evapotranspiration increases?
+Can you assess ecosystem risk if tree cover declines while grassland cover expands?
+Can you assess ecosystem risk if grassland cover declines while precipitation remains stable?
+Can you assess ecosystem risk if precipitation declines while temperature remains stable?
+Can you assess ecosystem risk if temperature rises while precipitation remains stable?
+Can you assess ecosystem risk if land imperviousness increases by 15%?
+Can you assess ecosystem risk if land imperviousness increases by 35%?
+Can you assess ecosystem risk if vegetation productivity decreases by 25%?
+Can you assess ecosystem risk if vegetation productivity increases by 25%?
+Can you assess ecosystem risk if species richness increases by 20%?
+Can you assess ecosystem risk if species richness decreases by 40%?
+Can you assess ecosystem risk if grassland cover increases by 30%?
+Can you assess ecosystem risk if grassland cover decreases by 30%?
+How would a drier climate scenario influence ecosystem risk in the Massaciuccoli basin?
+How would a warmer climate scenario influence ecosystem risk in the Massaciuccoli basin?
+How would increasing land imperviousness affect ecosystem risk?
+How would decreasing land imperviousness affect ecosystem risk?
+How would loss of grassland presence affect the high-risk prediction?
+How would an increase in tree-cover density affect the ecosystem-risk assessment?
+How would a reduction in species richness affect ecosystem risk?
+How would stronger evapotranspiration anomalies affect the basin?
+How would recent land-use change affect ecosystem risk?
+How would recent tree-cover-density change affect ecosystem risk?
+How would recent grassland-presence change affect ecosystem risk?
+How would combined biodiversity loss and climate drying affect ecosystem risk?
+How would increased temperature and increased evapotranspiration affect ecosystem risk?
+How would decreased precipitation and decreased tree cover affect ecosystem risk?
+How would higher grassland presence influence predicted ecosystem risk?
+How would lower tree-cover density influence predicted ecosystem risk?
+How would more artificial land-use conditions influence ecosystem risk?
+How would more natural land-cover conditions influence ecosystem risk?
+How would declining vegetation productivity influence ecosystem risk?
+How would increasing vegetation productivity influence ecosystem risk?
+Assess ecosystem risk under a scenario with 20% less precipitation and 30% less tree cover.
+Assess ecosystem risk under a scenario with 3°C warming and 40% lower biodiversity.
+Assess ecosystem risk under a scenario with 25% higher evapotranspiration and reduced grassland presence.
+Assess ecosystem risk under a scenario with 50% lower species richness and increased land imperviousness.
+Assess ecosystem risk under a scenario with increased temperature, higher evapotranspiration, reduced precipitation and lower habitat cover.
+Assess ecosystem risk under a scenario with reduced tree-cover density and lower vegetation productivity.
+Assess ecosystem risk under a scenario with increased grassland cover and reduced precipitation.
+Assess ecosystem risk under a scenario with lower grassland presence and increased evapotranspiration.
+Assess ecosystem risk under a scenario with recent land-cover change and reduced biodiversity.
+Assess ecosystem risk under a scenario with increasing artificial surfaces and declining habitat quality.
+Assess ecosystem risk under a scenario with higher tree cover and lower precipitation.
+Assess ecosystem risk under a scenario with lower tree cover and higher precipitation.
+Assess ecosystem risk under a scenario with increasing species richness and reduced evapotranspiration.
+Assess ecosystem risk under a scenario with reduced species richness and higher evapotranspiration.
+Assess ecosystem risk under a scenario with stable temperature but strong precipitation decline.
+Assess ecosystem risk under a scenario with stable precipitation but strong temperature increase.
+Assess ecosystem risk under a scenario with grassland loss, tree-cover loss and biodiversity decline.
+Assess ecosystem risk under a scenario with grassland gain, tree-cover gain and biodiversity recovery.
+Assess ecosystem risk under a scenario with increased climatic stress and improved habitat cover.
+Assess ecosystem risk under a scenario with reduced climatic stress but worsening land-use pressure.
+Assess ecosystem risk under a scenario with decreased precipitation, increased evapotranspiration and declining vegetation productivity.
+Assess ecosystem risk under a scenario with warming, biodiversity loss and expansion of artificial land cover.
+Assess ecosystem risk under a scenario with cooling, precipitation decline and reduced grassland cover.
+Assess ecosystem risk under a scenario with higher temperature, lower tree cover and higher land imperviousness.
+Assess ecosystem risk under a scenario with lower temperature, increased tree cover and improved grassland presence.
+What is the ecosystem risk if tree cover increases by 70% across the basin?
+What is the ecosystem risk if evapotranspiration increases substantially?
+What is the ecosystem risk if tree cover decreases substantially?
+What is the ecosystem risk if biodiversity declines by 30%?
+What is the ecosystem risk if grassland cover decreases by 50% and evapotranspiration increases by 25%?
+What is the ecosystem risk if precipitation decreases by 20% and vegetation productivity declines?
+What is the ecosystem risk if temperature increases by 3°C and land imperviousness increases by 25%?
+What is the ecosystem risk if tree cover increases by 40% but biodiversity decreases by 30%?
+What is the ecosystem risk if grassland cover expands while temperature increases?
+Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.
+Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation
+How could increasing temperature affect the Massaciuccoli lake ecosystem?
+How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?
+How does ecosystem risk change when grassland cover decreases by 50%?
+What is the ecosystem risk if tree cover increases by 70% across the basin?
+What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?
+What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?
+What is the ecosystem risk if evapotranspiration increases substantially?
+What is the ecosystem risk if evapotranspiration increases by 25%?
+What is the ecosystem risk if tree cover decreases substantially?
+What happens to ecosystem risk when evapotranspiration increases by 25%?
+How does ecosystem risk change when temperature increases by 1°C?
+How does ecosystem risk change when temperature increases by 2°C?
+How does ecosystem risk change when precipitation decreases by 10%?
+How does ecosystem risk change when precipitation decreases by 30%?
+How does ecosystem risk change when biodiversity decreases by 10%?
+How does ecosystem risk change when biodiversity decreases by 50%?
+How does ecosystem risk change when tree cover decreases by 20%?
+How does ecosystem risk change when tree cover increases by 20%?
+What is the ecosystem risk if biodiversity declines by 30%?
+Assess ecosystem risk under a scenario with increased temperature and reduced tree cover
+What is the ecosystem risk if temperature increases by 3°C but tree cover also increases significantly?
+What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?
+What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?
+Predict Ecosystem risk for one scenario with a higher Land imperviousness increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Land imperviousness increase?
+Predict Ecosystem risk for one scenario with a lower Land imperviousness increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Land imperviousness increase?
+Predict Ecosystem risk for one scenario with a higher Tree cover density, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Tree cover density?
+Predict Ecosystem risk for one scenario with a lower Tree cover density, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Tree cover density?
+Predict Ecosystem risk for one scenario with Tree cover loss recorded, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had Tree cover loss recorded?
+Predict Ecosystem risk for one scenario with no Tree cover loss recorded, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had no Tree cover loss recorded?
+Predict Ecosystem risk for one scenario with Grassland presence recorded, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had Grassland presence recorded?
+Predict Ecosystem risk for one scenario with Grassland presence absent, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had Grassland presence absent?
+Predict Ecosystem risk for one scenario with Grassland loss recorded, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had Grassland loss recorded?
+Predict Ecosystem risk for one scenario with no Grassland loss recorded, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had no Grassland loss recorded?
+Predict Ecosystem risk for one scenario with a Current land use category representing artificial land, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a Current land use category representing artificial land?
+Predict Ecosystem risk for one scenario with a Current land use category representing natural land, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a Current land use category representing natural land?
+Predict Ecosystem risk for one scenario with higher Plant productivity, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had higher Plant productivity?
+Predict Ecosystem risk for one scenario with lower Plant productivity, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had lower Plant productivity?
+Predict Ecosystem risk for one scenario with a higher Temperature increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Temperature increase?
+Predict Ecosystem risk for one scenario with a lower Temperature increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Temperature increase?
+Predict Ecosystem risk for one scenario with a higher Atmospheric aridity increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Atmospheric aridity increase?
+Predict Ecosystem risk for one scenario with a lower Atmospheric aridity increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Atmospheric aridity increase?
+Predict Ecosystem risk for one scenario with a higher Precipitation loss, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Precipitation loss?
+Predict Ecosystem risk for one scenario with a lower Precipitation loss, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Precipitation loss?
+Predict Ecosystem risk for one scenario with higher Biodiversity, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had higher Biodiversity?
+Predict Ecosystem risk for one scenario with lower Biodiversity, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had lower Biodiversity?
+Predict Ecosystem risk for one scenario with a higher Land use increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a higher Land use increase?
+Predict Ecosystem risk for one scenario with a lower Land use increase, keeping the other inputs at their current values.
+What would the predicted Ecosystem risk be if the basin had a lower Land use increase?
+Estimate Ecosystem risk for a single scenario with Temperature increase set to 2°C and Tree cover density set to 50%, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with Temperature increase set to 3°C and Biodiversity reduced by 20% relative to its current value, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with Tree cover density set to 40% and Grassland presence recorded, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with Tree cover loss recorded and Grassland loss recorded, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Land imperviousness increase and higher Land use increase, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Atmospheric aridity increase and higher Precipitation loss, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with lower Plant productivity and lower Biodiversity, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with a Current land use category representing artificial land and Tree cover loss recorded, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with a Current land use category representing natural land and Grassland presence recorded, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with no Grassland loss recorded and no Tree cover loss recorded, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Temperature increase, higher Atmospheric aridity increase, and higher Precipitation loss, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Tree cover density, higher Plant productivity, and higher Biodiversity, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with Grassland presence absent, Grassland loss recorded, and higher Land use increase, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with lower Land imperviousness increase and higher Tree cover density, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Precipitation loss with Biodiversity unchanged, keeping unspecified inputs fixed.
+Estimate Ecosystem risk for a single scenario with higher Atmospheric aridity increase with Plant productivity unchanged, keeping unspecified inputs fixed.

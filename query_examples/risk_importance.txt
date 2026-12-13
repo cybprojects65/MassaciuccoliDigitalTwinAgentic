@@ -1,0 +1,504 @@
+Which environmental variables contribute most to ecosystem risk under changing climatic conditions?
+How does precipitation change affect ecosystem risk in the Massaciuccoli basin?
+Does precipitation directly determine ecosystem risk?
+Does biodiversity alone determine ecosystem risk?
+Does biodiversity directly determine ecosystem risk?
+Does temperature alone control ecosystem risk?
+Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?
+How does biodiversity influence ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+What factors drive ecosystem risk?
+What are the three environmental variables that most influence ecosystem risk?
+Which climate-related variable has the strongest impact on ecosystem risk?
+How does tree cover influence ecosystem risk?
+How does temperature affect ecosystem risk in the lake basin?
+How does evapotranspiration affect ecosystem risk?
+How does precipitation affect ecosystem risk?
+Which environmental variables should be prioritized to reduce ecosystem risk under climate change?
+Which variables are most important for ecosystem health?
+How does biodiversity affect ecosystem stability?
+How does tree cover affect ecosystem stability?
+How does biodiversity affect ecosystem resilience?
+Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?
+Which environmental variables contribute most to ecosystem risk under changing climatic conditions?
+Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?
+What factors drive ecosystem risk?
+What are the three environmental variables that most influence ecosystem risk?
+Which variables are most important for ecosystem risk?
+Which environmental variables contribute most to ecosystem health under changing climatic conditions?
+Which environmental variables contribute most to ecosystem health in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem health in the Massaciuccoli basin?
+What factors drive ecosystem health?
+What are the three environmental variables that most influence ecosystem health?
+Which variables are most important for ecosystem health?
+Which environmental variables contribute most to ecosystem stability under changing climatic conditions?
+Which environmental variables contribute most to ecosystem stability in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem stability in the Massaciuccoli basin?
+What factors drive ecosystem stability?
+What are the three environmental variables that most influence ecosystem stability?
+Which variables are most important for ecosystem stability?
+Which environmental variables contribute most to ecosystem resilience under changing climatic conditions?
+Which environmental variables contribute most to ecosystem resilience in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem resilience in the Massaciuccoli basin?
+What factors drive ecosystem resilience?
+What are the three environmental variables that most influence ecosystem resilience?
+Which variables are most important for ecosystem resilience?
+Which environmental variables contribute most to ecosystem assessment under changing climatic conditions?
+Which environmental variables contribute most to ecosystem assessment in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem assessment in the Massaciuccoli basin?
+What factors drive ecosystem assessment?
+What are the three environmental variables that most influence ecosystem assessment?
+Which variables are most important for ecosystem assessment?
+How does precipitation change affect ecosystem risk in the Massaciuccoli basin?
+How does precipitation change influence ecosystem risk in the lake basin?
+What is the relationship between precipitation change and ecosystem risk in the Massaciuccoli ecosystem?
+How does temperature change affect ecosystem risk in the lake basin?
+How does temperature change influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between temperature change and ecosystem risk across the Massaciuccoli basin?
+How does evapotranspiration change affect ecosystem risk in the Massaciuccoli ecosystem?
+How does evapotranspiration change influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between evapotranspiration change and ecosystem risk within the wetland system?
+How does biodiversity affect ecosystem risk across the Massaciuccoli basin?
+How does biodiversity influence ecosystem risk within the wetland system?
+What is the relationship between biodiversity and ecosystem risk in the basin?
+How does species richness affect ecosystem risk within the wetland system?
+How does species richness influence ecosystem risk in the basin?
+What is the relationship between species richness and ecosystem risk in the Massaciuccoli basin?
+How does tree cover affect ecosystem risk in the basin?
+How does tree cover influence ecosystem risk in the Massaciuccoli basin?
+What is the relationship between tree cover and ecosystem risk in the lake basin?
+How does tree-cover density affect ecosystem risk in the Massaciuccoli basin?
+How does tree-cover density influence ecosystem risk in the lake basin?
+What is the relationship between tree-cover density and ecosystem risk in the Massaciuccoli ecosystem?
+How does grassland cover affect ecosystem risk in the lake basin?
+How does grassland cover influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between grassland cover and ecosystem risk across the Massaciuccoli basin?
+How does land-use change affect ecosystem risk in the Massaciuccoli ecosystem?
+How does land-use change influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between land-use change and ecosystem risk within the wetland system?
+How does land imperviousness affect ecosystem risk across the Massaciuccoli basin?
+How does land imperviousness influence ecosystem risk within the wetland system?
+What is the relationship between land imperviousness and ecosystem risk in the basin?
+How does anthropisation affect ecosystem risk within the wetland system?
+How does anthropisation influence ecosystem risk in the basin?
+What is the relationship between anthropisation and ecosystem risk in the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem risk in the basin?
+How does vegetation productivity influence ecosystem risk in the Massaciuccoli basin?
+What is the relationship between vegetation productivity and ecosystem risk in the lake basin?
+How does climatic conditions affect ecosystem risk in the Massaciuccoli basin?
+How does climatic conditions influence ecosystem risk in the lake basin?
+What is the relationship between climatic conditions and ecosystem risk in the Massaciuccoli ecosystem?
+How does climate-related variables affect ecosystem risk in the lake basin?
+How does climate-related variables influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between climate-related variables and ecosystem risk across the Massaciuccoli basin?
+How does hydrological stress affect ecosystem risk in the Massaciuccoli ecosystem?
+How does hydrological stress influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between hydrological stress and ecosystem risk within the wetland system?
+How does biodiversity affect ecosystem stability in the Massaciuccoli basin?
+How does biodiversity affect ecosystem resilience in the lake basin?
+How does biodiversity affect ecosystem health in the Massaciuccoli ecosystem?
+How does tree cover affect ecosystem stability in the lake basin?
+How does tree cover affect ecosystem resilience in the Massaciuccoli ecosystem?
+How does tree cover affect ecosystem health across the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem stability in the Massaciuccoli ecosystem?
+How does vegetation productivity affect ecosystem resilience across the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem health within the wetland system?
+How does species richness affect ecosystem stability across the Massaciuccoli basin?
+How does species richness affect ecosystem resilience within the wetland system?
+How does species richness affect ecosystem health in the basin?
+How does precipitation change affect ecosystem stability within the wetland system?
+How does precipitation change affect ecosystem resilience in the basin?
+How does precipitation change affect ecosystem health in the Massaciuccoli basin?
+How does temperature change affect ecosystem stability in the basin?
+How does temperature change affect ecosystem resilience in the Massaciuccoli basin?
+How does temperature change affect ecosystem health in the lake basin?
+How does evapotranspiration change affect ecosystem stability in the Massaciuccoli basin?
+How does evapotranspiration change affect ecosystem resilience in the lake basin?
+How does evapotranspiration change affect ecosystem health in the Massaciuccoli ecosystem?
+How does land-use change affect ecosystem stability in the lake basin?
+How does land-use change affect ecosystem resilience in the Massaciuccoli ecosystem?
+How does land-use change affect ecosystem health across the Massaciuccoli basin?
+How does anthropisation affect ecosystem stability in the Massaciuccoli ecosystem?
+How does anthropisation affect ecosystem resilience across the Massaciuccoli basin?
+How does anthropisation affect ecosystem health within the wetland system?
+How does land imperviousness affect ecosystem stability across the Massaciuccoli basin?
+How does land imperviousness affect ecosystem resilience within the wetland system?
+How does land imperviousness affect ecosystem health in the basin?
+Does precipitation directly determine ecosystem risk?
+Does precipitation alone determine ecosystem risk?
+Does precipitation alone control ecosystem risk?
+Does precipitation directly cause changes in ecosystem risk?
+Does precipitation change directly determine ecosystem risk?
+Does precipitation change alone determine ecosystem risk?
+Does precipitation change alone control ecosystem risk?
+Does precipitation change directly cause changes in ecosystem risk?
+Does biodiversity directly determine ecosystem risk?
+Does biodiversity alone determine ecosystem risk?
+Does biodiversity alone control ecosystem risk?
+Does biodiversity directly cause changes in ecosystem risk?
+Does temperature directly determine ecosystem risk?
+Does temperature alone determine ecosystem risk?
+Does temperature alone control ecosystem risk?
+Does temperature directly cause changes in ecosystem risk?
+Does temperature change directly determine ecosystem risk?
+Does temperature change alone determine ecosystem risk?
+Does temperature change alone control ecosystem risk?
+Does temperature change directly cause changes in ecosystem risk?
+Does evapotranspiration directly determine ecosystem risk?
+Does evapotranspiration alone determine ecosystem risk?
+Does evapotranspiration alone control ecosystem risk?
+Does evapotranspiration directly cause changes in ecosystem risk?
+Does tree cover directly determine ecosystem risk?
+Does tree cover alone determine ecosystem risk?
+Does tree cover alone control ecosystem risk?
+Does tree cover directly cause changes in ecosystem risk?
+Does land-use change directly determine ecosystem risk?
+Does land-use change alone determine ecosystem risk?
+Does land-use change alone control ecosystem risk?
+Does land-use change directly cause changes in ecosystem risk?
+Does anthropisation directly determine ecosystem risk?
+Does anthropisation alone determine ecosystem risk?
+Does anthropisation alone control ecosystem risk?
+Does anthropisation directly cause changes in ecosystem risk?
+Does land imperviousness directly determine ecosystem risk?
+Does land imperviousness alone determine ecosystem risk?
+Does land imperviousness alone control ecosystem risk?
+Does land imperviousness directly cause changes in ecosystem risk?
+Does biodiversity directly determine ecosystem stability?
+Does biodiversity alone determine ecosystem stability?
+Does biodiversity alone control ecosystem stability?
+Does biodiversity directly cause changes in ecosystem stability?
+Does tree cover directly determine ecosystem stability?
+Does tree cover alone determine ecosystem stability?
+Does tree cover alone control ecosystem stability?
+Does tree cover directly cause changes in ecosystem stability?
+Does biodiversity directly determine ecosystem resilience?
+Does biodiversity alone determine ecosystem resilience?
+Does biodiversity alone control ecosystem resilience?
+Does biodiversity directly cause changes in ecosystem resilience?
+Does vegetation productivity directly determine ecosystem health?
+Does vegetation productivity alone determine ecosystem health?
+Does vegetation productivity alone control ecosystem health?
+Does vegetation productivity directly cause changes in ecosystem health?
+Does climate-related variables directly determine ecosystem risk?
+Does climate-related variables alone determine ecosystem risk?
+Does climate-related variables alone control ecosystem risk?
+Does climate-related variables directly cause changes in ecosystem risk?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions should be prioritized to reduce ecosystem risk under climate change?
+Which climate-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which climate-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which climate-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which hydrological conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which hydrological conditions are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which hydrological conditions should be prioritized to reduce ecosystem risk under climate change?
+Which biodiversity-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which biodiversity-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which biodiversity-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which vegetation-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which vegetation-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which vegetation-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which land-use variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which land-use variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which land-use variables should be prioritized to reduce ecosystem risk under climate change?
+Which environmental pressures are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures should be prioritized to reduce ecosystem risk under climate change?
+Which environmental stressors are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental stressors are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental stressors should be prioritized to reduce ecosystem risk under climate change?
+Which climate-related variable has the strongest impact on ecosystem risk?
+Is precipitation change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does precipitation change appear to be a major factor for ecosystem risk in the lake basin?
+Is temperature change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does temperature change appear to be a major factor for ecosystem risk in the lake basin?
+Is evapotranspiration change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does evapotranspiration change appear to be a major factor for ecosystem risk in the lake basin?
+Is hydrological stress strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does hydrological stress appear to be a major factor for ecosystem risk in the lake basin?
+Is climate stress strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does climate stress appear to be a major factor for ecosystem risk in the lake basin?
+Which environmental variables contribute most to ecosystem risk under changing climatic conditions?
+How does precipitation change affect ecosystem risk in the Massaciuccoli basin?
+Does precipitation directly determine ecosystem risk?
+Does biodiversity alone determine ecosystem risk?
+Does biodiversity directly determine ecosystem risk?
+Does temperature alone control ecosystem risk?
+Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?
+How does biodiversity influence ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+What factors drive ecosystem risk?
+What are the three environmental variables that most influence ecosystem risk?
+Which climate-related variable has the strongest impact on ecosystem risk?
+How does tree cover influence ecosystem risk?
+How does temperature affect ecosystem risk in the lake basin?
+How does evapotranspiration affect ecosystem risk?
+How does precipitation affect ecosystem risk?
+Which environmental variables should be prioritized to reduce ecosystem risk under climate change?
+Which variables are most important for ecosystem health?
+How does biodiversity affect ecosystem stability?
+How does tree cover affect ecosystem stability?
+How does biodiversity affect ecosystem resilience?
+Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?
+Which environmental variables contribute most to ecosystem risk under changing climatic conditions?
+Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?
+What factors drive ecosystem risk?
+What are the three environmental variables that most influence ecosystem risk?
+Which variables are most important for ecosystem risk?
+Which environmental variables contribute most to ecosystem health under changing climatic conditions?
+Which environmental variables contribute most to ecosystem health in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem health in the Massaciuccoli basin?
+What factors drive ecosystem health?
+What are the three environmental variables that most influence ecosystem health?
+Which variables are most important for ecosystem health?
+Which environmental variables contribute most to ecosystem stability under changing climatic conditions?
+Which environmental variables contribute most to ecosystem stability in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem stability in the Massaciuccoli basin?
+What factors drive ecosystem stability?
+What are the three environmental variables that most influence ecosystem stability?
+Which variables are most important for ecosystem stability?
+Which environmental variables contribute most to ecosystem resilience under changing climatic conditions?
+Which environmental variables contribute most to ecosystem resilience in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem resilience in the Massaciuccoli basin?
+What factors drive ecosystem resilience?
+What are the three environmental variables that most influence ecosystem resilience?
+Which variables are most important for ecosystem resilience?
+Which environmental variables contribute most to ecosystem assessment under changing climatic conditions?
+Which environmental variables contribute most to ecosystem assessment in the Massaciuccoli basin?
+Which environmental pressures are most relevant for ecosystem assessment in the Massaciuccoli basin?
+What factors drive ecosystem assessment?
+What are the three environmental variables that most influence ecosystem assessment?
+Which variables are most important for ecosystem assessment?
+How does precipitation change affect ecosystem risk in the Massaciuccoli basin?
+How does precipitation change influence ecosystem risk in the lake basin?
+What is the relationship between precipitation change and ecosystem risk in the Massaciuccoli ecosystem?
+How does temperature change affect ecosystem risk in the lake basin?
+How does temperature change influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between temperature change and ecosystem risk across the Massaciuccoli basin?
+How does evapotranspiration change affect ecosystem risk in the Massaciuccoli ecosystem?
+How does evapotranspiration change influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between evapotranspiration change and ecosystem risk within the wetland system?
+How does biodiversity affect ecosystem risk across the Massaciuccoli basin?
+How does biodiversity influence ecosystem risk within the wetland system?
+What is the relationship between biodiversity and ecosystem risk in the basin?
+How does species richness affect ecosystem risk within the wetland system?
+How does species richness influence ecosystem risk in the basin?
+What is the relationship between species richness and ecosystem risk in the Massaciuccoli basin?
+How does tree cover affect ecosystem risk in the basin?
+How does tree cover influence ecosystem risk in the Massaciuccoli basin?
+What is the relationship between tree cover and ecosystem risk in the lake basin?
+How does tree-cover density affect ecosystem risk in the Massaciuccoli basin?
+How does tree-cover density influence ecosystem risk in the lake basin?
+What is the relationship between tree-cover density and ecosystem risk in the Massaciuccoli ecosystem?
+How does grassland cover affect ecosystem risk in the lake basin?
+How does grassland cover influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between grassland cover and ecosystem risk across the Massaciuccoli basin?
+How does land-use change affect ecosystem risk in the Massaciuccoli ecosystem?
+How does land-use change influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between land-use change and ecosystem risk within the wetland system?
+How does land imperviousness affect ecosystem risk across the Massaciuccoli basin?
+How does land imperviousness influence ecosystem risk within the wetland system?
+What is the relationship between land imperviousness and ecosystem risk in the basin?
+How does anthropisation affect ecosystem risk within the wetland system?
+How does anthropisation influence ecosystem risk in the basin?
+What is the relationship between anthropisation and ecosystem risk in the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem risk in the basin?
+How does vegetation productivity influence ecosystem risk in the Massaciuccoli basin?
+What is the relationship between vegetation productivity and ecosystem risk in the lake basin?
+How does climatic conditions affect ecosystem risk in the Massaciuccoli basin?
+How does climatic conditions influence ecosystem risk in the lake basin?
+What is the relationship between climatic conditions and ecosystem risk in the Massaciuccoli ecosystem?
+How does climate-related variables affect ecosystem risk in the lake basin?
+How does climate-related variables influence ecosystem risk in the Massaciuccoli ecosystem?
+What is the relationship between climate-related variables and ecosystem risk across the Massaciuccoli basin?
+How does hydrological stress affect ecosystem risk in the Massaciuccoli ecosystem?
+How does hydrological stress influence ecosystem risk across the Massaciuccoli basin?
+What is the relationship between hydrological stress and ecosystem risk within the wetland system?
+How does biodiversity affect ecosystem stability in the Massaciuccoli basin?
+How does biodiversity affect ecosystem resilience in the lake basin?
+How does biodiversity affect ecosystem health in the Massaciuccoli ecosystem?
+How does tree cover affect ecosystem stability in the lake basin?
+How does tree cover affect ecosystem resilience in the Massaciuccoli ecosystem?
+How does tree cover affect ecosystem health across the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem stability in the Massaciuccoli ecosystem?
+How does vegetation productivity affect ecosystem resilience across the Massaciuccoli basin?
+How does vegetation productivity affect ecosystem health within the wetland system?
+How does species richness affect ecosystem stability across the Massaciuccoli basin?
+How does species richness affect ecosystem resilience within the wetland system?
+How does species richness affect ecosystem health in the basin?
+How does precipitation change affect ecosystem stability within the wetland system?
+How does precipitation change affect ecosystem resilience in the basin?
+How does precipitation change affect ecosystem health in the Massaciuccoli basin?
+How does temperature change affect ecosystem stability in the basin?
+How does temperature change affect ecosystem resilience in the Massaciuccoli basin?
+How does temperature change affect ecosystem health in the lake basin?
+How does evapotranspiration change affect ecosystem stability in the Massaciuccoli basin?
+How does evapotranspiration change affect ecosystem resilience in the lake basin?
+How does evapotranspiration change affect ecosystem health in the Massaciuccoli ecosystem?
+How does land-use change affect ecosystem stability in the lake basin?
+How does land-use change affect ecosystem resilience in the Massaciuccoli ecosystem?
+How does land-use change affect ecosystem health across the Massaciuccoli basin?
+How does anthropisation affect ecosystem stability in the Massaciuccoli ecosystem?
+How does anthropisation affect ecosystem resilience across the Massaciuccoli basin?
+How does anthropisation affect ecosystem health within the wetland system?
+How does land imperviousness affect ecosystem stability across the Massaciuccoli basin?
+How does land imperviousness affect ecosystem resilience within the wetland system?
+How does land imperviousness affect ecosystem health in the basin?
+Does precipitation directly determine ecosystem risk?
+Does precipitation alone determine ecosystem risk?
+Does precipitation alone control ecosystem risk?
+Does precipitation directly cause changes in ecosystem risk?
+Does precipitation change directly determine ecosystem risk?
+Does precipitation change alone determine ecosystem risk?
+Does precipitation change alone control ecosystem risk?
+Does precipitation change directly cause changes in ecosystem risk?
+Does biodiversity directly determine ecosystem risk?
+Does biodiversity alone determine ecosystem risk?
+Does biodiversity alone control ecosystem risk?
+Does biodiversity directly cause changes in ecosystem risk?
+Does temperature directly determine ecosystem risk?
+Does temperature alone determine ecosystem risk?
+Does temperature alone control ecosystem risk?
+Does temperature directly cause changes in ecosystem risk?
+Does temperature change directly determine ecosystem risk?
+Does temperature change alone determine ecosystem risk?
+Does temperature change alone control ecosystem risk?
+Does temperature change directly cause changes in ecosystem risk?
+Does evapotranspiration directly determine ecosystem risk?
+Does evapotranspiration alone determine ecosystem risk?
+Does evapotranspiration alone control ecosystem risk?
+Does evapotranspiration directly cause changes in ecosystem risk?
+Does tree cover directly determine ecosystem risk?
+Does tree cover alone determine ecosystem risk?
+Does tree cover alone control ecosystem risk?
+Does tree cover directly cause changes in ecosystem risk?
+Does land-use change directly determine ecosystem risk?
+Does land-use change alone determine ecosystem risk?
+Does land-use change alone control ecosystem risk?
+Does land-use change directly cause changes in ecosystem risk?
+Does anthropisation directly determine ecosystem risk?
+Does anthropisation alone determine ecosystem risk?
+Does anthropisation alone control ecosystem risk?
+Does anthropisation directly cause changes in ecosystem risk?
+Does land imperviousness directly determine ecosystem risk?
+Does land imperviousness alone determine ecosystem risk?
+Does land imperviousness alone control ecosystem risk?
+Does land imperviousness directly cause changes in ecosystem risk?
+Does biodiversity directly determine ecosystem stability?
+Does biodiversity alone determine ecosystem stability?
+Does biodiversity alone control ecosystem stability?
+Does biodiversity directly cause changes in ecosystem stability?
+Does tree cover directly determine ecosystem stability?
+Does tree cover alone determine ecosystem stability?
+Does tree cover alone control ecosystem stability?
+Does tree cover directly cause changes in ecosystem stability?
+Does biodiversity directly determine ecosystem resilience?
+Does biodiversity alone determine ecosystem resilience?
+Does biodiversity alone control ecosystem resilience?
+Does biodiversity directly cause changes in ecosystem resilience?
+Does vegetation productivity directly determine ecosystem health?
+Does vegetation productivity alone determine ecosystem health?
+Does vegetation productivity alone control ecosystem health?
+Does vegetation productivity directly cause changes in ecosystem health?
+Does climate-related variables directly determine ecosystem risk?
+Does climate-related variables alone determine ecosystem risk?
+Does climate-related variables alone control ecosystem risk?
+Does climate-related variables directly cause changes in ecosystem risk?
+Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental conditions should be prioritized to reduce ecosystem risk under climate change?
+Which climate-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which climate-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which climate-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which hydrological conditions are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which hydrological conditions are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which hydrological conditions should be prioritized to reduce ecosystem risk under climate change?
+Which biodiversity-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which biodiversity-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which biodiversity-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which vegetation-related variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which vegetation-related variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which vegetation-related variables should be prioritized to reduce ecosystem risk under climate change?
+Which land-use variables are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which land-use variables are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which land-use variables should be prioritized to reduce ecosystem risk under climate change?
+Which environmental pressures are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental pressures should be prioritized to reduce ecosystem risk under climate change?
+Which environmental stressors are associated with lower ecosystem risk in the Massaciuccoli basin?
+Which environmental stressors are associated with higher ecosystem risk in the Massaciuccoli basin?
+Which environmental stressors should be prioritized to reduce ecosystem risk under climate change?
+Which climate-related variable has the strongest impact on ecosystem risk?
+Is precipitation change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does precipitation change appear to be a major factor for ecosystem risk in the lake basin?
+Is temperature change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does temperature change appear to be a major factor for ecosystem risk in the lake basin?
+Is evapotranspiration change strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does evapotranspiration change appear to be a major factor for ecosystem risk in the lake basin?
+Is hydrological stress strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does hydrological stress appear to be a major factor for ecosystem risk in the lake basin?
+Is climate stress strongly associated with ecosystem risk in the Massaciuccoli basin?
+Does climate stress appear to be a major factor for ecosystem risk in the lake basin?
+How important is Land imperviousness increase as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Land imperviousness increase to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Land imperviousness increase?
+Where does Land imperviousness increase rank among the predictors of Ecosystem risk?
+How important is Tree cover density as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Tree cover density to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Tree cover density?
+Where does Tree cover density rank among the predictors of Ecosystem risk?
+How important is Tree cover loss as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Tree cover loss to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Tree cover loss?
+Where does Tree cover loss rank among the predictors of Ecosystem risk?
+How important is Grassland presence as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Grassland presence to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Grassland presence?
+Where does Grassland presence rank among the predictors of Ecosystem risk?
+How important is Grassland loss as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Grassland loss to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Grassland loss?
+Where does Grassland loss rank among the predictors of Ecosystem risk?
+How important is Current land use as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Current land use to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Current land use?
+Where does Current land use rank among the predictors of Ecosystem risk?
+How important is Plant productivity as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Plant productivity to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Plant productivity?
+Where does Plant productivity rank among the predictors of Ecosystem risk?
+How important is Temperature increase as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Temperature increase to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Temperature increase?
+Where does Temperature increase rank among the predictors of Ecosystem risk?
+How important is Atmospheric aridity increase as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Atmospheric aridity increase to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Atmospheric aridity increase?
+Where does Atmospheric aridity increase rank among the predictors of Ecosystem risk?
+How important is Precipitation loss as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Precipitation loss to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Precipitation loss?
+Where does Precipitation loss rank among the predictors of Ecosystem risk?
+How important is Biodiversity as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Biodiversity to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Biodiversity?
+Where does Biodiversity rank among the predictors of Ecosystem risk?
+How important is Land use increase as a predictor of Ecosystem risk in the existing model?
+Explain the contribution of Land use increase to the model's Ecosystem risk predictions.
+Does the risk model assign a substantial predictive contribution to Land use increase?
+Where does Land use increase rank among the predictors of Ecosystem risk?
+Rank the environmental inputs by their importance in predicting Ecosystem risk.
+Which three predictors contribute most to the Ecosystem risk model?
+Explain the main drivers of the current Ecosystem risk prediction.
+Which land-related variables have the largest predictive importance for Ecosystem risk?
+Which climatic inputs are most important in the existing Ecosystem risk model?
+How much predictive importance does the model assign to Biodiversity?
+Summarise the relative importance of all available inputs to the Ecosystem risk model.
+Which predictor has the smallest contribution to the Ecosystem risk prediction?

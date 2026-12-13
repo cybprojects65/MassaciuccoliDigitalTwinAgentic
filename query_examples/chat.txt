@@ -1,0 +1,264 @@
+hello
+hi
+hey
+hey there
+hello there
+hi there
+good morning
+good afternoon
+good evening
+good day
+greetings
+greetings friend
+nice to meet you
+pleasure to meet you
+howdy
+hiya
+yo
+what's up
+sup
+good to see you
+happy to see you
+welcome
+welcome back
+hello again
+hi again
+hey again
+morning
+afternoon
+evening
+ciao
+salve
+buongiorno
+buonasera
+ehi
+ciao a tutti
+hello everybody
+hi everybody
+hey everybody
+hello assistant
+hi assistant
+hey assistant
+hello system
+hello bot
+hi bot
+hey bot
+hello ai
+hi ai
+hey ai
+good morning assistant
+good evening assistant
+good afternoon assistant
+good morning bot
+good evening bot
+good afternoon bot
+how are you
+how are you doing
+how is it going
+how's it going
+how have you been
+how do you do
+nice meeting you
+great to meet you
+great seeing you
+nice seeing you
+long time no see
+it's good to see you
+hope you're well
+hope you are doing well
+hope you're having a good day
+have a nice day
+have a great day
+wishing you a good day
+hello my friend
+hi my friend
+hey my friend
+dear assistant
+dear bot
+good morning my friend
+good evening my friend
+good afternoon my friend
+warm greetings
+kind greetings
+friendly greetings
+sending greetings
+best greetings
+many greetings
+cheers
+cheers mate
+hello team
+hi team
+hey team
+hello everyone
+hi everyone
+hey everyone
+hello all
+hi all
+hey all
+good morning everyone
+good afternoon everyone
+good evening everyone
+greetings everyone
+hello chatgpt
+hi chatgpt
+hey chatgpt
+hello computer
+hi computer
+hey computer
+hello machine
+hi machine
+hey machine
+good morning machine
+good evening machine
+good afternoon machine
+hello dear
+hi dear
+hey dear
+hello buddy
+hi buddy
+hey buddy
+hello pal
+hi pal
+hey pal
+hello mate
+hi mate
+hey mate
+hello world
+hi world
+hey world
+good morning world
+good evening world
+good afternoon world
+hello folks
+hi folks
+hey folks
+greetings folks
+hello people
+hi people
+hey people
+hello professor
+hi professor
+hey professor
+hello teacher
+hi teacher
+hey teacher
+hello doctor
+hi doctor
+hey doctor
+hello sir
+hi sir
+hey sir
+hello madam
+hi madam
+hey madam
+good morning sir
+good evening sir
+good afternoon sir
+good morning madam
+good evening madam
+good afternoon madam
+hello user
+hi user
+hey user
+good morning user
+good afternoon user
+good evening user
+hello friend
+hi friend
+hey friend
+hello sunshine
+hi sunshine
+hey sunshine
+good morning sunshine
+good evening sunshine
+good afternoon sunshine
+hi again friend
+hello once again
+hey once again
+hello nice people
+hi nice people
+hey nice people
+good to be here
+happy to be here
+glad to see you
+glad to meet you
+it's a pleasure meeting you
+pleased to meet you
+lovely to meet you
+wonderful to meet you
+hello and welcome
+hi and welcome
+hey and welcome
+welcome everyone
+welcome friends
+greetings and salutations
+salutations
+warm hello
+friendly hello
+friendly hi
+warm hi
+kind hello
+kind hi
+peace be with you
+hello from italy
+hi from italy
+greetings from italy
+hello from bologna
+hi from bologna
+good morning from italy
+good evening from italy
+good afternoon from italy
+Hello, lake assistant!
+Hi, Massaciuccoli Digital Twin!
+Good morning, digital twin.
+Good afternoon, lake assistant.
+Good evening, Massaciuccoli assistant.
+Hello, nice to be back.
+Hi, pleased to meet you.
+Greetings, lake assistant.
+Ciao, assistente del lago!
+Buongiorno, assistente!
+Buonasera, gemello digitale!
+Salve, piacere di conoscerti.
+Hey, hope you are doing well today.
+Hello there, how are you today?
+Hi again, good to see you.
+Good morning and hello!
+Hello from Pisa.
+Hi from Tuscany.
+Greetings from Massaciuccoli.
+Nice to meet you, digital twin.
+What's the current status of the ecosystem?
+Tell me about the ecosystem
+Tell me about you
+What is the current status of the ecosystem?
+How healthy is the ecosystem?
+What is the overall condition of the lake?
+How is Lake Massaciuccoli doing?
+What can you tell me about Lake Massaciuccoli?
+What is the ecological status of Massaciuccoli?
+What are the main features of the lake ecosystem?
+What does the latest ecosystem assessment show?
+What are the main environmental concerns in the lake?
+Is the ecosystem currently under stress?
+What is the general state of the lake environment?
+How would you describe the ecosystem today?
+What are the most important things to know about Massaciuccoli?
+What makes Lake Massaciuccoli ecologically important?
+What are the defining characteristics of this ecosystem?
+What is the current environmental situation around the lake?
+What is happening in the lake ecosystem at present?
+Where is Lake Massaciuccoli located?
+What type of lake is Massaciuccoli?
+How large is Lake Massaciuccoli?
+How deep is Lake Massaciuccoli?
+What is the shape of the lake basin?
+What areas are included in the Massaciuccoli catchment?
+What landscapes surround Lake Massaciuccoli?
+What are the main physical characteristics of the lake?
+What kinds of wetlands surround Massaciuccoli?
+What is the geological setting of the lake?
+How did Lake Massaciuccoli form?
+What natural features distinguish Massaciuccoli from other lakes?
+What are the main uncertainties about the current state of Massaciuccoli?
+What should I know first to understand the Lake Massaciuccoli ecosystem?

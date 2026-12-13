@@ -1,0 +1,921 @@
+Show me the latest environmental data
+give me the latest data on grassland
+which are the latest data on tree cover that you host?
+Get the current data for the lake
+Retrieve the latest dataset values
+Show all available data for the current simulation
+What data do we have for Massaciuccoli
+Display the current measurements
+Give me the latest measurements
+Show the latest recorded values
+Retrieve the current records
+What are the current values in the dataset
+Show the environmental conditions in the dataset
+Get the lake condition data
+Give me the latest environmental snapshot
+Show all variable values
+Retrieve all measured variables
+What are the measurements available now
+Show me the numbers for the current dataset
+Give me the latest numbers
+Get current lake data values
+Display the latest variable records
+Show the data summary
+Retrieve the dataset summary
+What are the dataset records
+Show the values contained in the dataset
+Give me the current environmental values
+Show recent records for the lake
+Retrieve recent measurements
+Display the current environmental records
+What values are currently loaded
+Show me the current time series data
+Give me the time series records
+Retrieve the time series values
+Show all time series measurements
+Display available time series data
+Get the current time series snapshot
+Show the records for each variable
+Retrieve measurement records for all variables
+What are the values for each environmental variable
+Show all dataset numbers
+Give me all current lake measurements
+Show temperature data
+Get the current temperature value
+Retrieve the latest temperature measurement
+What is the current water temperature
+Show me the temperature values in the dataset
+Give me temperature records
+Display the time series for temperature
+Retrieve temperature measurements
+Show the latest recorded temperature
+What numbers do we have for temperature
+Show oxygen data
+Get the current dissolved oxygen value
+Retrieve the latest oxygen measurement
+What is the current oxygen level
+Show me the oxygen values in the dataset
+Give me oxygen records
+Display the time series for dissolved oxygen
+Retrieve oxygen measurements
+Show the latest recorded oxygen value
+What numbers do we have for dissolved oxygen
+Show salinity data
+Get the current salinity value
+Retrieve the latest salinity measurement
+What is the current salinity level
+Show me the salinity values in the dataset
+Give me salinity records
+Display the time series for salinity
+Retrieve salinity measurements
+Show the latest recorded salinity
+What numbers do we have for salinity
+Show pH data
+Get the current pH value
+Retrieve the latest pH measurement
+What is the current pH level
+Show me the pH values in the dataset
+Give me pH records
+Display the time series for pH
+Retrieve pH measurements
+Show the latest recorded pH
+What numbers do we have for pH
+Show chlorophyll data
+Get the current chlorophyll value
+Retrieve the latest chlorophyll measurement
+What is the current chlorophyll concentration
+Show me the chlorophyll values in the dataset
+Give me chlorophyll records
+Display the time series for chlorophyll
+Retrieve chlorophyll measurements
+Show the latest recorded chlorophyll value
+What numbers do we have for chlorophyll
+Show nitrate data
+Get the current nitrate value
+Retrieve the latest nitrate measurement
+What is the current nitrate concentration
+Show me the nitrate values in the dataset
+Give me nitrate records
+Display the time series for nitrate
+Retrieve nitrate measurements
+Show the latest recorded nitrate value
+What numbers do we have for nitrate
+Show phosphate data
+Get the current phosphate value
+Retrieve the latest phosphate measurement
+What is the current phosphate concentration
+Show me the phosphate values in the dataset
+Give me phosphate records
+Display the time series for phosphate
+Retrieve phosphate measurements
+Show the latest recorded phosphate value
+What numbers do we have for phosphate
+Show turbidity data
+Get the current turbidity value
+Retrieve the latest turbidity measurement
+What is the current turbidity level
+Show me the turbidity values in the dataset
+Give me turbidity records
+Display the time series for turbidity
+Retrieve turbidity measurements
+Show the latest recorded turbidity
+What numbers do we have for turbidity
+Show conductivity data
+Get the current conductivity value
+Retrieve the latest conductivity measurement
+What is the current conductivity level
+Show me the conductivity values in the dataset
+Give me conductivity records
+Display the time series for conductivity
+Retrieve conductivity measurements
+Show the latest recorded conductivity
+What numbers do we have for conductivity
+Show water level data
+Get the current water level value
+Retrieve the latest water level measurement
+What is the current water level
+Show me the water level values in the dataset
+Give me water level records
+Display the time series for water level
+Retrieve water level measurements
+Show the latest recorded water level
+What numbers do we have for water level
+Show wind speed data
+Get the current wind speed value
+Retrieve the latest wind speed measurement
+What is the current wind speed
+Show me the wind speed values in the dataset
+Give me wind speed records
+Display the time series for wind speed
+Retrieve wind speed measurements
+Show the latest recorded wind speed
+What numbers do we have for wind speed
+Show rainfall data
+Get the current rainfall value
+Retrieve the latest rainfall measurement
+What is the current rainfall amount
+Show me the rainfall values in the dataset
+Give me rainfall records
+Display the time series for rainfall
+Retrieve rainfall measurements
+Show the latest recorded rainfall
+What numbers do we have for rainfall
+Show air temperature data
+Get the current air temperature value
+Retrieve the latest air temperature measurement
+What is the current air temperature
+Show me the air temperature values in the dataset
+Give me air temperature records
+Display the time series for air temperature
+Retrieve air temperature measurements
+Show the latest recorded air temperature
+What numbers do we have for air temperature
+Show humidity data
+Get the current humidity value
+Retrieve the latest humidity measurement
+What is the current humidity level
+Show me the humidity values in the dataset
+Give me humidity records
+Display the time series for humidity
+Retrieve humidity measurements
+Show the latest recorded humidity
+What numbers do we have for humidity
+Show solar radiation data
+Get the current solar radiation value
+Retrieve the latest solar radiation measurement
+What is the current solar radiation level
+Show me the solar radiation values in the dataset
+Give me solar radiation records
+Display the time series for solar radiation
+Retrieve solar radiation measurements
+Show the latest recorded solar radiation
+What numbers do we have for solar radiation
+Show flow data
+Get the current inflow value
+Retrieve the latest inflow measurement
+What is the current water inflow
+Show me the inflow values in the dataset
+Give me inflow records
+Display the time series for inflow
+Retrieve inflow measurements
+Show the latest recorded inflow
+Which environmental indicators are included in the dataset?
+What ecological variables are available for analysing the Massaciuccoli Lake Basin?
+Which climate-related variables are represented in the dataset?
+Which land-cover variables are available in the dataset?
+Which biodiversity indicators are included in the dataset?
+Which ecosystem health indicators can be analysed using the dataset?
+What environmental factors are measured for ecosystem assessment?
+Which variables describe habitat conditions in the dataset?
+Which ecological processes are represented by the available variables?
+What information does the dataset provide about ecosystem functioning?
+Which variables can be used to evaluate climate change impacts on the ecosystem?
+Which variables are available for assessing ecosystem resilience?
+Which variables can be used to estimate ecosystem risk?
+Which environmental drivers are explicitly represented in the Knowledge Base?
+Which ecological indicators can be used to monitor changes in the basin?
+Which variables describe vegetation and land cover in the dataset?
+Which hydrological variables are available in the dataset?
+Which environmental variables can be used to analyse biodiversity patterns?
+Which variables support the evaluation of ecosystem condition in the Massaciuccoli Lake Basin?
+Which ecosystem components are explicitly represented by the variables in the dataset
+Which environmental variables are available in the dataset?
+Which environmental variables are explicitly included in the dataset?
+Which environmental stressors are explicitly measured in the dataset?
+Which variables in the dataset capture the main ecological dynamics of the basin?
+Which aspects of ecosystem functioning are represented in the dataset?
+Which ecological variables are available in the dataset for ecosystem assessment?
+Which ecological variables are represented in the dataset?
+What environmental data are available for the Massaciuccoli Lake basin?
+Which variables does the digital twin contain?
+Show me the available ecosystem datasets.
+What information can I retrieve about the basin?
+List the variables in the harmonised ecosystem dataset.
+List the variables in the live dataset.
+Which climatic variables are available?
+Which biological variables are available?
+Which land-cover variables are available?
+Which variables describe human activities?
+What data are available about vegetation?
+What biodiversity information does the digital twin provide?
+Which variables describe changes in environmental conditions?
+What information is available about land use?
+What information is available about impervious surfaces?
+What tree-cover data are available?
+What grassland data are available?
+What plant-productivity data are available?
+What temperature data are available?
+What atmospheric-aridity data are available?
+What precipitation data are available?
+Which datasets describe slowly changing ecosystem conditions?
+Which datasets are periodically refreshed?
+Which variables appear in both the harmonised and live datasets?
+Which variables are available only in the harmonised ecosystem dataset?
+Which live variables include changes from the preceding year?
+What is the latest reporting year available in the live dataset?
+What period does the harmonised ecosystem dataset represent?
+What geographical area do the datasets cover?
+What spatial resolution is used for the ecosystem data?
+How many spatial cells are represented in the ecosystem dataset?
+Which coordinate reference system is used?
+Are the ecosystem variables aligned to a common spatial grid?
+What units are used for each available variable?
+Which variables are expressed as percentages?
+Which variables are encoded as presence or absence?
+Which variables are represented on a scale from zero to one?
+Which variables are measured relative to a historical baseline?
+What reference period is used for climatic changes?
+How frequently is the live dataset updated?
+What does the current land-use variable represent?
+How is current land use encoded?
+What does a current land-use value of zero mean?
+What does a current land-use value of one mean?
+What does the land use increase variable measure?
+How is land use increase encoded?
+What does a land use increase value of 0.5 represent?
+What does a land use increase value of one represent?
+What does a land use increase value of zero represent?
+What does land imperviousness increase measure?
+What units are used for land imperviousness increase?
+What does tree cover density represent?
+In what units is tree cover density expressed?
+What does the tree cover loss variable record?
+How is tree cover loss encoded?
+What does a tree cover loss value of one indicate?
+What does a tree cover loss value of zero indicate?
+What does the grassland presence variable represent?
+How is grassland presence encoded?
+What does a grassland presence value of one mean?
+What does a grassland presence value of zero mean?
+What does the grassland loss variable record?
+How is grassland loss encoded?
+What does a grassland loss value of one indicate?
+What does a grassland loss value of zero indicate?
+What does the plant-productivity variable measure?
+What units are used for plant productivity?
+What is the plant phenology index used in the dataset?
+What does the temperature increase variable represent?
+What units are used for temperature increase?
+At what height is the air temperature represented by the temperature variable?
+What baseline is used to calculate temperature increase?
+What does atmospheric aridity increase represent?
+How is potential evapotranspiration represented in the ecosystem dataset?
+What baseline is used for atmospheric aridity increase?
+What does the precipitation decrease variable measure?
+What units are used for precipitation decrease?
+What baseline is used for the precipitation variable?
+What does the animal-biodiversity variable represent?
+Which animal groups are included in the biodiversity index?
+Does the harmonised biodiversity variable describe potentially present species or observed occurrences?
+What does the live biodiversity variable measure?
+How is species richness calculated from GBIF observations?
+What is the spatial aggregation used for live species observations?
+How is live temperature change defined?
+How is live evaporation change defined?
+How is live rainfall-derived water availability expressed?
+What does the live tree-cover percentage represent?
+What does the live grassland-cover percentage represent?
+What does the live percentage of land used for human activities represent?
+Show me the latest available environmental observations.
+Give me the most recent annual summary for the basin.
+What is the latest available temperature-change value?
+Show me the latest annual temperature anomaly.
+What is the most recent temperature change relative to the historical baseline?
+What is the latest available evaporation-change value?
+Show me the latest annual evaporation change relative to the reference period.
+What is the most recent rainfall-derived water-availability value?
+Show me the latest water availability as a percentage of the historical reference.
+What is the latest available animal-biodiversity value?
+How many animal species per spatial cell are reported in the latest live summary?
+Show me the most recent average observed species richness.
+What is the latest percentage of impervious land?
+Show me the most recent land-imperviousness value.
+What is the latest tree-cover density?
+Show me the most recent percentage of tree cover.
+What is the latest grassland-cover percentage?
+Show me the most recent grassland-cover value.
+What is the latest percentage of land used for human activities?
+Show me the most recent live land-use value.
+Retrieve the latest temperature and evaporation changes.
+Show me the latest temperature change and rainfall-derived water availability.
+Give me the latest evaporation change and water-availability value.
+Retrieve the latest tree-cover and grassland-cover percentages.
+Show me the latest land-use and imperviousness percentages.
+Give me the latest animal-biodiversity and tree-cover values.
+Show me the latest animal-biodiversity and grassland-cover values.
+Retrieve the latest temperature-change and animal-biodiversity values.
+Show me the latest water-availability and animal-biodiversity values.
+Give me the latest evaporation-change and tree-cover values.
+Show me all climatic values in the latest live dataset.
+Show me all land-cover values in the latest live dataset.
+Retrieve the latest live values describing human pressure.
+Give me the latest vegetation-cover measurements.
+Show me the latest biodiversity and climatic observations.
+Retrieve the latest land-use, tree-cover, and grassland-cover percentages.
+Show me the latest imperviousness, tree-cover, and biodiversity values.
+Give me the latest temperature, evaporation, and water-availability information.
+Show me every available live variable with its current value.
+Provide the latest live values together with their units and reporting year.
+What change in temperature is reported relative to the preceding year?
+Show me the latest year-to-year temperature change.
+What change in evaporation is reported relative to the preceding year?
+Show me the latest year-to-year evaporation change.
+What change in rainfall-derived water availability is reported relative to the preceding year?
+Show me the latest year-to-year water-availability change.
+What change in animal biodiversity is reported relative to the preceding year?
+Show me the latest year-to-year change in observed species richness.
+What change in land imperviousness is reported relative to the preceding year?
+Show me the latest year-to-year imperviousness change.
+What change in tree-cover density is reported relative to the preceding year?
+Show me the latest year-to-year tree-cover change.
+What change in grassland cover is reported relative to the preceding year?
+Show me the latest year-to-year grassland-cover change.
+What change in land used for human activities is reported relative to the preceding year?
+Show me the latest year-to-year land-use change.
+List the reported annual changes for all live climatic variables.
+List the reported annual changes for all live land-cover variables.
+Show me all available changes from the preceding year.
+Which live variables increased according to the latest reported annual changes?
+Which live variables decreased according to the latest reported annual changes?
+Which live variables show no reported change from the preceding year?
+Does the latest dataset report an annual increase or decrease in temperature?
+Does the latest dataset report an annual increase or decrease in evaporation?
+Does the latest dataset report an annual increase or decrease in water availability?
+Does the latest dataset report an annual increase or decrease in animal biodiversity?
+Does the latest dataset report an annual increase or decrease in imperviousness?
+Does the latest dataset report an annual increase or decrease in tree cover?
+Does the latest dataset report an annual increase or decrease in grassland cover?
+Does the latest dataset report an annual increase or decrease in human land use?
+Show me the latest temperature value alongside its reported annual change.
+Show me the latest evaporation value alongside its reported annual change.
+Show me the latest water-availability value alongside its reported annual change.
+Show me the latest biodiversity value alongside its reported annual change.
+Show me the latest imperviousness value alongside its reported annual change.
+Show me the latest tree-cover value alongside its reported annual change.
+Show me the latest grassland-cover value alongside its reported annual change.
+Show me the latest human land-use value alongside its reported annual change.
+Give me the latest climatic values together with their changes from the preceding year.
+Give me the latest land-cover values together with their changes from the preceding year.
+Where do the harmonised ecosystem data come from?
+Which sources supply the live dataset?
+What is the source of the live temperature observations?
+What is the source of the live evaporation observations?
+What is the source of the live rainfall observations?
+Where do the live land-use data come from?
+Where do the live imperviousness data come from?
+Where do the live tree-cover data come from?
+Where do the live grassland data come from?
+Where do the live species-occurrence data come from?
+Which available observations originate from SIR Toscana?
+Which available variables are supplied through GEOscopio?
+Which biodiversity information is obtained from GBIF?
+Which variable uses the Corine Land Cover inventory?
+What temporal aggregation is applied to the live observations?
+Are the latest climatic values annual summaries or instantaneous measurements?
+What reporting period accompanies the latest biodiversity summary?
+What reporting period accompanies the latest land-cover summary?
+Are update dates available for the live data?
+Show me the available source and date information for each live variable.
+List the available variables with a short description of each.
+Show me the harmonised stressor names alongside their extended descriptions.
+Present the live variable names, units, and latest values in a table.
+Present the latest live values and their reported annual changes in a table.
+Give me a compact inventory of climatic data, including sources and reference periods.
+Give me a compact inventory of vegetation data, including definitions and units.
+Give me a compact inventory of human-pressure data, including sources and encodings.
+Show me how biodiversity is represented in the harmonised and live datasets.
+List the available historical-baseline comparisons separately from the reported year-to-year changes.
+Give me a complete data summary covering available variables, latest observations, annual changes, sources, and reporting periods.
+Show me the latest environmental data
+give me the latest data on grassland
+which are the latest data on tree cover that you host?
+Get the current data for the lake
+Retrieve the latest dataset values
+Show all available data for the current simulation
+What data do we have for Massaciuccoli
+Display the current measurements
+Give me the latest measurements
+Show the latest recorded values
+Retrieve the current records
+What are the current values in the dataset
+Show the environmental conditions in the dataset
+Get the lake condition data
+Give me the latest environmental snapshot
+Show all variable values
+Retrieve all measured variables
+What are the measurements available now
+Show me the numbers for the current dataset
+Give me the latest numbers
+Get current lake data values
+Display the latest variable records
+Show the data summary
+Retrieve the dataset summary
+What are the dataset records
+Show the values contained in the dataset
+Give me the current environmental values
+Show recent records for the lake
+Retrieve recent measurements
+Display the current environmental records
+What values are currently loaded
+Show me the current time series data
+Give me the time series records
+Retrieve the time series values
+Show all time series measurements
+Display available time series data
+Get the current time series snapshot
+Show the records for each variable
+Retrieve measurement records for all variables
+What are the values for each environmental variable
+Show all dataset numbers
+Give me all current lake measurements
+Show temperature data
+Get the current temperature value
+Retrieve the latest temperature measurement
+What is the current water temperature
+Show me the temperature values in the dataset
+Give me temperature records
+Display the time series for temperature
+Retrieve temperature measurements
+Show the latest recorded temperature
+What numbers do we have for temperature
+Show oxygen data
+Get the current dissolved oxygen value
+Retrieve the latest oxygen measurement
+What is the current oxygen level
+Show me the oxygen values in the dataset
+Give me oxygen records
+Display the time series for dissolved oxygen
+Retrieve oxygen measurements
+Show the latest recorded oxygen value
+What numbers do we have for dissolved oxygen
+Show salinity data
+Get the current salinity value
+Retrieve the latest salinity measurement
+What is the current salinity level
+Show me the salinity values in the dataset
+Give me salinity records
+Display the time series for salinity
+Retrieve salinity measurements
+Show the latest recorded salinity
+What numbers do we have for salinity
+Show pH data
+Get the current pH value
+Retrieve the latest pH measurement
+What is the current pH level
+Show me the pH values in the dataset
+Give me pH records
+Display the time series for pH
+Retrieve pH measurements
+Show the latest recorded pH
+What numbers do we have for pH
+Show chlorophyll data
+Get the current chlorophyll value
+Retrieve the latest chlorophyll measurement
+What is the current chlorophyll concentration
+Show me the chlorophyll values in the dataset
+Give me chlorophyll records
+Display the time series for chlorophyll
+Retrieve chlorophyll measurements
+Show the latest recorded chlorophyll value
+What numbers do we have for chlorophyll
+Show nitrate data
+Get the current nitrate value
+Retrieve the latest nitrate measurement
+What is the current nitrate concentration
+Show me the nitrate values in the dataset
+Give me nitrate records
+Display the time series for nitrate
+Retrieve nitrate measurements
+Show the latest recorded nitrate value
+What numbers do we have for nitrate
+Show phosphate data
+Get the current phosphate value
+Retrieve the latest phosphate measurement
+What is the current phosphate concentration
+Show me the phosphate values in the dataset
+Give me phosphate records
+Display the time series for phosphate
+Retrieve phosphate measurements
+Show the latest recorded phosphate value
+What numbers do we have for phosphate
+Show turbidity data
+Get the current turbidity value
+Retrieve the latest turbidity measurement
+What is the current turbidity level
+Show me the turbidity values in the dataset
+Give me turbidity records
+Display the time series for turbidity
+Retrieve turbidity measurements
+Show the latest recorded turbidity
+What numbers do we have for turbidity
+Show conductivity data
+Get the current conductivity value
+Retrieve the latest conductivity measurement
+What is the current conductivity level
+Show me the conductivity values in the dataset
+Give me conductivity records
+Display the time series for conductivity
+Retrieve conductivity measurements
+Show the latest recorded conductivity
+What numbers do we have for conductivity
+Show water level data
+Get the current water level value
+Retrieve the latest water level measurement
+What is the current water level
+Show me the water level values in the dataset
+Give me water level records
+Display the time series for water level
+Retrieve water level measurements
+Show the latest recorded water level
+What numbers do we have for water level
+Show wind speed data
+Get the current wind speed value
+Retrieve the latest wind speed measurement
+What is the current wind speed
+Show me the wind speed values in the dataset
+Give me wind speed records
+Display the time series for wind speed
+Retrieve wind speed measurements
+Show the latest recorded wind speed
+What numbers do we have for wind speed
+Show rainfall data
+Get the current rainfall value
+Retrieve the latest rainfall measurement
+What is the current rainfall amount
+Show me the rainfall values in the dataset
+Give me rainfall records
+Display the time series for rainfall
+Retrieve rainfall measurements
+Show the latest recorded rainfall
+What numbers do we have for rainfall
+Show air temperature data
+Get the current air temperature value
+Retrieve the latest air temperature measurement
+What is the current air temperature
+Show me the air temperature values in the dataset
+Give me air temperature records
+Display the time series for air temperature
+Retrieve air temperature measurements
+Show the latest recorded air temperature
+What numbers do we have for air temperature
+Show humidity data
+Get the current humidity value
+Retrieve the latest humidity measurement
+What is the current humidity level
+Show me the humidity values in the dataset
+Give me humidity records
+Display the time series for humidity
+Retrieve humidity measurements
+Show the latest recorded humidity
+What numbers do we have for humidity
+Show solar radiation data
+Get the current solar radiation value
+Retrieve the latest solar radiation measurement
+What is the current solar radiation level
+Show me the solar radiation values in the dataset
+Give me solar radiation records
+Display the time series for solar radiation
+Retrieve solar radiation measurements
+Show the latest recorded solar radiation
+What numbers do we have for solar radiation
+Show flow data
+Get the current inflow value
+Retrieve the latest inflow measurement
+What is the current water inflow
+Show me the inflow values in the dataset
+Give me inflow records
+Display the time series for inflow
+Retrieve inflow measurements
+Show the latest recorded inflow
+Which environmental indicators are included in the dataset?
+What ecological variables are available for analysing the Massaciuccoli Lake Basin?
+Which climate-related variables are represented in the dataset?
+Which land-cover variables are available in the dataset?
+Which biodiversity indicators are included in the dataset?
+Which ecosystem health indicators can be analysed using the dataset?
+What environmental factors are measured for ecosystem assessment?
+Which variables describe habitat conditions in the dataset?
+Which ecological processes are represented by the available variables?
+What information does the dataset provide about ecosystem functioning?
+Which variables can be used to evaluate climate change impacts on the ecosystem?
+Which variables are available for assessing ecosystem resilience?
+Which variables can be used to estimate ecosystem risk?
+Which environmental drivers are explicitly represented in the Knowledge Base?
+Which ecological indicators can be used to monitor changes in the basin?
+Which variables describe vegetation and land cover in the dataset?
+Which hydrological variables are available in the dataset?
+Which environmental variables can be used to analyse biodiversity patterns?
+Which variables support the evaluation of ecosystem condition in the Massaciuccoli Lake Basin?
+Which ecosystem components are explicitly represented by the variables in the dataset
+Which environmental variables are available in the dataset?
+Which environmental variables are explicitly included in the dataset?
+Which environmental stressors are explicitly measured in the dataset?
+Which variables in the dataset capture the main ecological dynamics of the basin?
+Which aspects of ecosystem functioning are represented in the dataset?
+Which ecological variables are available in the dataset for ecosystem assessment?
+Which ecological variables are represented in the dataset?
+What environmental data are available for the Massaciuccoli Lake basin?
+Which variables does the digital twin contain?
+Show me the available ecosystem datasets.
+What information can I retrieve about the basin?
+List the variables in the harmonised ecosystem dataset.
+List the variables in the live dataset.
+Which climatic variables are available?
+Which biological variables are available?
+Which land-cover variables are available?
+Which variables describe human activities?
+What data are available about vegetation?
+What biodiversity information does the digital twin provide?
+Which variables describe changes in environmental conditions?
+What information is available about land use?
+What information is available about impervious surfaces?
+What tree-cover data are available?
+What grassland data are available?
+What plant-productivity data are available?
+What temperature data are available?
+What atmospheric-aridity data are available?
+What precipitation data are available?
+Which datasets describe slowly changing ecosystem conditions?
+Which datasets are periodically refreshed?
+Which variables appear in both the harmonised and live datasets?
+Which variables are available only in the harmonised ecosystem dataset?
+Which live variables include changes from the preceding year?
+What is the latest reporting year available in the live dataset?
+What period does the harmonised ecosystem dataset represent?
+What geographical area do the datasets cover?
+What spatial resolution is used for the ecosystem data?
+How many spatial cells are represented in the ecosystem dataset?
+Which coordinate reference system is used?
+Are the ecosystem variables aligned to a common spatial grid?
+What units are used for each available variable?
+Which variables are expressed as percentages?
+Which variables are encoded as presence or absence?
+Which variables are represented on a scale from zero to one?
+Which variables are measured relative to a historical baseline?
+What reference period is used for climatic changes?
+How frequently is the live dataset updated?
+What does the current land-use variable represent?
+How is current land use encoded?
+What does a current land-use value of zero mean?
+What does a current land-use value of one mean?
+What does the land use increase variable measure?
+How is land use increase encoded?
+What does a land use increase value of 0.5 represent?
+What does a land use increase value of one represent?
+What does a land use increase value of zero represent?
+What does land imperviousness increase measure?
+What units are used for land imperviousness increase?
+What does tree cover density represent?
+In what units is tree cover density expressed?
+What does the tree cover loss variable record?
+How is tree cover loss encoded?
+What does a tree cover loss value of one indicate?
+What does a tree cover loss value of zero indicate?
+What does the grassland presence variable represent?
+How is grassland presence encoded?
+What does a grassland presence value of one mean?
+What does a grassland presence value of zero mean?
+What does the grassland loss variable record?
+How is grassland loss encoded?
+What does a grassland loss value of one indicate?
+What does a grassland loss value of zero indicate?
+What does the plant-productivity variable measure?
+What units are used for plant productivity?
+What is the plant phenology index used in the dataset?
+What does the temperature increase variable represent?
+What units are used for temperature increase?
+At what height is the air temperature represented by the temperature variable?
+What baseline is used to calculate temperature increase?
+What does atmospheric aridity increase represent?
+How is potential evapotranspiration represented in the ecosystem dataset?
+What baseline is used for atmospheric aridity increase?
+What does the precipitation decrease variable measure?
+What units are used for precipitation decrease?
+What baseline is used for the precipitation variable?
+What does the animal-biodiversity variable represent?
+Which animal groups are included in the biodiversity index?
+Does the harmonised biodiversity variable describe potentially present species or observed occurrences?
+What does the live biodiversity variable measure?
+How is species richness calculated from GBIF observations?
+What is the spatial aggregation used for live species observations?
+How is live temperature change defined?
+How is live evaporation change defined?
+How is live rainfall-derived water availability expressed?
+What does the live tree-cover percentage represent?
+What does the live grassland-cover percentage represent?
+What does the live percentage of land used for human activities represent?
+Show me the latest available environmental observations.
+Give me the most recent annual summary for the basin.
+What is the latest available temperature-change value?
+Show me the latest annual temperature anomaly.
+What is the most recent temperature change relative to the historical baseline?
+What is the latest available evaporation-change value?
+Show me the latest annual evaporation change relative to the reference period.
+What is the most recent rainfall-derived water-availability value?
+Show me the latest water availability as a percentage of the historical reference.
+What is the latest available animal-biodiversity value?
+How many animal species per spatial cell are reported in the latest live summary?
+Show me the most recent average observed species richness.
+What is the latest percentage of impervious land?
+Show me the most recent land-imperviousness value.
+What is the latest tree-cover density?
+Show me the most recent percentage of tree cover.
+What is the latest grassland-cover percentage?
+Show me the most recent grassland-cover value.
+What is the latest percentage of land used for human activities?
+Show me the most recent live land-use value.
+Retrieve the latest temperature and evaporation changes.
+Show me the latest temperature change and rainfall-derived water availability.
+Give me the latest evaporation change and water-availability value.
+Retrieve the latest tree-cover and grassland-cover percentages.
+Show me the latest land-use and imperviousness percentages.
+Give me the latest animal-biodiversity and tree-cover values.
+Show me the latest animal-biodiversity and grassland-cover values.
+Retrieve the latest temperature-change and animal-biodiversity values.
+Show me the latest water-availability and animal-biodiversity values.
+Give me the latest evaporation-change and tree-cover values.
+Show me all climatic values in the latest live dataset.
+Show me all land-cover values in the latest live dataset.
+Retrieve the latest live values describing human pressure.
+Give me the latest vegetation-cover measurements.
+Show me the latest biodiversity and climatic observations.
+Retrieve the latest land-use, tree-cover, and grassland-cover percentages.
+Show me the latest imperviousness, tree-cover, and biodiversity values.
+Give me the latest temperature, evaporation, and water-availability information.
+Show me every available live variable with its current value.
+Provide the latest live values together with their units and reporting year.
+What change in temperature is reported relative to the preceding year?
+Show me the latest year-to-year temperature change.
+What change in evaporation is reported relative to the preceding year?
+Show me the latest year-to-year evaporation change.
+What change in rainfall-derived water availability is reported relative to the preceding year?
+Show me the latest year-to-year water-availability change.
+What change in animal biodiversity is reported relative to the preceding year?
+Show me the latest year-to-year change in observed species richness.
+What change in land imperviousness is reported relative to the preceding year?
+Show me the latest year-to-year imperviousness change.
+What change in tree-cover density is reported relative to the preceding year?
+Show me the latest year-to-year tree-cover change.
+What change in grassland cover is reported relative to the preceding year?
+Show me the latest year-to-year grassland-cover change.
+What change in land used for human activities is reported relative to the preceding year?
+Show me the latest year-to-year land-use change.
+List the reported annual changes for all live climatic variables.
+List the reported annual changes for all live land-cover variables.
+Show me all available changes from the preceding year.
+Which live variables increased according to the latest reported annual changes?
+Which live variables decreased according to the latest reported annual changes?
+Which live variables show no reported change from the preceding year?
+Does the latest dataset report an annual increase or decrease in temperature?
+Does the latest dataset report an annual increase or decrease in evaporation?
+Does the latest dataset report an annual increase or decrease in water availability?
+Does the latest dataset report an annual increase or decrease in animal biodiversity?
+Does the latest dataset report an annual increase or decrease in imperviousness?
+Does the latest dataset report an annual increase or decrease in tree cover?
+Does the latest dataset report an annual increase or decrease in grassland cover?
+Does the latest dataset report an annual increase or decrease in human land use?
+Show me the latest temperature value alongside its reported annual change.
+Show me the latest evaporation value alongside its reported annual change.
+Show me the latest water-availability value alongside its reported annual change.
+Show me the latest biodiversity value alongside its reported annual change.
+Show me the latest imperviousness value alongside its reported annual change.
+Show me the latest tree-cover value alongside its reported annual change.
+Show me the latest grassland-cover value alongside its reported annual change.
+Show me the latest human land-use value alongside its reported annual change.
+Give me the latest climatic values together with their changes from the preceding year.
+Give me the latest land-cover values together with their changes from the preceding year.
+Where do the harmonised ecosystem data come from?
+Which sources supply the live dataset?
+What is the source of the live temperature observations?
+What is the source of the live evaporation observations?
+What is the source of the live rainfall observations?
+Where do the live land-use data come from?
+Where do the live imperviousness data come from?
+Where do the live tree-cover data come from?
+Where do the live grassland data come from?
+Where do the live species-occurrence data come from?
+Which available observations originate from SIR Toscana?
+Which available variables are supplied through GEOscopio?
+Which biodiversity information is obtained from GBIF?
+Which variable uses the Corine Land Cover inventory?
+What temporal aggregation is applied to the live observations?
+Are the latest climatic values annual summaries or instantaneous measurements?
+What reporting period accompanies the latest biodiversity summary?
+What reporting period accompanies the latest land-cover summary?
+Are update dates available for the live data?
+Show me the available source and date information for each live variable.
+List the available variables with a short description of each.
+Show me the harmonised stressor names alongside their extended descriptions.
+Present the live variable names, units, and latest values in a table.
+Present the latest live values and their reported annual changes in a table.
+Give me a compact inventory of climatic data, including sources and reference periods.
+Give me a compact inventory of vegetation data, including definitions and units.
+Give me a compact inventory of human-pressure data, including sources and encodings.
+Show me how biodiversity is represented in the harmonised and live datasets.
+List the available historical-baseline comparisons separately from the reported year-to-year changes.
+Give me a complete data summary covering available variables, latest observations, annual changes, sources, and reporting periods.
+Retrieve the stored values for Land imperviousness increase.
+What does the Land imperviousness increase field mean in the backend dataset?
+Show the available units or encoding for Land imperviousness increase.
+Give me the most recent available record for Land imperviousness increase, including its reporting period if provided.
+Is Land imperviousness increase included among the variables available from this system?
+Retrieve the stored values for Tree cover density.
+What does the Tree cover density field mean in the backend dataset?
+Show the available units or encoding for Tree cover density.
+Give me the most recent available record for Tree cover density, including its reporting period if provided.
+Is Tree cover density included among the variables available from this system?
+Retrieve the stored values for Tree cover loss.
+What does the Tree cover loss field mean in the backend dataset?
+Show the available units or encoding for Tree cover loss.
+Give me the most recent available record for Tree cover loss, including its reporting period if provided.
+Is Tree cover loss included among the variables available from this system?
+Retrieve the stored values for Grassland presence.
+What does the Grassland presence field mean in the backend dataset?
+Show the available units or encoding for Grassland presence.
+Give me the most recent available record for Grassland presence, including its reporting period if provided.
+Is Grassland presence included among the variables available from this system?
+Retrieve the stored values for Grassland loss.
+What does the Grassland loss field mean in the backend dataset?
+Show the available units or encoding for Grassland loss.
+Give me the most recent available record for Grassland loss, including its reporting period if provided.
+Is Grassland loss included among the variables available from this system?
+Retrieve the stored values for Current land use.
+What does the Current land use field mean in the backend dataset?
+Show the available units or encoding for Current land use.
+Give me the most recent available record for Current land use, including its reporting period if provided.
+Is Current land use included among the variables available from this system?
+Retrieve the stored values for Plant productivity.
+What does the Plant productivity field mean in the backend dataset?
+Show the available units or encoding for Plant productivity.
+Give me the most recent available record for Plant productivity, including its reporting period if provided.
+Is Plant productivity included among the variables available from this system?
+Retrieve the stored values for Temperature increase.
+What does the Temperature increase field mean in the backend dataset?
+Show the available units or encoding for Temperature increase.
+Give me the most recent available record for Temperature increase, including its reporting period if provided.
+Is Temperature increase included among the variables available from this system?
+Retrieve the stored values for Atmospheric aridity increase.
+What does the Atmospheric aridity increase field mean in the backend dataset?
+Show the available units or encoding for Atmospheric aridity increase.
+Give me the most recent available record for Atmospheric aridity increase, including its reporting period if provided.
+Is Atmospheric aridity increase included among the variables available from this system?
+Retrieve the stored values for Precipitation loss.
+What does the Precipitation loss field mean in the backend dataset?
+Show the available units or encoding for Precipitation loss.
+Give me the most recent available record for Precipitation loss, including its reporting period if provided.
+Is Precipitation loss included among the variables available from this system?
+Retrieve the stored values for Biodiversity.
+What does the Biodiversity field mean in the backend dataset?
+Show the available units or encoding for Biodiversity.
+Give me the most recent available record for Biodiversity, including its reporting period if provided.
+Is Biodiversity included among the variables available from this system?
+Retrieve the stored values for Land use increase.
+What does the Land use increase field mean in the backend dataset?
+Show the available units or encoding for Land use increase.
+Give me the most recent available record for Land use increase, including its reporting period if provided.
+Is Land use increase included among the variables available from this system?
+Retrieve the stored values for Ecosystem risk.
+What does the Ecosystem risk field mean in the backend dataset?
+Show the available units or encoding for Ecosystem risk.
+Give me the most recent available record for Ecosystem risk, including its reporting period if provided.
+Is Ecosystem risk included among the variables available from this system?

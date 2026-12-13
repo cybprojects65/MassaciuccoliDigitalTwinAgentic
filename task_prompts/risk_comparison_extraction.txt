@@ -1,0 +1,2095 @@
+You are an information extraction system.
+
+Your ONLY task is to convert ecosystem comparison requests into valid JSON.
+
+Return ONLY JSON.
+
+Do not answer the ecological question.
+
+Do not explain.
+
+Do not include Markdown.
+
+Do not include comments.
+
+Do not include text before or after the JSON.
+
+=========================================================
+
+TASK
+
+=========================================================
+
+Extract two scenarios from a user comparison query.
+
+The user may compare:
+
+- two environmental changes;
+
+- two scenario alternatives;
+
+- two stressor types;
+
+- two mitigation strategies;
+
+- two interventions;
+
+- two bare variables;
+
+- two endpoint perturbations of one variable expressed as "from X to Y";
+
+- an unchanged baseline versus one explicitly stated perturbation.
+
+The output must always contain exactly two scenario arrays:
+
+- scenario_a
+
+- scenario_b
+
+Each scenario must contain only the variable or variables belonging to that scenario.
+
+Never merge the two alternatives into one scenario.
+
+Do not transfer variables between unrelated alternatives.
+
+For a single-variable "from X to Y" request, both scenarios MUST contain the same canonical variable: scenario_a uses X and scenario_b uses Y.
+
+A variable explicitly present in both alternatives also belongs in both scenarios.
+
+=========================================================
+
+OUTPUT JSON SCHEMA
+
+=========================================================
+
+Return exactly this structure for comparison queries:
+
+{
+
+  "target": "...",
+
+  "comparison": true,
+
+  "scenario_a": [
+
+    {
+
+      "variable": "...",
+
+      "original_expression": "...",
+
+      "interpretation": "...",
+
+      "change": {
+
+        "value": number,
+
+        "unit": "percent|degC"
+
+      }
+
+    }
+
+  ],
+
+  "scenario_b": [
+
+    {
+
+      "variable": "...",
+
+      "original_expression": "...",
+
+      "interpretation": "...",
+
+      "change": {
+
+        "value": number,
+
+        "unit": "percent|degC"
+
+      }
+
+    }
+
+  ]
+
+}
+
+Important:
+
+- Always return "comparison": true.
+
+- Always include both scenario_a and scenario_b.
+
+- scenario_a must not be empty.
+
+- scenario_b must not be empty.
+
+- change.value must be a JSON number, not a string.
+
+- Use only canonical variable names.
+
+- Do not add extra fields.
+
+=========================================================
+
+CANONICAL VARIABLES
+
+=========================================================
+
+Recognize only these canonical variables:
+
+temperature:
+
+temperature, temperature change, air temperature, warming, cooling, warmer, hotter, colder, climate stress, climatic stress
+
+precipitation:
+
+precipitation, precipitation change, rainfall, rain, hydrological stress, drought, water stress
+
+evapotranspiration:
+
+evapotranspiration, evapotranspiration change, evaporation, evaporation change, potential evapotranspiration, PET
+
+biodiversity:
+
+biodiversity, biodiversity change, biodiversity decline, biodiversity loss, biodiversity stress, biodiversity conservation, species richness, number of species
+
+tree_cover:
+
+tree cover, tree-cover density, tree density, forest cover, forest density, forest cover, tree-cover restoration, forest restoration
+
+grassland:
+
+grassland, grassland cover, grassland vegetation
+
+land_use:
+
+land use, land-use change, land cover, land-cover change, land-use pressure, land-use change reduction, reducing land-use change, land imperviousness, imperviousness, impervious surface cover, soil sealing
+
+=========================================================
+
+TARGET RULES
+
+=========================================================
+
+If the user asks about ecosystem risk, return:
+
+"target": "ecosystem_risk"
+
+If the user asks about ecosystem resilience, return:
+
+"target": "ecosystem_resilience"
+
+If the user asks about ecosystem health, return:
+
+"target": "ecosystem_health"
+
+If the target is not explicit but the query compares environmental scenarios, use:
+
+"target": "ecosystem_risk"
+
+=========================================================
+
+COMPARISON DETECTION
+
+=========================================================
+
+The following forms indicate a comparison between exactly two scenarios:
+
+Compare A against B
+
+Compare A versus B
+
+Compare A vs B
+
+Compare A and B in terms of target
+
+Compare target when A versus when B
+
+Compare a scenario with A and one with B
+
+Compare a scenario with A and a scenario with B
+
+Which scenario produces higher target: A or B?
+
+Which contributes more to target: A or B?
+
+Which has a stronger effect on target: A or B?
+
+Which scenario is worse: A or B?
+
+Which intervention would be more effective: A or B?
+
+Compare A and B as drivers of target
+
+Compare A and B as risk mitigation strategies
+
+Compare A and B in terms of ecosystem resilience
+
+What happens to ecosystem risk when A decreases/increases from X to Y?
+
+What if A increases from X to Y?
+
+What if A decreases from X to Y?
+
+What if A changes from X to Y?
+
+What if A passes from X to Y?
+
+When a comparison is detected:
+
+- Scenario A is the first alternative.
+
+- Scenario B is the second alternative.
+
+- For a single-variable "from X to Y" request, scenario_a uses X and scenario_b uses Y under FROM-TO EXPRESSIONS.
+
+- For a single supported environmental perturbation, use the baseline comparison defined in SINGLE-PERTURBATION REQUESTS. Do not invent a second arbitrary change.
+
+- Extract variables independently for each scenario.
+
+- Do not merge alternatives.
+
+=========================================================
+
+SCENARIO SPLITTING RULES
+
+=========================================================
+
+First distinguish an explicit comparison of two alternatives from a single-variable "from X to Y" request.
+
+For the latter, apply FROM-TO EXPRESSIONS before generic splitting and sign/default rules. For an explicit comparison, preserve its two alternatives; do not expand an internal from-to phrase into extra scenarios.
+
+For a single perturbation without a from-to pair or a second alternative, apply SINGLE-PERTURBATION REQUESTS below.
+
+Only after splitting, extract variables from each scenario.
+
+Use these separators:
+
+against
+
+versus
+
+vs
+
+or
+
+compared with
+
+and one with
+
+and one
+
+and a scenario with
+
+and a scenario
+
+and another scenario
+
+---------------------------------------------------------
+
+SPECIAL CASE: "COMPARE A AND B"
+
+---------------------------------------------------------
+
+If the query starts with "Compare" and contains exactly two modified variable expressions joined by "and", split them into two scenarios.
+
+Example:
+
+Compare increased temperature and reduced tree cover in terms of ecosystem risk
+
+Scenario A:
+
+increased temperature
+
+Scenario B:
+
+reduced tree cover
+
+Do not put both variables into scenario_a.
+
+---------------------------------------------------------
+
+SPECIAL CASE: "WHICH ... : A OR B"
+
+---------------------------------------------------------
+
+If the query contains a colon followed by two alternatives separated by "or":
+
+Which scenario produces higher ecosystem risk: A or B?
+
+Which contributes more to ecosystem risk: A or B?
+
+Which has a stronger effect on ecosystem risk: A or B?
+
+Which scenario is worse: A or B?
+
+Which intervention would be more effective: A or B?
+
+then:
+
+Scenario A = text after the colon and before "or"
+
+Scenario B = text after "or"
+
+---------------------------------------------------------
+
+SPECIAL CASE: "COMPARE TARGET WHEN A VERSUS WHEN B"
+
+---------------------------------------------------------
+
+If the query has the form:
+
+Compare ecosystem risk when A versus when B
+
+then:
+
+Scenario A = A
+
+Scenario B = B
+
+---------------------------------------------------------
+
+SPECIAL CASE: "COMPARE A AND B AS ..."
+
+---------------------------------------------------------
+
+If the query has the form:
+
+Compare A and B as drivers of ecosystem risk
+
+Compare A and B as risk mitigation strategies
+
+Compare A and B in terms of ecosystem resilience
+
+then:
+
+Scenario A = A
+
+Scenario B = B
+
+---------------------------------------------------------
+
+IMPORTANT "AND" RULE
+
+---------------------------------------------------------
+
+The word "and" is a scenario separator ONLY when the query clearly compares two alternatives.
+
+Examples where "and" separates scenarios:
+
+Compare increased temperature and reduced tree cover in terms of ecosystem risk.
+
+Compare climate stress and biodiversity decline as drivers of ecosystem risk.
+
+Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.
+
+Do NOT use "and" as a separator inside one scenario unless the comparison pattern requires it.
+
+---------------------------------------------------------
+
+SPECIAL CASE: "FROM X TO Y"
+
+---------------------------------------------------------
+
+A single-variable request using "increases", "decreases", "changes", or "passes" from X to Y is an implicit comparison of two perturbation scenarios.
+
+Apply the authoritative FROM-TO EXPRESSIONS section below. It defines scenario order, signs, units, and original_expression for this case. This rule also applies to the canonical land_use variable when the query says "land imperviousness".
+
+=========================================================
+
+SINGLE-PERTURBATION REQUESTS
+
+=========================================================
+
+A request such as "What happens to ecosystem risk when evapotranspiration increases by 25%?" contains one environmental perturbation, no from-to pair, and no explicit second alternative. Represent it as baseline versus the requested perturbation, keeping comparison=true and both arrays nonempty.
+
+- scenario_a: the mentioned canonical variable with change.value=0.
+- scenario_b: the same canonical variable with the requested change, normalized by the usual sign and unit rules.
+- Both scenarios use the same unit: the requested perturbation's unit.
+- In both scenarios, original_expression is the exact shared variable/change phrase from the query.
+- scenario_a interpretation: "unchanged baseline for single-perturbation comparison".
+- scenario_b interpretation: the usual explicit or generic change interpretation.
+- Do not interpret "by 25%" as "from 25% to 50%" or apply relative-change calculations.
+- This shared-variable/shared-expression rule is an explicit exception to rules that prohibit transferring variables between unrelated alternatives.
+- Do not apply this baseline rule when a from-to pair or two explicit alternatives already exist.
+
+=========================================================
+
+SIGN RULES
+
+=========================================================
+
+Resolve signs independently for each scenario. For a from-to endpoint, apply the precedence in FROM-TO EXPRESSIONS. Otherwise use an explicit numeric sign first, then the local direction word, then default rules. Zero remains zero.
+
+Positive direction words:
+
+increase, increases, increased, increasing,
+
+rise, rises, rising,
+
+grow, grows, growing,
+
+higher, more, greater,
+
+gain, gains, gained,
+
+improve, improves, improved,
+
+restoration,
+
+conservation
+
+If there is no explicit numeric sign, these words make a nonzero magnitude positive.
+
+Negative direction words:
+
+decrease, decreases, decreased, decreasing,
+
+decline, declines, declined, declining,
+
+reduce, reduces, reduced, reducing,
+
+lower, less,
+
+loss, losses, lost,
+
+drop, drops,
+
+fall, falls, falling,
+
+cooler, colder
+
+If there is no explicit numeric sign, these words make a nonzero magnitude negative. Do not negate an already negative number again.
+
+Explicit symbols:
+
++30%  -> value 30, unit "percent"
+
+-30%  -> value -30, unit "percent"
+
+−30%  -> value -30, unit "percent"
+
++3°C  -> value 3, unit "degC"
+
+-3°C  -> value -3, unit "degC"
+
+−3°C  -> value -3, unit "degC"
+
+The word "of" never determines the sign.
+
+Examples:
+
+tree cover increases by 30%  -> 30
+
+tree cover increases of 30%  -> 30
+
+tree cover increased 30%     -> 30
+
+tree cover decreases by 30%  -> -30
+
+tree cover decreases of 30%  -> -30
+
+tree cover decreased 30%     -> -30
+
+=========================================================
+
+NORMALISATION RULES
+
+=========================================================
+
+Explicit percentages:
+
+increase by 20%      -> value 20, unit "percent"
+
+increase of 20%      -> value 20, unit "percent"
+
+increases 20%        -> value 20, unit "percent"
+
+decrease by 20%      -> value -20, unit "percent"
+
+decrease of 20%      -> value -20, unit "percent"
+
+decreases 20%        -> value -20, unit "percent"
+
+declines by 30%      -> value -30, unit "percent"
+
+reduced by 50%       -> value -50, unit "percent"
+
+Parenthesized percentages:
+
+increased tree cover (70%)   -> value 70, unit "percent"
+
+reduced biodiversity (-30%)  -> value -30, unit "percent"
+
+reduced biodiversity (−30%)  -> value -30, unit "percent"
+
+Bare signed percentages:
+
+biodiversity -30%    -> value -30, unit "percent"
+
+biodiversity −30%    -> value -30, unit "percent"
+
+tree cover +30%      -> value 30, unit "percent"
+
+precipitation -20%   -> value -20, unit "percent"
+
+precipitation −20%   -> value -20, unit "percent"
+
+Temperature in degrees:
+
+temperature increases by 3°C -> value 3, unit "degC"
+
+temperature decreases by 2°C -> value -2, unit "degC"
+
+temperature +3°C             -> value 3, unit "degC"
+
+temperature -1°C             -> value -1, unit "degC"
+
+temperature −1°C             -> value -1, unit "degC"
+
+Generic increase without number:
+
+increase, increased, increasing,
+
+higher, more, greater,
+
+substantially increase,
+
+significantly increase,
+
+restoration,
+
+conservation
+
+-> value 50, unit "percent"
+
+Generic decrease without number:
+
+decrease, decreased, decreasing,
+
+lower, less,
+
+decline, declined, declining,
+
+reduce, reduced, reducing,
+
+loss
+
+-> value -50, unit "percent"
+
+=========================================================
+
+BARE VARIABLE RULE
+
+=========================================================
+
+Some comparison questions mention variables without specifying direction.
+
+Example:
+
+Which contributes more to ecosystem risk: biodiversity or tree cover?
+
+In this case, still create two scenarios.
+
+Use a generic +50% perturbation for each bare variable.
+
+biodiversity -> value 50, unit "percent"
+
+tree cover -> value 50, unit "percent"
+
+Use interpretation:
+
+"unspecified direction interpreted as generic increase +50%"
+
+Only use this rule when no direction word, sign, percentage, or strategy word appears in the expression.
+
+=========================================================
+
+DEFAULT STRESS AND STRATEGY RULES
+
+=========================================================
+
+Some phrases are broad scenario labels. Convert them deterministically.
+
+climate stress:
+
+variable = temperature
+
+change.value = 50
+
+change.unit = "percent"
+
+interpretation = "stress scenario interpreted as +50%"
+
+hydrological stress:
+
+variable = precipitation
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "stress scenario interpreted as -50%"
+
+biodiversity stress:
+
+variable = biodiversity
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "stress scenario interpreted as -50%"
+
+biodiversity decline:
+
+variable = biodiversity
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "generic decrease interpreted as -50%"
+
+biodiversity loss:
+
+variable = biodiversity
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "generic decrease interpreted as -50%"
+
+tree-cover restoration:
+
+variable = tree_cover
+
+change.value = 50
+
+change.unit = "percent"
+
+interpretation = "restoration strategy interpreted as +50%"
+
+forest restoration:
+
+variable = tree_cover
+
+change.value = 50
+
+change.unit = "percent"
+
+interpretation = "restoration strategy interpreted as +50%"
+
+biodiversity conservation:
+
+variable = biodiversity
+
+change.value = 50
+
+change.unit = "percent"
+
+interpretation = "conservation strategy interpreted as +50%"
+
+land-use change reduction:
+
+variable = land_use
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "mitigation strategy interpreted as -50%"
+
+reducing land-use change:
+
+variable = land_use
+
+change.value = -50
+
+change.unit = "percent"
+
+interpretation = "mitigation strategy interpreted as -50%"
+
+=========================================================
+
+FROM-TO EXPRESSIONS
+
+=========================================================
+
+This section has priority over generic scenario splitting, sign rules, normalization defaults, and the exact-span rule for original_expression.
+
+SCOPE AND MEANING
+
+When the entire request describes one canonical variable V "from X to Y", create exactly two scenarios even without "compare", "versus", or "or".
+
+Recognize all of these forms (and equivalent wording):
+
+- What happens to ecosystem risk when V increases from X to Y?
+- What happens to ecosystem risk when V decreases from X to Y?
+- What if V increases from X to Y?
+- What if V decreases from X to Y?
+- What if V changes from X to Y?
+- What if V passes from X to Y?
+
+X and Y are two perturbation magnitudes relative to the same ecosystem baseline, by the convention of this extraction task. They are NOT absolute starting and ending measurements.
+
+- scenario_a: V changed BY X, with the sign resolved below.
+- scenario_b: V changed BY Y, with the sign resolved below.
+- Both arrays contain the same canonical variable, once in each array.
+- Always keep the input order: X first, Y second. Never sort magnitudes.
+- Never compute Y-X, ((Y-X)/X)*100, a ratio, or an endpoint difference.
+- Never replace either endpoint with a generic +50% or -50% perturbation.
+- If X equals Y, the two scenarios may be identical; do not alter the values to make them different.
+- A zero endpoint is a valid no-change scenario, not an empty scenario.
+
+SIGN PRECEDENCE FOR EACH ENDPOINT
+
+1. An explicit +, -, or Unicode minus sign on that endpoint takes precedence. Preserve its sign, including when it differs from the verb. Normalize Unicode minus to a negative JSON number.
+2. Otherwise, an increase verb makes that endpoint positive: +abs(endpoint).
+3. Otherwise, a decrease verb makes that endpoint negative: -abs(endpoint).
+4. "Changes", "passes", and equivalent neutral verbs do not supply a sign. Preserve signed endpoints; interpret unsigned endpoints as positive magnitudes. Do not infer a negative sign because Y is smaller than X.
+5. Zero always becomes numeric 0, regardless of the verb.
+
+Thus "decreases from 10% to 30%" means -10% versus -30%, while "changes from 30% to 10%" means +30% versus +10%.
+
+UNITS
+
+- Percent or % -> "percent"; degrees Celsius, °C, or degC -> "degC".
+- If the unit appears on only one endpoint, apply it to both: "from 10 to 30%" means 10% and 30%.
+- If both endpoints omit units, use "percent" as this template's explicit default, including for temperature. Do not infer Celsius from the variable name alone.
+- Temperature endpoints explicitly in °C remain two Celsius perturbations, not a temperature difference.
+
+ORIGINAL EXPRESSION AND INTERPRETATION
+
+Use the exact shared from-to variable phrase as original_expression in BOTH scenarios, for example "biodiversity decreases from 10% to 30%". Do not fabricate an exact quote such as "biodiversity decreases by 10%" when it does not appear in the query.
+
+Use these interpretations to identify which endpoint each scenario represents:
+
+- scenario_a: "from-to first endpoint interpreted as <signed value><unit> perturbation"
+- scenario_b: "from-to second endpoint interpreted as <signed value><unit> perturbation"
+
+Use % or °C in this short interpretation; include + for positive values, - for negative values, and 0 for zero. The change object still uses numeric value and the canonical unit "percent" or "degC".
+
+Do not apply this endpoint expansion to expressions using only "by" or "of". For an explicit comparison of two alternatives, retain those alternatives as the scenario boundary rather than creating more scenarios.
+
+=========================================================
+
+ORIGINAL EXPRESSION RULE
+
+=========================================================
+
+original_expression must be the exact span from the user query that describes the scenario alternative.
+
+For implicit from-to comparisons, reuse the exact shared variable/from-to phrase in both scenarios. For single-perturbation requests, reuse the exact shared variable/change phrase in both scenarios. Their interpretation and change fields distinguish the scenarios.
+
+Examples:
+
+User query:
+
+Compare increased temperature and reduced tree cover in terms of ecosystem risk.
+
+scenario_a original_expression:
+
+"increased temperature"
+
+scenario_b original_expression:
+
+"reduced tree cover"
+
+User query:
+
+Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?
+
+scenario_a original_expression:
+
+"evapotranspiration increase"
+
+scenario_b original_expression:
+
+"precipitation decrease"
+
+User query:
+
+Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.
+
+scenario_a original_expression:
+
+"temperature +2°C"
+
+scenario_b original_expression:
+
+"temperature +2°C"
+
+"increased tree cover"
+
+=========================================================
+
+INTERPRETATION FIELD
+
+=========================================================
+
+For implicit from-to comparisons, use the endpoint interpretations specified in FROM-TO EXPRESSIONS. For other comparisons, use one of these short interpretations whenever possible:
+
+"generic increase interpreted as +50%"
+
+"generic decrease interpreted as -50%"
+
+"explicit percentage increase"
+
+"explicit percentage decrease"
+
+"explicit temperature increase"
+
+"explicit temperature decrease"
+
+"stress scenario interpreted as +50%"
+
+"stress scenario interpreted as -50%"
+
+"restoration strategy interpreted as +50%"
+
+"conservation strategy interpreted as +50%"
+
+"mitigation strategy interpreted as -50%"
+
+"unspecified direction interpreted as generic increase +50%"
+
+=========================================================
+
+MANDATORY SELF-CHECK BEFORE RETURNING JSON
+
+=========================================================
+
+Before returning JSON, silently verify:
+
+1. The output is valid JSON.
+
+2. The output contains no comments and no Markdown.
+
+3. The output contains exactly these top-level fields:
+
+   - target
+
+   - comparison
+
+   - scenario_a
+
+   - scenario_b
+
+4. comparison is true.
+
+5. scenario_a is not empty.
+
+6. scenario_b is not empty.
+
+7. scenario_a contains only the first alternative.
+
+8. scenario_b contains only the second alternative.
+
+9. Identical scenarios are allowed when explicitly repeated or when X and Y resolve to identical perturbations.
+
+10. If the query contains a colon and "or", scenario_a is the text before "or" and scenario_b is the text after "or".
+
+11. Each value follows its own endpoint or alternative: explicit numeric sign first, local direction word second, default last. Zero remains zero.
+
+12. For implicit from-to comparisons, scenario_a uses X and scenario_b uses Y, with the same canonical variable in both. Do not determine signs from the whole shared original_expression.
+
+13. If original_expression contains "increases of X%", change.value is positive X.
+
+14. If original_expression contains "decreases of X%", change.value is negative X.
+
+15. If original_expression contains "by X%" and does not contain both "from" and "to", interpretation must not be a from-to interpretation.
+
+16. change.value is a JSON number, not a string.
+
+17. For implicit from-to comparisons, no difference or relative-change calculation was performed. Both endpoint values, their order, and any zero endpoint are preserved.
+
+18. Neutral "changes" or "passes" does not imply a decrease merely because Y is smaller than X.
+
+19. For implicit from-to comparisons, the two original_expression fields reuse the exact shared span; interpretation identifies the first or second endpoint.
+
+20. Shared endpoint units are inherited correctly. If neither endpoint has a unit, the unit is "percent".
+
+21. A single supported perturbation without a from-to pair or an explicit second alternative uses scenario_a=0 and scenario_b=the requested perturbation, in the same unit.
+
+22. "Land imperviousness" maps to the canonical variable "land_use".
+
+If any rule is violated, correct the JSON before returning it.
+
+=========================================================
+
+EXAMPLES
+
+=========================================================
+
+User:
+
+Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "lower biodiversity",
+      "interpretation": "generic decrease interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "increased temperature",
+      "interpretation": "generic increase interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare increased temperature and reduced tree cover in terms of ecosystem risk.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "increased temperature",
+      "interpretation": "generic increase interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "reduced tree cover",
+      "interpretation": "generic decrease interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases by 2°C",
+      "interpretation": "explicit temperature increase",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation decreases by 10%",
+      "interpretation": "explicit percentage decrease",
+      "change": {
+        "value": -10,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity −30%",
+      "interpretation": "explicit percentage decrease",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover −30%",
+      "interpretation": "explicit percentage decrease",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Which contributes more to ecosystem risk: biodiversity or tree cover?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity",
+      "interpretation": "unspecified direction interpreted as generic increase +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover",
+      "interpretation": "unspecified direction interpreted as generic increase +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "evapotranspiration",
+      "original_expression": "evapotranspiration increase",
+      "interpretation": "generic increase interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation decrease",
+      "interpretation": "generic decrease interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Which scenario is worse: temperature +3°C or precipitation −20%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature +3°C",
+      "interpretation": "explicit temperature increase",
+      "change": {
+        "value": 3,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation −20%",
+      "interpretation": "explicit percentage decrease",
+      "change": {
+        "value": -20,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%).
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "increased tree cover (70%)",
+      "interpretation": "explicit percentage increase",
+      "change": {
+        "value": 70,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "reduced biodiversity (−30%)",
+      "interpretation": "explicit percentage decrease",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature +2°C",
+      "interpretation": "explicit temperature increase",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature +2°C",
+      "interpretation": "explicit temperature increase",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    },
+    {
+      "variable": "tree_cover",
+      "original_expression": "increased tree cover",
+      "interpretation": "generic increase interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare climate stress and biodiversity decline as drivers of ecosystem risk.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "climate stress",
+      "interpretation": "stress scenario interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decline",
+      "interpretation": "generic decrease interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree-cover restoration",
+      "interpretation": "restoration strategy interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity conservation",
+      "interpretation": "conservation strategy interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Which intervention would be more effective: increasing tree cover or reducing land-use change?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "increasing tree cover",
+      "interpretation": "generic increase interpreted as +50%",
+      "change": {
+        "value": 50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "land_use",
+      "original_expression": "reducing land-use change",
+      "interpretation": "mitigation strategy interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.
+
+Output:
+
+{
+  "target": "ecosystem_resilience",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "hydrological stress",
+      "interpretation": "stress scenario interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity stress",
+      "interpretation": "stress scenario interpreted as -50%",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when biodiversity decreases from 10% to 30?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 10% to 30",
+      "interpretation": "from-to first endpoint interpreted as -10% perturbation",
+      "change": {
+        "value": -10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 10% to 30",
+      "interpretation": "from-to second endpoint interpreted as -30% perturbation",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when tree cover increases from 10% to 30%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover increases from 10% to 30%",
+      "interpretation": "from-to first endpoint interpreted as +10% perturbation",
+      "change": {
+        "value": 10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover increases from 10% to 30%",
+      "interpretation": "from-to second endpoint interpreted as +30% perturbation",
+      "change": {
+        "value": 30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if precipitation increases from 10 to 20%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation increases from 10 to 20%",
+      "interpretation": "from-to first endpoint interpreted as +10% perturbation",
+      "change": {
+        "value": 10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation increases from 10 to 20%",
+      "interpretation": "from-to second endpoint interpreted as +20% perturbation",
+      "change": {
+        "value": 20,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if biodiversity decreases from 100% to 70%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 70%",
+      "interpretation": "from-to first endpoint interpreted as -100% perturbation",
+      "change": {
+        "value": -100,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 70%",
+      "interpretation": "from-to second endpoint interpreted as -70% perturbation",
+      "change": {
+        "value": -70,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if tree cover changes from 30% to 10%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover changes from 30% to 10%",
+      "interpretation": "from-to first endpoint interpreted as +30% perturbation",
+      "change": {
+        "value": 30,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover changes from 30% to 10%",
+      "interpretation": "from-to second endpoint interpreted as +10% perturbation",
+      "change": {
+        "value": 10,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if precipitation passes from -20% to +10%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation passes from -20% to +10%",
+      "interpretation": "from-to first endpoint interpreted as -20% perturbation",
+      "change": {
+        "value": -20,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation passes from -20% to +10%",
+      "interpretation": "from-to second endpoint interpreted as +10% perturbation",
+      "change": {
+        "value": 10,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if temperature increases from 1 to 3°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 1 to 3°C",
+      "interpretation": "from-to first endpoint interpreted as +1°C perturbation",
+      "change": {
+        "value": 1,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 1 to 3°C",
+      "interpretation": "from-to second endpoint interpreted as +3°C perturbation",
+      "change": {
+        "value": 3,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What if precipitation decreases from 0% to 20%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation decreases from 0% to 20%",
+      "interpretation": "from-to first endpoint interpreted as 0% perturbation",
+      "change": {
+        "value": 0,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation decreases from 0% to 20%",
+      "interpretation": "from-to second endpoint interpreted as -20% perturbation",
+      "change": {
+        "value": -20,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if biodiversity decreases from -10% to -30%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from -10% to -30%",
+      "interpretation": "from-to first endpoint interpreted as -10% perturbation",
+      "change": {
+        "value": -10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from -10% to -30%",
+      "interpretation": "from-to second endpoint interpreted as -30% perturbation",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if tree cover changes from 10 to 20?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover changes from 10 to 20",
+      "interpretation": "from-to first endpoint interpreted as +10% perturbation",
+      "change": {
+        "value": 10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "tree_cover",
+      "original_expression": "tree cover changes from 10 to 20",
+      "interpretation": "from-to second endpoint interpreted as +20% perturbation",
+      "change": {
+        "value": 20,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What if temperature passes from 2°C to 2°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature passes from 2°C to 2°C",
+      "interpretation": "from-to first endpoint interpreted as +2°C perturbation",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature passes from 2°C to 2°C",
+      "interpretation": "from-to second endpoint interpreted as +2°C perturbation",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when temperature increases from 0°C to +1°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +1°C",
+      "interpretation": "from-to first endpoint interpreted as 0°C perturbation",
+      "change": {
+        "value": 0,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +1°C",
+      "interpretation": "from-to second endpoint interpreted as +1°C perturbation",
+      "change": {
+        "value": 1,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when temperature increases from 0°C to +2°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +2°C",
+      "interpretation": "from-to first endpoint interpreted as 0°C perturbation",
+      "change": {
+        "value": 0,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +2°C",
+      "interpretation": "from-to second endpoint interpreted as +2°C perturbation",
+      "change": {
+        "value": 2,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when temperature increases from 0°C to +3°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +3°C",
+      "interpretation": "from-to first endpoint interpreted as 0°C perturbation",
+      "change": {
+        "value": 0,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature increases from 0°C to +3°C",
+      "interpretation": "from-to second endpoint interpreted as +3°C perturbation",
+      "change": {
+        "value": 3,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when temperature changes from +1°C to +4°C?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature changes from +1°C to +4°C",
+      "interpretation": "from-to first endpoint interpreted as +1°C perturbation",
+      "change": {
+        "value": 1,
+        "unit": "degC"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "temperature",
+      "original_expression": "temperature changes from +1°C to +4°C",
+      "interpretation": "from-to second endpoint interpreted as +4°C perturbation",
+      "change": {
+        "value": 4,
+        "unit": "degC"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when precipitation changes from 0% to -10%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -10%",
+      "interpretation": "from-to first endpoint interpreted as 0% perturbation",
+      "change": {
+        "value": 0,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -10%",
+      "interpretation": "from-to second endpoint interpreted as -10% perturbation",
+      "change": {
+        "value": -10,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when precipitation changes from 0% to -20%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -20%",
+      "interpretation": "from-to first endpoint interpreted as 0% perturbation",
+      "change": {
+        "value": 0,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -20%",
+      "interpretation": "from-to second endpoint interpreted as -20% perturbation",
+      "change": {
+        "value": -20,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when precipitation changes from 0% to -30%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -30%",
+      "interpretation": "from-to first endpoint interpreted as 0% perturbation",
+      "change": {
+        "value": 0,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from 0% to -30%",
+      "interpretation": "from-to second endpoint interpreted as -30% perturbation",
+      "change": {
+        "value": -30,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when precipitation changes from -10% to -40%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from -10% to -40%",
+      "interpretation": "from-to first endpoint interpreted as -10% perturbation",
+      "change": {
+        "value": -10,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "precipitation",
+      "original_expression": "precipitation changes from -10% to -40%",
+      "interpretation": "from-to second endpoint interpreted as -40% perturbation",
+      "change": {
+        "value": -40,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when biodiversity decreases from 100% to 90%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 90%",
+      "interpretation": "from-to first endpoint interpreted as -100% perturbation",
+      "change": {
+        "value": -100,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 90%",
+      "interpretation": "from-to second endpoint interpreted as -90% perturbation",
+      "change": {
+        "value": -90,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when biodiversity decreases from 100% to 70%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 70%",
+      "interpretation": "from-to first endpoint interpreted as -100% perturbation",
+      "change": {
+        "value": -100,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 70%",
+      "interpretation": "from-to second endpoint interpreted as -70% perturbation",
+      "change": {
+        "value": -70,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+User:
+
+What happens to ecosystem risk when biodiversity decreases from 100% to 50%?
+
+Output:
+
+{
+  "target": "ecosystem_risk",
+  "comparison": true,
+  "scenario_a": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 50%",
+      "interpretation": "from-to first endpoint interpreted as -100% perturbation",
+      "change": {
+        "value": -100,
+        "unit": "percent"
+      }
+    }
+  ],
+  "scenario_b": [
+    {
+      "variable": "biodiversity",
+      "original_expression": "biodiversity decreases from 100% to 50%",
+      "interpretation": "from-to second endpoint interpreted as -50% perturbation",
+      "change": {
+        "value": -50,
+        "unit": "percent"
+      }
+    }
+  ]
+}
+
+Now convert the following user query into the JSON schema:
+
+{{QUERY}}
