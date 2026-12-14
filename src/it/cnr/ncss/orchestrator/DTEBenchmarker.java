@@ -12,11 +12,11 @@ import java.util.List;
 	    public static void main(String[] args) throws Exception {
 
 	        Path benchmark = Paths.get(
-	            "C:\\Users\\ashto\\eclipse-workspace\\DigitalTwinAgentic\\question_batch_processing\\queries_to_test.txt"
+	            "./question_batch_processing/queries_to_test.txt"
 	        );
 
 	        Path benchmarkResults = Paths.get(
-	            "C:\\Users\\ashto\\eclipse-workspace\\DigitalTwinAgentic\\question_batch_processing\\Agentic_QA.csv"
+	            "./question_batch_processing/Agentic_responses.csv"
 	        );
 
 	        List<String> queries = Files.readAllLines(

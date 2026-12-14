@@ -74,7 +74,7 @@ To evaluate the agentic Digital Twin across the full suite of benchmark queries:
 1. **Configure Environment & LLM Backend:**
    Ensure your local LLM service (e.g., **Ollama**) and any required datasets/models configured in `it.cnr.ncss.utils.Config` are available.
 2. **Prepare Benchmark Queries:**
-   Verify that the benchmark queries are defined in `question_batch_processing`.
+   Verify that the benchmark queries are defined in `question_batch_processing/queries_to_test.txt`.
 3. **Execute `DTEBenchmarker`:**
    Run **`it.cnr.ncss.orchestrator.DTEBenchmarker`**—this is the main class to execute over all benchmark queries reported in `question_batch_processing`.
 
