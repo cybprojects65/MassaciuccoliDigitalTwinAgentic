@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "Are multiple environmental drivers equally important for Alcedo atthis?";
+		String query = "Which environmental variables are available in the dataset?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

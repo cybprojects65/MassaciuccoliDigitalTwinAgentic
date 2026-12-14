@@ -1,631 +1,95 @@
 ﻿"questions","answers"
-"Is suitable habitat for Alcedo atthis fragmented or well connected?","The model for *Alcedo atthis* achieves a training AUC of 0.8478 based on 17.0 training samples and 10013.0 background points [E4]. This value represents the ranking discrimination of modeled presences against background points and does not establish independent predictive reliability [E4].
-
-Regarding habitat structure, there are 18979 predicted suitable cells organized into 463 patches [E5]. The largest patch contains 9665 cells, representing 50.924706% of the total suitable area, while the three largest patches account for 88.387165% of the suitable area [E5]. The mean patch size is 40.991361 cells, but the median patch size is 1.0 cell, with 269 single-cell patches identified [E5]. The structural description identifies multiple structurally disconnected suitable grid components [E5]. This structural adjacency does not prove functional connectivity or movement; these are predicted suitable patches rather than confirmed occupied populations [E5].
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Habitat structure [E5]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 463 |
-| largest patch cells | 9665 |
-| largest patch percent of suitable | 50.924706 |
-| largest three patches percent of suitable | 88.387165 |
-| mean patch cells | 40.991361 |
-| median patch cells | 1 |
-| single cell patches | 269 |
-
-Largest patch sizes (cells): [9665, 5155, 1955, 310, 131, 116, 88, 62, 52, 49]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"How is habitat connectivity structured for Alcedo atthis?","Habitat connectivity for *Alcedo atthis* is characterized by multiple structurally disconnected suitable grid components [E4, E6]. Based on a logistic threshold of 0.3351, there are 18979 predicted suitable cells. When considering eight neighbors (including diagonal contact), these cells form 463 patches, with the largest patch containing 9665 cells, representing 50.924706% of the total suitable area [E4]. When considering four neighbors, the number of patches increases to 895, and the largest patch contains 7150 cells, representing 37.673218% of the total suitable area [E6]. In both configurations, the median patch size is 1.0 cell, and a significant portion of the patches consist of single cells [E4, E6]. The model achieves a training AUC of 0.8478, which describes the ranking discrimination of modeled presences against 10013 background points; however, this training-fit discrimination does not establish independent predictive reliability [E5]. These structural descriptions do not represent dispersal, corridor permeability, or functional movement models, and the predicted suitable patches are not confirmed occupied populations [E4, E6].
-
-Species: Alcedo atthis.
-
-**Habitat structure [E4]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 463 |
-| largest patch cells | 9665 |
-| largest patch percent of suitable | 50.924706 |
-| largest three patches percent of suitable | 88.387165 |
-| mean patch cells | 40.991361 |
-| median patch cells | 1 |
-| single cell patches | 269 |
-
-Largest patch sizes (cells): [9665, 5155, 1955, 310, 131, 116, 88, 62, 52, 49]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-**Model performance [E5]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Habitat structure [E6]**
-
-Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 895 |
-| largest patch cells | 7150 |
-| largest patch percent of suitable | 37.673218 |
-| largest three patches percent of suitable | 73.760472 |
-| mean patch cells | 21.205587 |
-| median patch cells | 1 |
-| single cell patches | 544 |
-
-Largest patch sizes (cells): [7150, 4987, 1862, 1355, 310, 310, 185, 174, 110, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Is suitable habitat for Cyprinus carpio fragmented or well connected?","The habitat for *Cyprinus carpio* is characterized by multiple structurally disconnected suitable grid components [E5]. The model identifies 30,227 suitable cells distributed across 216 patches, where the largest patch contains 29,270 cells, accounting for 96.833956% of the total predicted suitable area [E5]. While a single large patch dominates the distribution, there are also 143 single-cell patches and several smaller fragments [E5]. The training AUC of 0.8832 indicates the model's ability to discriminate between presence points and background points during the training phase [E4], but this does not establish independent predictive reliability or confirm that the species occupies these specific patches [E4, E5]. Structural adjacency in the model does not prove functional connectivity or movement pathways [E5].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Habitat structure [E5]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 216 |
-| largest patch cells | 29270 |
-| largest patch percent of suitable | 96.833956 |
-| largest three patches percent of suitable | 98.468257 |
-| mean patch cells | 139.939815 |
-| median patch cells | 1 |
-| single cell patches | 143 |
-
-Largest patch sizes (cells): [29270, 310, 184, 29, 19, 14, 12, 12, 11, 10]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"How is habitat connectivity structured for Cyprinus carpio?","The habitat connectivity for *Cyprinus carpio* is characterized by multiple structurally disconnected suitable grid components [E5]. The model identifies 30,227 predicted suitable cells organized into 216 patches. These patches vary significantly in size, ranging from single-cell units to a largest patch containing 29,270 cells, which accounts for 96.833956% of the total predicted suitable area [E5]. While structural adjacency is identified based on an eight-neighbor diagonal contact count at a logistic threshold of 0.1937, this does not prove functional connectivity or movement; these are merely predicted suitable patches rather than confirmed occupied populations [E5]. The training AUC for this presence-background model is 0.8832, which indicates the ranking discrimination of modeled presences against background points but does not establish independent predictive reliability [E4].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Habitat structure [E5]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 216 |
-| largest patch cells | 29270 |
-| largest patch percent of suitable | 96.833956 |
-| largest three patches percent of suitable | 98.468257 |
-| mean patch cells | 139.939815 |
-| median patch cells | 1 |
-| single cell patches | 143 |
-
-Largest patch sizes (cells): [29270, 310, 184, 29, 19, 14, 12, 12, 11, 10]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"How reliable is the habitat suitability model for Alcedo atthis?","The habitat suitability model for *Alcedo atthis* demonstrates a training AUC of 0.8478 [E4]. This value represents the model's ability to discriminate between modeled presences and background points within the training dataset consisting of 17 samples and 10013 background points [E4]. Because no independent validation data or test samples are reported, the predictive reliability of the model cannot be established from this training-fit discrimination alone [E4]. The AUC indicates ranking discrimination rather than percentage accuracy, calibrated probability, occupancy confirmation, or proof of ecological correctness [E4].
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"What does the AUC value indicate about model performance for Alcedo atthis?","The AUC value for *Alcedo atthis* indicates a ranking discrimination score of 0.8478 [E4]. This metric represents the model's ability to rank modeled presences higher than background points within the training dataset; it does not represent percentage accuracy, calibrated probability, occupancy confirmation, or proof of ecological correctness [E4]. Because only the training-fit discrimination is documented and no independent test samples are reported, the training AUC does not establish independent predictive reliability [E4].
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Can the habitat suitability predictions for Alcedo atthis be considered reliable?","The habitat suitability predictions for *Alcedo atthis* cannot be considered reliable based on the provided data because independent predictive reliability cannot be established from training AUC alone [E4]. While the model demonstrates a training AUC of 0.8478, which indicates the discrimination of modeled presences against background points (10013.0) within the training set (17.0 samples), this value does not represent percentage accuracy or occupancy confirmation [E4]. Because no test AUC is supported by reported test samples, the model's ability to generalize to new data remains unverified [E4].
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"How reliable is the habitat suitability model for Cyprinus carpio?","The habitat suitability model for *Cyprinus carpio* demonstrates a training AUC of 0.8832 based on 8.0 training samples and 10006.0 background points [E4]. This value represents the model's ability to discriminate between modeled presences and background points during the training phase rather than indicating percentage accuracy or occupancy confirmation. Because no independent validation data are provided, the predictive reliability of the model cannot be established from the training-fit discrimination alone [E4].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"What does the AUC value indicate about model performance for Cyprinus carpio?","The AUC value for *Cyprinus carpio* indicates a ranking discrimination of 0.8832 [E4] within the presence-background model. This metric represents the model's ability to rank modeled presences higher than background points rather than providing a measure of percentage accuracy, calibrated probability, occupancy confirmation, or proof of ecological correctness [E4]. Because only the training-fit discrimination is documented and no independent test samples are reported, the training AUC of 0.8832 [E4] does not establish independent predictive reliability [E4].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Can the habitat suitability predictions for Cyprinus carpio be considered reliable?","The habitat suitability predictions for *Cyprinus carpio* cannot be considered reliable based on the provided diagnostics because independent predictive reliability cannot be established from training AUC alone [E4]. While the model demonstrates a training AUC of 0.8832, which indicates the discrimination of modeled presences against 10006.0 background points, this value reflects only the training-fit discrimination and does not constitute percentage accuracy or occupancy confirmation [E4]. Because there are no reported test samples or an independent validation AUC, the model's ability to generalize to new data remains unverified [E4].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+"Which environmental variables are available in the dataset?","The data request could not be completed: IllegalStateException: The model did not produce an answer grounded in the DATA observations"
+"Which environmental variables are explicitly included in the dataset?","The dataset includes the following environmental variables:
+
+- Percentage of the area where land imperviousness has changed in the past decade
+- Average percentage of the area covered by trees
+- Average change (in percentage) in overall tree cover density in the past decade
+- Percentage of the area covered by grassland
+- Percentage of grassland vegetation lost in the past decade
+- Percentage of grassland vegetation gained in the past decade
+- Percentage of the area that is heavily exploited by human activities
+- Average days of vegetation growth
+- Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010
+- Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010
+- Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010
+- Average species richness (number of different species present) in a 50 m geographic cell
+- Percentage of the area classified as being at low ecosystem risk
+- Percentage of the area classified as being at ecosystem risk
+
+These variables are explicitly included in the dataset, as shown by successful observations [D1], [D2], [D3], and [D4].
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which environmental stressors are explicitly measured in the dataset?","Environmental stressors explicitly measured in the dataset include:
+
+- Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 [D2]
+- Average change (in percentage) in overall tree cover density in the past decade [D3]
+- Percentage of grassland vegetation lost in the past decade [D1]
+- Percentage of grassland vegetation gained in the past decade [D1]
+
+These are the only environmental stressors that have been directly observed in the provided data.
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which variables in the dataset capture the main ecological dynamics of the basin?","The correlation request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded correlation answer
 
 **Ecological context**
 
-Ecological Niche Models (ENMs) calculate the probability of habitat suitability for a species across all locations within a study area based on specific environmental features. Bayesian ENMs refine the prior probability of species presence through likelihood adaptation to determine posterior habitat suitability. The Maximum Entropy (MaxEnt) model is a high-accuracy machine learning tool used to estimate changes in species richness under future climate change conditions."
-"How widespread is suitable habitat for Alcedo atthis across the basin?","Species: Alcedo atthis.
-
-**Predicted habitat extent [E4]**
-
-Suitable cells: 18979 of 49382 assessed cells (38.433032%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
-
-Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
-
-**Model performance [E5]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Does Alcedo atthis occupy a few core habitat areas or many distributed habitats?","The model for *Alcedo atthis* achieves a training AUC of 0.8478, which indicates the ranking discrimination of modeled presences against background points [E4]. However, this training AUC does not establish independent predictive reliability [E4].
-
-Regarding habitat distribution, the model identifies 18979 predicted suitable cells out of 49382 total environmental cells, representing a coverage of 38.433032% of the predicted area [E5]. These suitable patches are organized into 463 structurally disconnected components [E6]. The largest patch contains 9665 cells, accounting for 50.924706% of all suitable cells, while the three largest patches combined account for 88.387164% of the suitable cells [E6]. The mean patch size is 40.991361 cells, but the median patch size is 1.0 cell, with 269 single-cell patches identified [E6]. While these results show a concentration of predicted suitability in large structural components, the structural adjacency does not prove functional connectivity or movement [E6].
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Predicted habitat extent [E5]**
-
-Suitable cells: 18979 of 49382 assessed cells (38.433032%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
-
-Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
-
-**Habitat structure [E6]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 463 |
-| largest patch cells | 9665 |
-| largest patch percent of suitable | 50.924706 |
-| largest three patches percent of suitable | 88.387165 |
-| mean patch cells | 40.991361 |
-| median patch cells | 1 |
-| single cell patches | 269 |
-
-Largest patch sizes (cells): [9665, 5155, 1955, 310, 131, 116, 88, 62, 52, 49]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"How widespread is suitable habitat for Cyprinus carpio across the basin?","The extent of predicted suitable habitat for *Cyprinus carpio* covers 30,227 environmental cells [E4]. This represents a suitability proportion of 61.210563% of the 49,382 total predicted cells within the basin [E4]. The model achieved a training AUC of 0.8832, which indicates the ranking discrimination of modeled presences against background points during the training phase [E5]. Because no independent validation data were provided, this training AUC does not establish predictive reliability [E5].
-
-Species: Cyprinus carpio.
-
-**Predicted habitat extent [E4]**
-
-Suitable cells: 30227 of 49382 assessed cells (61.210563%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
-
-Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
-
-**Model performance [E5]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Does Cyprinus carpio occupy a few core habitat areas or many distributed habitats?","The model for *Cyprinus carpio* demonstrates a training AUC of 0.8832, which indicates the discrimination of modeled presences against background points [E4]. However, this training-fit discrimination does not establish independent predictive reliability [E4].
-
-Regarding habitat distribution, the model identifies 30,227 predicted suitable cells out of 49,382 environmental cells, representing a prediction coverage of 100.0% [E5]. These predicted suitable patches are organized into 216 structurally disconnected components [E6]. The largest patch contains 29,270 cells, accounting for 96.833956% of the total suitable cells [E6], while the largest three patches account for 98.468257% of the suitable cells [E6]. While these patches are structurally adjacent to neighbors, this does not prove functional connectivity or movement [E6]. The presence of one very large patch alongside many smaller components (including 143 single-cell patches) suggests a distribution dominated by one primary area rather than many equal distributed habitats [E6].
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Predicted habitat extent [E5]**
-
-Suitable cells: 30227 of 49382 assessed cells (61.210563%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
-
-Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
-
-**Habitat structure [E6]**
-
-Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
-
-| Metric | Value |
-|---|---|
-| patch count | 216 |
-| largest patch cells | 29270 |
-| largest patch percent of suitable | 96.833956 |
-| largest three patches percent of suitable | 98.468257 |
-| mean patch cells | 139.939815 |
-| median patch cells | 1 |
-| single cell patches | 143 |
-
-Largest patch sizes (cells): [29270, 310, 184, 29, 19, 14, 12, 12, 11, 10]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
-
-Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Is habitat suitability for Alcedo atthis controlled by one dominant environmental driver or multiple drivers?","The habitat suitability for *Alcedo atthis* is influenced by multiple environmental drivers rather than a single dominant one. According to the CONTRIBUTION method [E5], the highest scoring driver is Biodiversity with a score of 47.488%, which does not exceed half of the total reported percent. The complete list of drivers and their respective scores includes: Biodiversity (47.488%), Current land use (18.0554%), Tree cover density (12.0654%), Temperature increase (10.7947%), Grassland loss (3.954%), Precipitation loss (3.7571%), Atmospheric aridity increase (1.9316%), Tree cover loss (1.0147%), Plant productivity (0.8747%), Land imperviousness increase (0.0643%), Grassland presence (0.0%), and Land use increase (0.0%).
-
-The model demonstrates a training AUC of 0.8478 [E4], which describes the ranking discrimination of modelled presences against background points in this specific presence-background model. This value represents training-fit discrimination; independent predictive reliability cannot be established from this training AUC alone as no independent validation is documented.
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Biodiversity | 47.488 |
-| Current land use | 18.0554 |
-| Tree cover density | 12.0654 |
-| Temperature increase | 10.7947 |
-| Grassland loss | 3.954 |
-| Precipitation loss | 3.7571 |
-| Atmospheric aridity increase | 1.9316 |
-| Tree cover loss | 1.0147 |
-| Plant productivity | 0.8747 |
-| Land imperviousness increase | 0.0643 |
-| Grassland presence | 0 |
-| Land use increase | 0 |
-
-No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Does a single environmental factor dominate habitat suitability for Alcedo atthis?","The model demonstrates a training AUC of 0.8478 for *Alcedo atthis*, which indicates the ranking discrimination of modeled presences against background points but does not establish independent predictive reliability [E4]. Regarding habitat suitability drivers, the CONTRIBUTION method identifies Biodiversity as the largest score at 47.488% [E5]. However, no single environmental factor dominates the model, as this top score does not exceed half of the reported percent. The complete driver list includes Current land use (18.0554%), Tree cover density (12.0654%), Temperature increase (10.7947%), Grassland loss (3.954%), Precipitation loss (3.7571%), Atmospheric aridity increase (1.9316%), Tree cover loss (1.0147%), Plant productivity (0.8747%), Land imperviousness increase (0.0643%), Grassland presence (0.0%), and Land use increase (0.0%) [E5]. These scores represent fitting-path attributions rather than causal control or ecological necessity.
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Biodiversity | 47.488 |
-| Current land use | 18.0554 |
-| Tree cover density | 12.0654 |
-| Temperature increase | 10.7947 |
-| Grassland loss | 3.954 |
-| Precipitation loss | 3.7571 |
-| Atmospheric aridity increase | 1.9316 |
-| Tree cover loss | 1.0147 |
-| Plant productivity | 0.8747 |
-| Land imperviousness increase | 0.0643 |
-| Grassland presence | 0 |
-| Land use increase | 0 |
-
-No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Are multiple environmental drivers equally important for Alcedo atthis?","The environmental drivers for *Alcedo atthis* are not equally important, as the CONTRIBUTION scores vary significantly across the complete driver list [E5]. Biodiversity has the largest score at 47.488%, followed by Current land use at 18.0554% and Tree cover density at 12.0654%. Other drivers with nonzero scores include Temperature increase (10.7947%), Grassland loss (3.954%), Precipitation loss (3.7571%), Atmospheric aridity increase (1.9316%), Tree cover loss (1.0147%), Plant productivity (0.8747%), and Land imperviousness increase (0.0643%). The remaining two drivers, Grassland presence and Land use increase, both have a score of 0.0%. While no single driver exceeds half of the reported percent, the variation in scores indicates that these drivers do not share equal importance. The model demonstrates a training AUC of 0.8478 [E4], which describes the ranking discrimination of modelled presences against background points but does not establish independent predictive reliability or occupancy confirmation.
-
-Species: Alcedo atthis.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 17 |
-| Training AUC | 0.8478 |
-| #Background points | 10013 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Biodiversity | 47.488 |
-| Current land use | 18.0554 |
-| Tree cover density | 12.0654 |
-| Temperature increase | 10.7947 |
-| Grassland loss | 3.954 |
-| Precipitation loss | 3.7571 |
-| Atmospheric aridity increase | 1.9316 |
-| Tree cover loss | 1.0147 |
-| Plant productivity | 0.8747 |
-| Land imperviousness increase | 0.0643 |
-| Grassland presence | 0 |
-| Land use increase | 0 |
-
-No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Is habitat suitability for Cyprinus carpio controlled by one dominant environmental driver or multiple drivers?","The habitat suitability for *Cyprinus carpio* is influenced by multiple environmental drivers rather than a single dominant factor, although one driver shows a descriptive majority in the CONTRIBUTION analysis [E5]. The model achieves a training AUC of 0.8832, which indicates the discrimination of modelled presences against background points but does not establish independent predictive reliability [E4].
-
-According to the CONTRIBUTION method, the drivers and their respective scores are: Temperature increase (66.873%), Grassland presence (24.5783%), Precipitation loss (5.7015%), Grassland loss (2.154%), Current land use (0.513%), Land imperviousness increase (0.1548%), Tree cover loss (0.0253%), Atmospheric aridity increase (0.0%), Biodiversity (0.0%), Land use increase (0.0%), Plant productivity (0.0%), and Tree cover density (0.0%) [E5]. While Temperature increase accounts for more than half of the reported percentage, it does not constitute exclusive control. The presence of multiple nonzero scores indicates that suitability is modeled as a function of several variables simultaneously.
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Temperature increase | 66.873 |
-| Grassland presence | 24.5783 |
-| Precipitation loss | 5.7015 |
-| Grassland loss | 2.154 |
-| Current land use | 0.513 |
-| Land imperviousness increase | 0.1548 |
-| Tree cover loss | 0.0253 |
-| Atmospheric aridity increase | 0 |
-| Biodiversity | 0 |
-| Land use increase | 0 |
-| Plant productivity | 0 |
-| Tree cover density | 0 |
-
-One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 7; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Does a single environmental factor dominate habitat suitability for Cyprinus carpio?","A single environmental factor does not exclusively control habitat suitability for *Cyprinus carpio*, as multiple factors contribute to the model's predictive ranking. While Temperature increase [E5] has the largest score at 66.873% under the CONTRIBUTION method, it represents a descriptive majority rather than exclusive control. Other factors also provide nonzero contributions to the model, including Grassland presence (24.5783%), Precipitation loss (5.7015%), Grassland loss (2.154%), Current land use (0.513%), Land imperviousness increase (0.1548%), and Tree cover loss (0.0253%). The remaining factors—Atmospheric aridity increase, Biodiversity, Land use increase, Plant productivity, and Tree cover density—all received scores of 0.0%.
-
-The model achieves a training AUC of 0.8832 [E4], which indicates the discrimination of modelled presences against background points in the training set; however, this value does not establish independent predictive reliability or ecological correctness. Based on these drivers, the model identifies patches as predicted suitable for *Cyprinus carpio* rather than confirming actual occupancy.
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Temperature increase | 66.873 |
-| Grassland presence | 24.5783 |
-| Precipitation loss | 5.7015 |
-| Grassland loss | 2.154 |
-| Current land use | 0.513 |
-| Land imperviousness increase | 0.1548 |
-| Tree cover loss | 0.0253 |
-| Atmospheric aridity increase | 0 |
-| Biodiversity | 0 |
-| Land use increase | 0 |
-| Plant productivity | 0 |
-| Tree cover density | 0 |
-
-One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 7; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
-"Are multiple environmental drivers equally important for Cyprinus carpio?","The training AUC for *Cyprinus carpio* is 0.8832 [E4], which describes the ranking discrimination of modeled presences against background points but does not establish independent predictive reliability. Regarding environmental drivers, the CONTRIBUTION method identifies twelve variables with varying scores [E5]. Temperature increase has the largest score at 66.873%, followed by Grassland presence at 24.5783%, Precipitation loss at 5.7015%, Grassland loss at 2.154%, Current land use at 0.513%, Land imperviousness increase at 0.1548%, and Tree cover loss at 0.0253%. The remaining five drivers—Atmospheric aridity increase, Biodiversity, Land use increase, Plant productivity, and Tree cover density—all have a score of 0.0%. Because the scores are not tied and Temperature increase accounts for more than half of the reported percentage, multiple environmental drivers are not equally important for *Cyprinus carpio*.
-
-Species: Cyprinus carpio.
-
-**Model performance [E4]**
-
-| Metric | Value |
-|---|---|
-| #Training samples | 8 |
-| Training AUC | 0.8832 |
-| #Background points | 10006 |
-
-AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
-
-**Environmental drivers: CONTRIBUTION [E5]**
-
-| Variable | Reported score (%) |
-|---|---|
-| Temperature increase | 66.873 |
-| Grassland presence | 24.5783 |
-| Precipitation loss | 5.7015 |
-| Grassland loss | 2.154 |
-| Current land use | 0.513 |
-| Land imperviousness increase | 0.1548 |
-| Tree cover loss | 0.0253 |
-| Atmospheric aridity increase | 0 |
-| Biodiversity | 0 |
-| Land use increase | 0 |
-| Plant productivity | 0 |
-| Tree cover density | 0 |
-
-One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 7; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
-
-Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
-
-Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Climate change will pose severe risks to birds' biodiversity, even under a medium greenhouse gas emission scenario. The distribution of aquatic and terrestrial species will alter, with birds and insects being more resilient, while terrestrial species will search for cooler and water-richer areas. This will lead to a significant change in the basin's biodiversity, negatively impacting ecosystem services. Urgent actions are needed to mitigate the effects of increasing temperature and aridity trends, such as water-refuelling strategies. The basin's biodiversity will likely change, with a complex combination of environmental parameters influencing species distributions."
+"Which aspects of ecosystem functioning are represented in the dataset?","Ecosystem functioning aspects represented in the dataset include:
+
+- Average days of vegetation growth (101.8) [D4]
+- Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 (1.5) [D5]
+- Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 (-0.9) [D5]
+- Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010 (12.5) [D5]
+- Average species richness (number of different species present) in a 50 m geographic cell (141.0) [D2]
+- Average change (in percentage) in overall tree cover density in the past decade (3.0) [D2]
+- Percentage of grassland vegetation lost in the past decade (6.0) [D2]
+- Percentage of grassland vegetation gained in the past decade (9.1) [D2]
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which ecological variables are represented in the dataset?","The dataset represents the following ecological variables:
+
+- Percentage of land imperviousness that has changed in the past decade ([D1])
+- Average percentage of the area covered by trees ([D2])
+- Average change (in percentage) in overall tree cover density in the past decade ([D2])
+- Percentage of the area covered by grassland ([D3])
+- Percentage of grassland vegetation lost in the past decade ([D2])
+- Percentage of grassland vegetation gained in the past decade ([D2])
+- Percentage of the area that is heavily exploited by human activities ([D1])
+- Average days of vegetation growth ([D1])
+- Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 ([D1])
+- Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 ([D1])
+- Average species richness (number of different species present) in a 50 m geographic cell ([D1])
+- Percentage of the area classified as being at low ecosystem risk ([D1])
+- Percentage of the area classified as being at ecosystem risk ([D1])
+
+Source: live_data.csv; 1 CSV records inspected.
+
+**Ecological context**
+
+To accurately predict a species' preferences, a complete set of environmental parameters related to its subsistence must be identified. This requires the selection of parameter methods, which are essential for estimating the species' ecological niche. Environmental parameters, such as habitat suitability conditions, are used in statistical analysis, machine learning, or expert-defined rules to create predictive functions. A set of environmental parameters is required, which must be homogeneously defined on the analysis area at a specific spatial resolution. Additionally, a set of species observations, including presence locations, is necessary to inform the predictive function."
+"Which ecological variables are available in the dataset for ecosystem assessment?","Here is a report on the ecological variables available in the dataset:
+
+- Average percentage of the area covered by trees: 15.3% [D3]
+- Average change (in percentage) in overall tree cover density in the past decade: 3.0% [D2]
+- Percentage of grassland vegetation lost in the past decade: Not computed
+- Percentage of grassland vegetation gained in the past decade: Not computed
+- Average days of vegetation growth: Not computed
+- Average temperature change (in Celsius degrees): Not computed
+- Average evaporation change (as percentage): Not computed
+- Average water from rain (as percentage): Not computed
+- Average species richness (number of different species present) in a 50 m geographic cell: Not computed
+- Percentage of the area classified as being at low ecosystem risk: Not computed
+- Percentage of the area classified as being at ecosystem risk: Not computed
+
+Source: live_data.csv; 1 CSV records inspected.
+
+**Ecological context**
+
+To accurately predict a species' preferences, a complete set of environmental parameters related to its subsistence must be identified. This requires the selection of parameter methods, which are essential for estimating the species' ecological niche. Environmental parameters, such as habitat suitability conditions, are used in statistical analysis, machine learning, or expert-defined rules to create predictive functions. A set of environmental parameters is required, which must be homogeneously defined on the analysis area at a specific spatial resolution. Additionally, a set of species observations, including presence locations, is necessary to inform the predictive function."
+"Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?","The correlation request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded correlation answer"
+"How does land-use change affect biodiversity in the Massaciuccoli basin?","The correlation request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded correlation answer
+
+**Ecological context**
+
+Climate change will pose severe risks to birds' biodiversity, even under a medium greenhouse gas emission scenario. The distribution of aquatic and terrestrial species will alter, with birds searching for cooler and water-richer areas, while insects will favour habitat suitability. This will lead to a significant change in the basin's biodiversity, negatively impacting ecosystem services. Urgent actions are needed to mitigate the effects of increasing temperature and aridity trends, such as water-refuelling strategies. The predicted changes will have a negative impact on birds, with an extensive species-richness loss in 2100. In contrast, the habitat suitability of insects will increase in the short- and long-term future."

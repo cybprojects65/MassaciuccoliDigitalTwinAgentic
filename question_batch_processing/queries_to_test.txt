@@ -1,20 +1,9 @@
-Is suitable habitat for Alcedo atthis fragmented or well connected?
-How is habitat connectivity structured for Alcedo atthis?
-Is suitable habitat for Cyprinus carpio fragmented or well connected?
-How is habitat connectivity structured for Cyprinus carpio?
-How reliable is the habitat suitability model for Alcedo atthis?
-What does the AUC value indicate about model performance for Alcedo atthis?
-Can the habitat suitability predictions for Alcedo atthis be considered reliable?
-How reliable is the habitat suitability model for Cyprinus carpio?
-What does the AUC value indicate about model performance for Cyprinus carpio?
-Can the habitat suitability predictions for Cyprinus carpio be considered reliable?
-How widespread is suitable habitat for Alcedo atthis across the basin?
-Does Alcedo atthis occupy a few core habitat areas or many distributed habitats?
-How widespread is suitable habitat for Cyprinus carpio across the basin?
-Does Cyprinus carpio occupy a few core habitat areas or many distributed habitats?
-Is habitat suitability for Alcedo atthis controlled by one dominant environmental driver or multiple drivers?
-Does a single environmental factor dominate habitat suitability for Alcedo atthis?
-Are multiple environmental drivers equally important for Alcedo atthis?
-Is habitat suitability for Cyprinus carpio controlled by one dominant environmental driver or multiple drivers?
-Does a single environmental factor dominate habitat suitability for Cyprinus carpio?
-Are multiple environmental drivers equally important for Cyprinus carpio?
+Which environmental variables are available in the dataset?
+Which environmental variables are explicitly included in the dataset?
+Which environmental stressors are explicitly measured in the dataset?
+Which variables in the dataset capture the main ecological dynamics of the basin?
+Which aspects of ecosystem functioning are represented in the dataset?
+Which ecological variables are represented in the dataset?
+Which ecological variables are available in the dataset for ecosystem assessment?
+Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?
+How does land-use change affect biodiversity in the Massaciuccoli basin?
