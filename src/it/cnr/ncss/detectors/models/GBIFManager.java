@@ -110,26 +110,34 @@ public class GBIFManager {
 
 	public File downloadOccurrencesToCsv(String name) throws IOException, InterruptedException {
 
-		TaxonMatch taxon = resolveTaxon(name);
-		if (taxon==null)
-				new IllegalArgumentException("No GBIF taxon match found for: " + name);
+        return downloadOccurrencesToCsv(name, null);
+    }
+
+    /** Scoped caches avoid reusing occurrences from a different polygon/sample limit. */
+    public File downloadOccurrencesToCsv(String name, File scopedCache) throws IOException, InterruptedException {
+        TaxonMatch taxon = resolveTaxon(name);
+        if (taxon==null) throw new IllegalArgumentException("No GBIF taxon match found for: " + name);
+        if (scopedCache != null && (!"SPECIES".equalsIgnoreCase(taxon.rank()) || !"ACCEPTED".equalsIgnoreCase(taxon.status()) || !name.equalsIgnoreCase(taxon.canonicalName())))
+            throw new IllegalArgumentException("GBIF did not resolve the exact requested scientific species: " + name);
 
 		Config conf = new Config();
 		String cache = conf.getProperty("cache_folder");
 		String wktPolygon = conf.getProperty("area_polygon");
 		int maxRecords = Integer.parseInt(conf.getProperty("gbif_max_samples"));
 
-		File outputCsv = new File(cache, taxon.scientificName.replace(" ", "_") + ".csv");
+		File outputCsv = new File(scopedCache == null ? new File(cache) : scopedCache, (scopedCache == null ? taxon.scientificName : name).replace(" ", "_") + ".csv");
 
 		
-		if (outputCsv.exists()) {
+        Files.createDirectories(outputCsv.toPath().getParent());
+        if (outputCsv.exists() && Files.readAllLines(outputCsv.toPath()).size()>1) {
 			System.out.println("[GBIF] spp data taken from cache");
 			return outputCsv;
 		}
 		validateWktPolygon(wktPolygon);
 		int written = 0;
 		int offset = 0;
-		BufferedWriter writer = Files.newBufferedWriter(outputCsv.toPath(), StandardCharsets.UTF_8);
+        Path temporary = Files.createTempFile(outputCsv.toPath().getParent(), "gbif-", ".tmp");
+        try (BufferedWriter writer = Files.newBufferedWriter(temporary, StandardCharsets.UTF_8)) {
 		writer.write("species,longitude,latitude\n");
 
 		while (written < maxRecords) {
@@ -172,7 +180,10 @@ public class GBIFManager {
 			}
 		}
 
-		writer.close();
+        } catch (IOException | InterruptedException | RuntimeException ex) { Files.deleteIfExists(temporary); throw ex; }
+        if (written == 0) { Files.deleteIfExists(temporary); throw new IOException("No coordinate-bearing GBIF occurrences returned for " + name); }
+        try { Files.move(temporary, outputCsv.toPath(), java.nio.file.StandardCopyOption.ATOMIC_MOVE, java.nio.file.StandardCopyOption.REPLACE_EXISTING); }
+        catch (java.nio.file.AtomicMoveNotSupportedException ex) { Files.move(temporary, outputCsv.toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING); }
 		System.out.println("Resolved taxon: " + taxon);
 		System.out.println("WKT polygon: " + wktPolygon);
 		System.out.println("Wrote " + written + " records to " + outputCsv.getAbsolutePath());

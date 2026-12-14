@@ -1,311 +1,555 @@
 ﻿"questions","answers"
-"Which environmental variables contribute most to ecosystem risk under changing climatic conditions?","### Scientific Report: Ecosystem Risk Characterization under Climatic Conditions
+"Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.","**Verified comparison [K9]**
 
-This report characterizes the associations between specific environmental variables and ecosystem risk classifications within the Massaciuccoli Lake Basin. The analysis focuses on climate-related stressors as defined by the provided dataset.
+A: Compare a scenario with lower biodiversity
 
-**Methodology**
-The characterization of these variables was performed using the **CONTRAST** standardised class separation method. This method identifies observed differences in mean values between ""High Risk"" and ""Low Risk"" classes, providing a descriptive characterization of how these variables associate with the established risk labels. These associations describe the patterns used to construct the risk labels and do not constitute independent validation or establish causal importance.
+B: a scenario with increased temperature in terms of ecosystem risk.
 
-**Climate Ranking and Priorities**
-Based on the CONTRAST results for climate-scope variables, the following three predictors show the strongest association with ecosystem risk classifications:
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
 
-1.  **Temperature increase**: This variable showed the highest contrast score (0.640259). The mean value was higher in the High Risk class (1.503286) compared to the Low Risk class (1.501933).
-2.  **Atmospheric aridity increase**: This variable (an encoded indicator of aridity) showed a negative contrast score (-0.498019), meaning it was higher in the Low Risk class (mean 54.049953) than in the High Risk class (mean 39.582135).
-3.  **Precipitation loss**: This variable showed a negative contrast score (-0.325971), with a higher mean observed in the Low Risk class (mean 1.028235) compared to the High Risk class (mean 0.803842).
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 0.050626 | 11.526467 |
+| Change from reference (percentage points) | -6.781823 | 4.694018 |
+| Relative high-risk count change (%) | -99.25904 | 68.701838 |
 
-**Interpretation and Limits**
-The data indicates that higher temperature increases are associated with higher ecosystem risk labels, while higher levels of atmospheric aridity and precipitation loss were associated with lower risk labels in this specific dataset. These results represent qualitative conservation and monitoring priorities; they do not simulate numerical scenarios or provide validated intervention-effect rankings. 
+A minus B: -5667 high-risk cells; -11.475841 percentage points. Undefined relative changes indicate a zero high-risk reference count.
 
-The data cannot establish direct or exclusive causation for these associations. Furthermore, variables not ranked by the CONTRAST method are not proven irrelevant or an indirect cause. It is important to note that high biodiversity, productivity, and tree cover are considered fragile assets to be preserved rather than harmful pressures to be reduced. This report provides only qualitative context and has NOT simulated a numerical scenario.
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=25, Low Risk=49357, Medium Risk=0}. B class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}.
 
-[I1] [I2]
+**Applied changes in A**
 
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+Assumed (amount unspecified): Biodiversity -50% relative change; input means 141.031044 → 70.515522. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species. Changed cells: 49382. Physically clipped cells: 0.
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"How does precipitation change affect ecosystem risk in the Massaciuccoli basin?","### Scientific Report: Ecosystem Risk Characterization in the Massaciuccoli Basin
+Out-of-training-range scenario cells: 3643. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-**Overview**
-This report describes the association between precipitation changes and ecosystem risk classifications within the Massaciuccoli Lake Basin. The analysis utilizes a Variational Autoencoder (VAE) and Multi K-means clustering to identify anomalous ecosystem conditions based on various stressors.
+**Applied changes in B**
 
-**Risk Label Context**
-The ""High Risk"" label identifies areas where specific stressor variables—including biodiversity, plant phenology productivity, and tree cover density—exceed certain thresholds of anomaly or fragility [I1]. These associations describe the patterns inherent in the existing labels rather than independent validation or causal proof.
+Assumed (amount unspecified): Temperature increase +50% relative change; input means 1.501998 → 2.252996. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
 
-**Precipitation Change Analysis**
-Based on the **CONTRAST** standardised class separation method, the relationship between precipitation loss and risk classification is characterized as follows:
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-*   **Observed Means:** The mean value for Precipitation loss in ""Low Risk"" areas is 1.028235, while the mean in ""High Risk"" areas is lower at 0.803842 [I2].
-*   **Class Separation:** The CONTRAST score for Precipitation loss is -0.325971. This indicates that higher values of precipitation loss are associated with the ""Low Risk"" profile rather than the ""High Risk"" profile [I3].
-*   **Climate Ranking:** Within the climate-specific variables (Temperature increase, Atmospheric aridity increase, and Precipitation loss), Precipitation loss ranks third in terms of absolute standardised class separation [I3].
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
 
-**Interpretation Limits**
-The data provided cannot establish direct or exclusive causation; a variable's association with a risk label does not prove it is an independent driver of that risk. Furthermore, these results represent descriptive characterizations of existing labels and do not simulate numerical scenarios or forecast future risk probabilities. The predictors used to construct the risk labels are inherently linked to those labels.
-
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
 
 Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
 
 **Ecological context**
 
-The basin is undergoing a transition toward a drier climate, with heavy precipitation increasingly restricted to mountain regions. This shift negatively impacts species composition, and even reduced emissions are insufficient to prevent these changes. Birds face the most severe consequences, with a massive loss in species richness by 2100. Significant ecological shifts will occur as early as 2050 under all emission scenarios. While the habitat suitability for specific insect groups is increasing in both the short and long term, this trend masks the potential extinction of endemic and endangered species within the basin."
-"Does precipitation directly determine ecosystem risk?","The correlation request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded correlation answer"
-"Does biodiversity alone determine ecosystem risk?","The provided data does not contain a correlation or analysis between ""Biodiversity"" and ""Ecosystem risk."" Therefore, the relationship cannot be determined from the successful observations.
+Climate change poses severe risks to the biodiversity of the Massaciuccoli basin, threatening the ecosystem services that depend on these species. Temperatures will constantly increase, with high-temperature zones expanding to saturate the basin by 2100, reaching altitudes as high as 300–400 meters. While mountain areas will retain lower temperatures, the overall shift toward heat and aridity will force aquatic and terrestrial species to migrate toward cooler, water-richer environments. Conversely, these conditions will favor the habitat suitability of several insect species.
 
-Furthermore, as this is spatial observational data, a correlation does not establish direct causation or sole control. Even if a correlation were present, it would not prove that biodiversity alone determines ecosystem risk, as other variables could act as confounders or drivers. [C1] [C2]
+Species richness will undergo significant changes by 2050 and 2100 under both medium and high greenhouse gas emission scenarios. These shifts in species composition will negatively impact the entire ecosystem, leading to severe ecological and economic consequences. To mitigate these risks, policy-making authorities must implement urgent actions, such as water-refuelling and drainage strategies, to counteract the increasing temperature and aridity trends."
+"Compare increased temperature and reduced tree cover in terms of ecosystem risk","Based on the provided data [K9], the comparison of increased temperature and reduced tree cover reveals divergent associations with predicted high-risk cell shares within the modeled ecosystem.
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+The shared baseline for both scenarios establishes a reference high-risk share of 6.832449%. Under Scenario A (increased temperature), the model predicts an increase in the high-risk cell share to 11.526467%, representing a change of +4.694018 percentage points. Conversely, Scenario B (reduced tree cover) shows a decrease in the high-risk cell share to 4.463165%, representing a change of -2.369284 percentage points.
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Does biodiversity directly determine ecosystem risk?","The provided data does not contain an analysis of the relationship between biodiversity and ecosystem risk; therefore, it is not possible to determine if biodiversity directly determines ecosystem risk based on these observations. Furthermore, as this is spatial observational data rather than a temporal experiment, a correlation cannot establish direct causation or sole control.
+These results are derived from a Weka Random Forest surrogate model using a dataset of 49,382 rows. The climate indicator ""temperature"" was adjusted by a default 50% relative increase, while the land-use prevalence intervention for ""tree cover"" was adjusted by a default 50% relative reduction. Notably, all inputs for Scenario A fall outside the training range support, whereas both scenarios remain within the support for tree cover density.
 
-While ""Biodiversity"" (potential species richness) was analyzed in relation to several environmental factors [C2], its association with ""Ecosystem risk classification"" was not computed in the successful observations.
+The comparison identifies Scenario A as having a higher predicted high-risk share than Scenario B, with a difference of 7.063302 percentage points (3,488 cells). These findings describe descriptive associations based on the fitted model and do not establish direct causation, validated mitigation efficacy, or measured changes in ecological resilience. Conservation status does not imply an increase in species richness.
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+**Computed Comparison Table**
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Does temperature alone control ecosystem risk?","### Scientific Report: Ecosystem Risk Characterization
+| Metric | Shared Baseline | Alternative A (Temperature) | Alternative B (Tree Cover) |
+| :--- | :--- | :--- | :--- |
+| **Input Change** | Reference Mean | +50% Relative | -50% Relative |
+| **High-Risk Share** | 6.832449% | 11.526467% | 4.463165% |
+| **Share Change (pts)** | 0.000000 | +4.694018 | -2.369284 |
+| **Relative Count Change** | 0.000000% | +68.701838% | -34.676941% |
 
-**Analysis of Temperature as a Risk Controller**
+**Assumptions and Constraints:**
+*   **Climate Indicators:** Temperature, aridity, and precipitation loss.
+*   **Land-Use Prevalence:** Tree cover density.
+*   **Physical Clipping/Out-of-Support:** Scenario A temperature inputs are out-of-training-range; no cells were physically clipped.
+*   **Causality:** No direct or exclusive causation or validated mitigation efficacy is established.
+*   **Resilience:** No measured resilience change was computed.
 
-The data provided does not establish that ""Temperature increase"" alone controls or directly causes the ecosystem risk classification [I1]. The risk labels were constructed using a multi-step process involving a Variational Autoencoder (VAE) to identify anomalies and a Multi K-means clustering approach based on various stressors, including biodiversity, phenology, and climatic factors [I1]. 
+**Verified comparison [K9]**
 
-While ""Temperature increase"" is identified as a significant variable in the climate scope, its relationship to the risk labels is descriptive rather than causal. According to the CONTRAST standardised class separation, ""Temperature increase"" shows a positive association with high-risk conditions, with an observed mean of 1.5032855354869592 in High Risk areas compared to 1.5019333439813443 in Low Risk areas [I2]. However, this association describes the pattern of the existing labels and does not provide evidence of independent validation or exclusive causation.
+A: Compare increased temperature
 
-The ecosystem risk classification is a result of the concurrency of multiple stressors (biodiversity, phenological, anthropogenic, environmental, and climatic) rather than any single variable acting in isolation [I1]. Therefore, the data cannot establish that temperature alone controls the risk profile.
+B: reduced tree cover in terms of ecosystem risk
 
-**Source Identity and Interpretation Limit:**
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv. 
-Limit: Descriptive characterization of existing labels, not causal importance, SHAP, predictive validation or scenario simulation. These environmental variables helped construct the risk labels; their class associations are not independent validation. High biodiversity, productivity or tree cover may represent fragile assets to preserve, not harmful pressures to reduce.
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
 
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 4.463165 |
+| Change from reference (percentage points) | 4.694018 | -2.369284 |
+| Relative high-risk count change (%) | 68.701838 | -34.676941 |
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?","Based on the provided data, there is no direct measure of ""ecosystem risk"" as a target variable to correlate against environmental conditions; however, the dataset includes ""Land use increase"" (the change in land cover/use over the past decade) which can be analyzed in relation to various environmental factors.
+A minus B: 3488 high-risk cells; 7.063302 percentage points. Undefined relative changes indicate a zero high-risk reference count.
 
-Regarding associations with Land use increase [C2]:
-- The strongest association is with **Land imperviousness increase**, which shows a positive correlation (coefficient: 0.071296).
-- Other environmental conditions show negligible associations: **Temperature increase** (0.024961), **Biodiversity** (-0.021142), **Plant productivity** (-0.020458), and **Tree cover density** (-0.020233).
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=2204, Low Risk=46379, Medium Risk=799}.
 
-Because these are spatial observational associations, they do not establish that these conditions cause or exclusively control changes in land use or ecosystem risk. Furthermore, the coefficients for all listed variables are very low, indicating weak observed relationships.
+**Applied changes in A**
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+Assumed (amount unspecified): Temperature increase +50% relative change; input means 1.501998 → 2.252996. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"How does biodiversity influence ecosystem risk in the Massaciuccoli basin?","The provided observations do not contain a correlation analysis between Biodiversity and Ecosystem risk. The available data includes associations between various environmental factors (such as Land use increase, Precipitation loss, and Atmospheric aridity increase) and Biodiversity [C3], but it does not provide a bivariate relationship where Biodiversity is the source or target variable relative to Ecosystem risk. Therefore, the influence of biodiversity on ecosystem risk cannot be determined from the successful observations.
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+**Applied changes in B**
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?","Based on the provided data, there is no direct measure of ""ecosystem risk"" as a target variable to correlate against environmental conditions; however, the dataset includes ""Land use increase"" (the change in land cover/use over the past decade) which can be analyzed in relation to various environmental factors.
+Assumed (amount unspecified): Tree cover density -50% relative change; input means 20.909056 → 10.454528. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 14087. Physically clipped cells: 0.
 
-Regarding associations with Land use increase [C2]:
-- The strongest association is with **Land imperviousness increase**, which shows a positive correlation (coefficient: 0.071296).
-- Other environmental conditions show negligible associations: **Temperature increase** (0.024961), **Biodiversity** (-0.021142), **Plant productivity** (-0.020458), and **Tree cover density** (-0.020233).
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-Because these are spatial observational associations, they do not establish that these conditions cause or exclusively control changes in land use or ecosystem risk. Furthermore, the coefficients for all listed variables are very low, indicating weak observed relationships.
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"What factors drive ecosystem risk?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"What are the three environmental variables that most influence ecosystem risk?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"Which climate-related variable has the strongest impact on ecosystem risk?","### Scientific Report: Climate Variable Association with Ecosystem Risk
-
-This report characterizes the associations between climate-related variables and the ""Ecosystem risk classification according to a Variational Autoencoder with a later application of a Multi K-means process"" based on the provided dataset [I1]. 
-
-**Methodology**
-The analysis utilizes the **CONTRAST** standardised class separation method. This method identifies observed differences in mean values between high-risk and low-risk classes. It is important to note that these associations describe the patterns within the existing risk labels; they do not establish independent validation, predictive feature importance, or causal contributions. Furthermore, the data cannot establish direct or exclusive causation for any variable.
-
-**Climate Ranking and Priorities**
-Based on the CONTRAST results, the climate-related variables are ranked by their absolute standardised high-minus-low mean contrast as follows:
-
-1.  **Temperature increase**: This variable shows a positive association with higher risk (mean of 1.5032855354869592 in High Risk vs. 1.5019333439813443 in Low Risk). It holds the highest priority in this characterization [I2].
-2.  **Atmospheric aridity increase**: This variable (an encoded indicator for aridity) shows a negative association with risk, with higher values observed in the low-risk class (mean of 54.049952666967066) compared to the high-risk class (mean of 39.58213519213841) [I2].
-3.  **Precipitation loss**: This variable also shows a negative association with risk, with higher mean values in the low-risk class (mean of 1.0282352358590217) than in the high-risk class (mean of 0.8038423575572021) [I2].
-
-**Interpretation Limits**
-These rankings represent qualitative conservation and monitoring priorities based on observed class separation. They do not simulate numerical scenarios or forecast future risk probabilities. The variables used to construct these labels—including temperature, aridity, and precipitation—are descriptive of the conditions that defined the ""High Risk"" and ""Low Risk"" categories in the original study.
-
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"How does tree cover influence ecosystem risk?","### Scientific Report: Ecosystem Risk Characterization
-
-**Methodology**
-The analysis utilizes the **CONTRAST standardised class separation** method to evaluate the association between environmental variables and ecosystem risk labels. This method measures the signed difference between the observed means of high-risk and low-risk classes relative to the population standard deviation. It is important to note that these associations describe patterns within the existing risk labels; they do not establish independent validation, predictive importance, or causal contributions. Furthermore, the data cannot establish direct or exclusive causation regarding how specific variables determine a risk label.
-
-**Analysis of Tree Cover Density**
-Based on the provided observations, tree cover density—defined as the current level of tree cover density in percentage—shows a positive association with higher risk classifications [I2]. 
-
-*   **Observed Means:** The mean tree cover density for ""High Risk"" cells is 43.104031, while the mean for ""Low Risk"" cells is significantly lower at 19.582525 [I2].
-*   **CONTRAST Result:** The standardised class separation is 0.687071, indicating that tree cover density is higher in high-risk areas compared to low-risk areas.
-
-**Contextual Interpretation**
-In this specific ecosystem risk framework, high tree cover density is categorized as a fragile asset rather than a harmful pressure. The risk labels were constructed using a Variational Autoencoder and Multi K-means process where high values for certain variables (like biodiversity or plant productivity) represent conditions that are ""fragile"" and should be preserved. Therefore, the association of higher tree cover with ""High Risk"" reflects the presence of valuable assets in anomalous conditions, not a recommendation to reduce vegetation to lower the risk score [I1]. 
-
-The data provided does not simulate numerical scenarios or forecast future risk probabilities; it provides a descriptive characterization of existing environmental patterns associated with the defined risk categories.
-
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"How does temperature affect ecosystem risk in the lake basin?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer
-
-**Ecological context**
-
-Lakes undergo seasonal stratification where a warm surface layer (epilimnion) sits above cooler deep waters (hypolimnion), separated by a transition zone (metalimnion). In summer, surface temperatures peak while deep waters remain cool; in winter, the surface cools while the depths maintain a constant temperature. During autumn, the entire water column reaches a uniform temperature, and in spring, warming surface waters can trigger lake circulation.
-
-Human settlement, tourism, and mechanical land reclamation have caused a gradual deterioration of water quality in the Massaciuccoli basin. High concentrations of nutrients (N, P, C) have transformed the lake from a clear-water system with complex trophic nets and submerged macrophytes into a system dominated by algal blooms and simplified trophic nets, leading to a loss of biodiversity. The region experiences a Mediterranean humid climate with average winter temperatures of 7 °C, summer temperatures of 22 °C, and annual rainfall of 800 mm, with peak water levels occurring during the autumn and winter months. Current safeguard initiatives are insufficient to counteract the rapid environmental changes occurring in the basin."
-"How does evapotranspiration affect ecosystem risk?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"How does precipitation affect ecosystem risk?","The provided observations do not contain data regarding ""ecosystem risk"" as a dependent variable for correlation analysis; it is listed as an excluded column in the dataset [C1]. Therefore, the relationship between precipitation and ecosystem risk cannot be computed from the available results.
-
-Regarding the variables related to precipitation and biodiversity (potential species richness) found in the rankings:
-- **Precipitation loss** and **Biodiversity**: Pearson r = 0.198032, paired sample size = 49382 [C2]. This indicates a weak positive association, meaning that higher levels of precipitation loss are associated with higher potential species richness in this spatial observational context. This does not establish a direct causal link or imply ecological benefits of drying.
-
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
 
 Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
 
 **Ecological context**
 
 Climate change poses severe risks to the species inhabiting the Massaciuccoli basin and the ecosystem services they provide. A significant shift in species composition will occur by 2050, resulting in profound ecological and economic damage. Policy-making authorities must take immediate action to mitigate these risks. Effective strategies include water drainage and refuelling to prevent the degradation of biodiversity assets and ecosystem services."
-"Which environmental variables should be prioritized to reduce ecosystem risk under climate change?","### Scientific Report: Climate Priorities for Ecosystem Risk
+"Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%.","**Verified comparison [K9]**
 
-**Methodology**
-The analysis utilizes the **CONTRAST** standardised class separation method to identify observed differences between ""High Risk"" and ""Low Risk"" ecosystem classifications [I2]. This method measures the absolute standardised difference between the means of high-risk and low-risk classes. It is important to note that these associations describe the patterns used to construct the risk labels; they do not establish independent validation, predictive importance, or causal effects. Furthermore, this report provides only qualitative context and has not simulated a numerical scenario.
+A: Compare ecosystem risk when temperature increases by 2°C
 
-**Climate Ranking and Conservation Priorities**
-Based on the CONTRAST results for climate-scope variables, the following priorities are identified for monitoring and conservation efforts:
+B: when precipitation decreases by 10%.
 
-1.  **Temperature increase**: This variable showed the highest contrast score (0.640259) and was observed to be higher in ""High Risk"" areas compared to ""Low Risk"" areas [I2].
-2.  **Atmospheric aridity increase**: This variable (an encoded indicator of water stress) showed a contrast score of -0.498019, with higher values observed in ""Low Risk"" areas [I2].
-3.  **Precipitation loss**: This variable showed a contrast score of -0.325970, also appearing higher in ""Low Risk"" areas [I2].
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
 
-**Interpretation Limits**
-The data cannot establish direct or exclusive causation; these variables are descriptive of the existing risk labels rather than guaranteed intervention-effect rankings. High biodiversity, plant productivity, and tree cover density are identified as fragile assets to be preserved rather than harmful pressures to be reduced. The health, stability, or resilience of the ecosystem is not comprehensively measured by the risk label alone.
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 6.830424 |
+| Change from reference (percentage points) | 4.694018 | -0.002025 |
+| Relative high-risk count change (%) | 68.701838 | -0.029638 |
 
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+A minus B: 2319 high-risk cells; 4.696043 percentage points. Undefined relative changes indicate a zero high-risk reference count.
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Which variables are most important for ecosystem health?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"How does biodiversity affect ecosystem stability?","The provided observations do not contain data regarding ""ecosystem stability."" Therefore, the relationship between biodiversity and ecosystem stability cannot be determined from the available dataset.
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=3373, Low Risk=45242, Medium Risk=767}.
 
-Biodiversity (potential species richness) was analyzed in relation to several environmental factors, but no correlation with ecosystem stability was computed or recorded [C1, C2].
+**Applied changes in A**
 
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
 
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"How does tree cover affect ecosystem stability?","### Scientific Report: Ecosystem Risk Characterization
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-**Methodology and Scope**
-This report utilizes the **CONTRAST standardised class separation** method to describe the association between environmental variables and the ""Ecosystem risk classification according to a Variational Autoencoder with a later application of a Multi K-means process."" The data characterizes existing labels based on observed means; these associations describe the patterns within the established risk labels rather than providing independent validation, predictive importance, or causal evidence. Furthermore, this task provides only QUALITATIVE context and has NOT simulated a numerical scenario.
+**Applied changes in B**
 
-**Risk Importance and Class Associations**
-The relationship between tree cover density and ecosystem risk is characterized by the following observations:
+Specified: Precipitation loss -10% relative change; input means 1.020327 → 1.12236. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall. Changed cells: 46156. Physically clipped cells: 0.
 
-*   **High-Risk Profile:** In cells classified as ""High Risk,"" the mean tree cover density is 43.104031% [I2].
-*   **Low-Risk Profile:** In cells classified as ""Low Risk,"" the mean tree cover density is significantly lower at 19.582525% [I2].
-*   **Standardised Contrast:** The CONTRAST result shows a positive separation of 0.687071, indicating that higher tree cover density is associated with the High Risk classification in this dataset [I2].
+Out-of-training-range scenario cells: 4381. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
 
-**Contextual Interpretation**
-In the context of this specific risk model, tree cover density is defined as a fragile asset. The risk labels were constructed using a two-step process where high values for tree cover density correspond to conditions that should be preserved. Therefore, the association between higher tree cover and ""High Risk"" reflects the identification of areas containing valuable, fragile assets (high vegetation cover) that are subject to anomalous conditions or stressors identified by the Variational Autoencoder [I1]. 
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
 
-The data cannot establish direct or exclusive causation regarding how tree cover affects ecosystem stability; rather, it identifies that higher tree cover density is a characteristic feature of cells assigned a High Risk label within this specific classification framework.
-
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"How does biodiversity affect ecosystem resilience?","The provided observations do not contain data regarding ""ecosystem resilience."" Therefore, the relationship between biodiversity and ecosystem resilience cannot be determined from the available dataset.
-
-Biodiversity (potential species richness) was analyzed in relation to several environmental variables, but no correlation with a resilience metric was recorded. [C1, C2]
-
-**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
-
-Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
-"Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?","The risk-importance request could not be completed: IllegalStateException: The model did not produce an accepted evidence-grounded risk-importance answer"
-"Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.","The scenario involving a temperature increase (applied relative change: +0.5), precipitation loss (applied relative change: +0.5), and lower biodiversity (applied relative change: -0.5) would result in an overall ecosystem risk decrease (-100.0%).
-
-**Technical details**
-
-Interpretation of the scenario: Temperature increase (applied relative change: +0.5); Precipitation loss (applied relative change: +0.5); Biodiversity (applied relative change: -0.5); 
-Estimated variation in the ecosystem risk: -100.0%
-
-**Ecological context**
-
-Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli Lake basin. Rising temperatures and increasing aridity will cause a significant shift in species composition, with high-temperature cells expected to saturate the basin by 2100. Birds face the most extensive losses in species richness, while aquatic and terrestrial species will be forced to migrate toward cooler, water-richer areas. Conversely, habitat suitability for certain insect groups will increase.
-
-These ecological shifts will trigger negative economic and environmental consequences for the region. Even under medium greenhouse gas emission scenarios, the projected drying of the basin and the concentration of precipitation in mountain areas will degrade the wetland's functionality. To mitigate these risks and prevent the loss of critical ecosystem services, urgent intervention is required, specifically through water-refuelling and drainage strategies. Immediate policy action is necessary to address the increasing temperature and aridity trends threatening this fragile ecosystem."
-"Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation","The scenario involving tree cover loss (applied relative change: +0.5), biodiversity loss (applied relative change: -0.5), and precipitation loss (applied relative change: +0.5) would result in an overall ecosystem risk decrease (-99.8%).
-
-**Technical details**
-
-Interpretation of the scenario: Tree cover loss (applied relative change: +0.5); Biodiversity (applied relative change: -0.5); Precipitation loss (applied relative change: +0.5); 
-Estimated variation in the ecosystem risk: -99.8%
-
-**Ecological context**
-
-Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant shifts in species composition will occur by 2050, leading to profound ecological and economic consequences. The basin faces a future of increasing aridity, with heavy precipitation becoming restricted to mountain areas, which will fundamentally degrade the habitat. Even moderate emission reductions are insufficient to prevent these changes. Birds will suffer extensive species-richness losses by 2100, while specific insect groups will see increased habitat suitability. However, these trends mask the imminent risk of extinction for endemic and endangered species. Immediate policy intervention is required to mitigate these risks and implement water drainage and refuelling strategies to preserve the ecosystem."
-"How could increasing temperature affect the Massaciuccoli lake ecosystem?","### Scientific Report: Ecosystem Risk Characterization
-
-**Methodology**
-The analysis utilizes the **CONTRAST** standardised class separation method to identify associations between environmental variables and ecosystem risk labels within the Massaciuccoli Lake Basin [I2]. This method measures the observed mean differences between ""High Risk"" and ""Low Risk"" classes based on z-standardised data.
-
-**Climate Ranking and Priorities**
-In the context of climate-related stressors, the following qualitative conservation and monitoring priorities are identified based on their association with risk labels:
-
-1.  **Temperature increase**: This variable shows a positive association with higher risk levels (mean in High Risk: 1.501933; mean in Low Risk: 1.501933) [I2]. It holds the highest absolute contrast score among climate variables.
-2.  **Atmospheric aridity increase**: This indicator is associated with lower risk profiles, where higher values were observed in the ""Low Risk"" class [I2].
-3.  **Precipitation loss**: Similar to aridity, this variable also showed higher mean values in the ""Low Risk"" class compared to the ""High Risk"" class [I2].
-
-**Risk Characterization and Limitations**
-The data indicates that ""Temperature increase"" is a primary driver of the patterns observed in the ecosystem risk classification. However, it is important to note the following:
-*   **Causation**: The data cannot establish direct or exclusive causation; these associations describe the patterns used to construct the risk labels rather than independent validation of an intervention effect.
-*   **Qualitative Context**: This report provides only qualitative context regarding how variables associate with existing risk labels. It has NOT simulated a numerical scenario or forecasted specific future outcomes.
-*   **Fragile Assets**: Variables such as biodiversity and plant productivity are identified as fragile assets to be preserved within the ecosystem, not as pressures to be reduced [I1].
-
-The ""High Risk"" label was determined by a Variational Autoencoder (VAE) identifying anomalies in stressor vectors, followed by a Multi K-means clustering process where high values for species richness and plant phenology productivity exceeded two standard deviations from the mean [I1].
-
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
 
 Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
 
 **Ecological context**
 
-Human settlement, tourism, and mechanical land reclamation in the Massaciuccoli territory cause a gradual deterioration of water quality. The influx of nutrients (N, P, C) has transformed the lake from a clear-water system with complex trophic nets and submerged macrophytes into a state of algal blooms and simplified trophic nets, resulting in a definitive loss of biodiversity.
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Temperatures will constantly increase, with high-temperature cells expanding to saturate the entire basin by 2100, reaching altitudes as high as 300–400 meters. By 2050, a significant shift in species composition will occur, triggering negative ecological and economic consequences. These environmental shifts will lead to the degradation of biodiversity assets and essential ecosystem services. Immediate policy actions are required to mitigate these risks, including the implementation of water drainage and refuelling strategies to combat eutrophication and drought."
+"Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?","**Verified comparison [K9]**
 
-The lake operates under a Mediterranean humid climate, with 800 mm of annual rainfall primarily occurring in autumn and winter, which drives the water to its highest levels. While the Massaciuccoli lake is shallow and remains well-mixed year-round, the deeper sandpits (San Rocchino, Incrociata, and Sisa) develop distinct seasonal thermal stratification. During summer, a warm surface layer (epilimnion) forms over cooler deep waters (hypolimnion), separated by a metalimnion zone. This stratification reverses in winter.
+A: Which scenario produces higher ecosystem risk: biodiversity -30%
 
-Water temperature dictates density and mixing, directly influencing biochemical reactions and thermodynamic equilibrium. In the Porta Lake, methane production is accelerated by high summer temperatures. In winter, methane diffusive fluxes are highest near the shores and within reed beds, where dense vegetation hinders wind-driven mixing and oxygenation. Conversely, methane fluxes decrease with depth due to more efficient surface water mixing and stratification processes."
-"How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?","### Scientific Report: Ecological Risk Characterization of Precipitation Loss
+B: tree cover -30%?
 
-**Overview**
-This report characterizes the association between precipitation loss and ecosystem risk within the Massaciuccoli Lake Basin based on the provided dataset. The analysis utilizes a classification system where ""High Risk"" labels identify areas experiencing anomalous conditions of biodiversity, phenological productivity, and anthropogenic stressors [I1].
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
 
-**Risk Characterization and Contrast Analysis**
-To evaluate how reduced precipitation affects ecological conditions, we examine the relationship between **Precipitation loss** (an encoded indicator of increased aridity) and the established risk categories. 
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 0.062776 | 6.040663 |
+| Change from reference (percentage points) | -6.769673 | -0.791786 |
+| Relative high-risk count change (%) | -99.081209 | -11.588619 |
 
-Using the **CONTRAST standardised class separation** method, the following results were observed:
-*   **Precipitation loss Mean (High Risk):** 0.803842
-*   **Precipitation loss Mean (Low Risk):** 1.028235
-*   **Standardised Class Separation:** -0.325971
+A minus B: -2952 high-risk cells; -5.977887 percentage points. Undefined relative changes indicate a zero high-risk reference count.
 
-The negative contrast value indicates that the mean for Precipitation loss is higher in ""Low Risk"" areas compared to ""High Risk"" areas [I2]. This suggests that within the specific logic of this ecosystem risk model—which identifies high-risk clusters based on extreme anomalies in biodiversity and productivity—the High Risk classification is associated with lower levels of precipitation loss than the Low Risk classification.
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=31, Low Risk=49351, Medium Risk=0}. B class counts: {High Risk=2983, Low Risk=45610, Medium Risk=789}.
 
-**Contextual Limitations**
-It is important to note the following regarding these findings:
-1.  **Causation:** The data cannot establish direct or exclusive causation; these associations describe the patterns used to construct the risk labels rather than independent validation of environmental impacts.
-2.  **Methodology:** The predictors used to construct the risk labels are part of the same framework as the observations. A variable's absence from a specific characterization method does not prove it is an indirect cause or irrelevant.
-3.  **Qualitative Context:** This report provides qualitative context regarding existing label patterns and has NOT simulated a numerical scenario or forecasted future risk probabilities. 
-4.  **Asset Preservation:** High biodiversity, productivity, and tree cover are identified as fragile assets within this model; they represent conditions to be preserved rather than variables to be reduced to lower a risk score [I1].
+**Applied changes in A**
 
-**Conclusion**
-In the Massaciuccoli basin, ""High Risk"" ecosystem labels are associated with lower mean precipitation loss values compared to ""Low Risk"" areas. These associations reflect the specific clustering of stressors (such as land use increase and temperature rise) that define the high-risk ecological state in this study.
+Specified: Biodiversity -30% relative change; input means 141.031044 → 98.721731. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species. Changed cells: 49382. Physically clipped cells: 0.
 
-**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+Out-of-training-range scenario cells: 265. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Tree cover density -30% relative change; input means 20.909056 → 14.636339. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 14087. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
 
 Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
 
 **Ecological context**
 
-The basin will experience widespread drying as heavy precipitation becomes increasingly confined to mountain areas, causing a decline in species composition. Even reduced emissions are insufficient to prevent these environmental shifts. Birds face the most severe impact, with a massive loss in species richness by 2100, while significant changes occur as early as 2050. Conversely, the habitat suitability for specific insect groups will increase in both the short and long term. However, this growth masks the extinction of specific endemic or endangered species within those groups."
+Climate change poses a severe threat to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant shifts in species composition will occur as early as 2050, leading to profound ecological and economic consequences. Rising temperatures and increasing aridity will force aquatic and terrestrial species to migrate toward cooler, water-rich areas, while birds face extensive species-richness loss by 2100. Even under moderate emission scenarios, these changes remain inevitable. Conversely, habitat suitability for certain insect groups will increase. To prevent the degradation of biodiversity assets and essential ecosystem services, policy-making authorities must implement urgent mitigation strategies, such as water-refuelling and drainage interventions, to combat the accelerating trends of heat and drought."
+"Which contributes more to ecosystem risk: biodiversity or tree cover?","The observed class comparison between biodiversity and tree cover density reveals descriptive associations with high-risk ecosystem classifications rather than established causal contributions [K2]. In the analyzed dataset ($n=49,382$), both variables exhibit higher mean values in cells designated as ""high-risk"" compared to ""low-risk"" cells.
+
+Biodiversity (annual species richness) shows a standardized contrast of 0.616280, where the high-risk mean (151.202727) exceeds the low-risk mean (140.015915). Tree cover density exhibits a slightly higher standardized contrast of 0.687071, with a high-risk mean of 43.104031 compared to a low-risk mean of 19.582525. These values represent signed class separations and do not imply that these features cause risk or that their reduction would mitigate it; rather, they describe the characteristics of cells currently labeled as high-risk.
+
+**Comparison Table and Assumptions**
+
+| Scenario | Feature | Population Mean | High-Risk Mean | Low-Risk Mean | Standardized Contrast |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Baseline** | Shared Dataset | — | — | — | — |
+| **Alternative A** | Biodiversity | 141.031044 | 151.202727 | 140.015915 | 0.616280 |
+| **Alternative B** | Tree cover density | 20.909056 | 43.104031 | 19.582525 | 0.687071 |
+
+**Assumptions and Parameters:**
+*   **Metric:** Standardized class separation (High-Risk Mean - Low-Risk Mean) / Population SD.
+*   **Climate Indicators:** Temperature, aridity, and precipitation loss (Hydrological group includes aridity and precipitation loss).
+*   **Relative Changes:** Not applicable for this observed comparison mode; no numerical interventions or synthetic scenarios were simulated.
+*   **Clipping/Support:** Values are within valid numeric ranges; no out-of-support values identified.
+*   **Causality:** No direct causation, predictive importance, or validated mitigation efficacy is established. Conservation does not imply a richness increase.
+
+**Verified comparison [K2]**
+
+A: Which contributes more to ecosystem risk: biodiversity
+
+B: tree cover?
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+| B | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?","**Verified comparison [K9]**
+
+A: Which has a stronger effect on ecosystem risk: evapotranspiration increase
+
+B: precipitation decrease?
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 6.696772 | 6.741323 |
+| Change from reference (percentage points) | -0.135677 | -0.091126 |
+| Relative high-risk count change (%) | -1.985774 | -1.333729 |
+
+A minus B: -22 high-risk cells; -0.044551 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=3307, Low Risk=45303, Medium Risk=772}. B class counts: {High Risk=3329, Low Risk=45286, Medium Risk=767}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Atmospheric aridity increase +50% relative change; input means 53.483586 → 80.225378. Evapotranspiration changes are represented by relative changes in the stored aridity indicator. This is a declared model-input proxy, not calibrated physical PET. Changed cells: 48640. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 25737. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Precipitation loss -50% relative change; input means 1.020327 → 1.530491. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall. Changed cells: 46156. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 5715. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Surface water chemistry is highly heterogeneous across time and space, driven by rock weathering, evaporation, precipitation, and seawater mixing. Electrical conductivity increases during the hottest and driest seasons when low precipitation and high evaporation reduce water levels. Hydrochemical facies transition from Ca-HCO3 to Ca-SO4 and Na-Cl moving from the southeastern sector toward the lake, specifically shifting to Na-Cl during peak heat and drought. In contrast, groundwater remains homogeneous, confirming that surface water is influenced by multiple distinct sources and hydrochemical processes.
+
+Climate change poses a severe risk to the biodiversity and ecosystem services of the Massaciuccoli basin. A significant shift in species composition will occur by 2050, leading to negative ecological and economic consequences. Immediate policy intervention is required to mitigate these risks through water drainage and refuelling strategies to prevent the degradation of biodiversity assets."
+"Which scenario is worse: temperature +3°C or precipitation −20%?","**Verified comparison [K9]**
+
+A: Which scenario is worse: temperature +3°C
+
+B: precipitation -20%?
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 6.830424 |
+| Change from reference (percentage points) | 4.694018 | -0.002025 |
+| Relative high-risk count change (%) | 68.701838 | -0.029638 |
+
+A minus B: 2319 high-risk cells; 4.696043 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=3373, Low Risk=45242, Medium Risk=767}.
+
+**Applied changes in A**
+
+Specified: Temperature increase +3 input units; input means 1.501998 → 4.501998. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Precipitation loss -20% relative change; input means 1.020327 → 1.224392. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall. Changed cells: 46156. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 4381. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%)","**Verified comparison [K9]**
+
+A: Compare a scenario with increased tree cover (70%)
+
+B: one with reduced biodiversity (-30%)
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 7.326556 | 0.062776 |
+| Change from reference (percentage points) | 0.494107 | -6.769673 |
+| Relative high-risk count change (%) | 7.231772 | -99.081209 |
+
+A minus B: 3587 high-risk cells; 7.26378 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=3618, Low Risk=45021, Medium Risk=743}. B class counts: {High Risk=31, Low Risk=49351, Medium Risk=0}.
+
+**Applied changes in A**
+
+Specified: Tree cover density +70% relative change; input means 20.909056 → 27.385365. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 13959. Physically clipped cells: 11642.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Biodiversity -30% relative change; input means 141.031044 → 98.721731. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 265. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Bird species richness will collapse by 98.3% by 2050 and 99.9% by 2100 under RCP8.5 scenarios. This decline is driven by severe habitat loss and significant distribution shifts. While bird populations face near-total extinction, insect populations will experience a substantial increase in richness, growing by over 30% by the end of the century. Although insect richness in 2016 shows a discrepancy with historical trends, this is due to species expanding into new habitats and losing others. Overall species richness will plummet by approximately 80% by 2100. These environmental shifts are dictated by large-scale variations in temperature and precipitation, which override smaller fluctuations in land cover and geomorphological parameters."
+"Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.","The following analysis compares two hypothetical scenarios based on a Random Forest surrogate model of existing ecosystem risk labels [K10]. The shared baseline for both scenarios is an initial state where the predicted high-risk share is 6.832449%.
+
+**Scenario A** evaluates a temperature increase of 2.0°C. This modification results in a predicted high-risk cell share of 11.526467%, representing a change of 4.694018 percentage points and a relative increase in high-risk counts of 68.701838%. Notably, all 49,382 cells are identified as being outside the training range for this temperature input, meaning the model does not reliably extrapolate these values.
+
+**Scenario B** evaluates a temperature increase of 2.0°C combined with an assumed 50% relative increase in tree cover density (shifting the reference mean from 20.909056 to a scenario mean of 26.751549). This scenario results in a predicted high-risk cell share of 11.955773%, representing a change of 5.123324 percentage points and a relative increase in high-risk counts of 74.985181%. In this scenario, 10,051 cells were physically clipped due to the tree cover transformation.
+
+**Comparison Summary:**
+Scenario B exhibits a higher predicted high-risk cell share than Scenario A. The difference between the two alternatives is -0.429306 percentage points (A minus B). These results represent descriptive associations based on conditional sensitivity estimates; no direct causation, validated mitigation efficacy, or measured resilience changes are established. Conservation does not imply a richness increase.
+
+**Computed Comparison Table:**
+
+| Metric | Shared Baseline | Scenario A (+2°C) | Scenario B (+2°C, +50% Tree Cover) |
+| :--- | :--- | :--- | :--- |
+| **High Risk Share (%)** | 6.832449 | 11.526467 | 11.955773 |
+| **High Risk Count** | 3,374 | 5,692 | 5,904 |
+| **Low Risk Count** | 45,241 | 43,690 | 43,478 |
+| **Medium Risk Count** | 767 | 0 | 0 |
+| **Cells Changing Class** | N/A | 2,497 | 2,721 |
+
+**Assumptions and Indicators:**
+*   **Climate Indicators:** Temperature (encoded as a change in the stored anomaly variable).
+*   **Land-Use Prevalence Interventions:** Tree cover density (applied as a 50% relative increase where magnitude was unspecified).
+*   **Physical Clipping:** 10,051 cells were clipped in Scenario B.
+*   **Out-of-Support Values:** All 49,382 cells in both scenarios are outside the training range for temperature increases.
+
+**Verified comparison [K10]**
+
+A: Compare a scenario with temperature +2°C
+
+B: a scenario with temperature +2°C but increased tree cover.
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 11.955773 |
+| Change from reference (percentage points) | 4.694018 | 5.123324 |
+| Relative high-risk count change (%) | 68.701838 | 74.985181 |
+
+A minus B: -212 high-risk cells; -0.429306 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=5904, Low Risk=43478, Medium Risk=0}.
+
+**Applied changes in A**
+
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Assumed (amount unspecified): Tree cover density +50% relative change; input means 20.909056 → 26.751549. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 13959. Physically clipped cells: 10051.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Annual temperatures are constantly increasing. While mountain areas maintain significantly lower temperatures through 2100, high-temperature cells will saturate the basin by 2100 under RCP4.5 and RCP8.5 scenarios, reaching altitudes of 300–400 meters. The extent of high temperatures will increase by 28.5% to 33% by 2050 and reach full basin saturation by 2100. Only a few cells will remain outside of high-temperature coverage by 2050."
+"Compare climate stress and biodiversity decline as drivers of ecosystem risk.","The observed class comparison between climate stress and biodiversity metrics provides descriptive associations regarding their distribution across high-risk and low-risk ecosystem cells [K2].
+
+**Climate Stress Indicators**
+The climate stress profile is defined by three encoded indicators: Temperature increase, Atmospheric aridity increase (evapotranspiration), and Precipitation loss. 
+*   **Temperature increase** shows a positive association with higher risk labels, with a standardized contrast of 0.640259.
+*   **Atmospheric aridity increase** and **Precipitation loss** exhibit negative associations with the high-risk label, showing standardized contrasts of -0.498019 and -0.325971, respectively. These values indicate that, in the observed dataset, these specific hydrological metrics were lower on average in high-risk cells compared to low-risk cells.
+
+**Biodiversity Metrics**
+The biodiversity driver is represented by the annual species richness index. This metric demonstrates a positive association with the high-risk classification, yielding a standardized contrast of 0.616280. This indicates that higher mean species richness was associated with the high-risk cell share in the observed data.
+
+**Summary Table of Observed Associations**
+
+| Driver Category | Indicator | High-Risk Mean | Low-Risk Mean | Population SD | Standardized Contrast | Direction |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Climate Stress** | Temperature increase | 1.503286 | 1.501933 | 0.002112 | 0.640259 | Higher in High-Risk |
+| | Atmospheric aridity | 39.582135 | 54.049953 | 29.050715 | -0.498019 | Higher in Low-Risk |
+| | Precipitation loss | 0.803842 | 1.028235 | 0.688383 | -0.325971 | Higher in Low-Risk |
+| **Biodiversity** | Species Richness | 151.202727 | 140.015915 | 18.152154 | 0.616280 | Higher in High-Risk |
+
+**Assumptions and Constraints**
+*   **Metric:** The analysis measures predicted high-risk cell share, not the probability of ecological collapse.
+*   **Causality:** No direct or exclusive causation, predictive importance, or validated mitigation efficacy is established by these associations.
+*   **Conservation:** Conservation status does not imply a numerical increase in species richness; biodiversity and vegetation are treated as fragile assets.
+*   **Interventions:** No numerical interventions, group causal scores, or measured resilience changes were computed.
+*   **Data Integrity:** Values are clipped at physical limits; no synthetic scenarios or significance tests were invented.
+
+**Verified comparison [K2]**
+
+A: Compare climate stress
+
+B: biodiversity decline as drivers of ecosystem risk.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| A | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| A | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the biodiversity and ecosystem services of the Massaciuccoli basin. Significant changes in species composition will occur by 2050, leading to profound ecological and economic consequences. While habitat suitability improved from 1950 to the present due to conservation efforts, rising temperatures and aridity will force aquatic and terrestrial species to migrate toward cooler, water-rich areas. Conversely, these conditions will favor the expansion of certain insect populations. These shifts will result in a significant degradation of biodiversity assets and a decline in essential ecosystem services. To prevent these impacts, policy-making authorities must implement urgent mitigation strategies, such as water-refuelling and drainage management, to counteract the increasing trends of heat and drought."
+"Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.","**Verified comparison [K2]**
+
+A: Compare tree cover restoration
+
+B: biodiversity conservation as risk mitigation strategies.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which intervention would be more effective: increasing tree cover or reducing land-use change?","**Verified comparison [K9]**
+
+A: Which intervention would be more effective: increasing tree cover
+
+B: reducing land use change?
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 7.294156 | 6.824349 |
+| Change from reference (percentage points) | 0.461707 | -0.0081 |
+| Relative high-risk count change (%) | 6.757558 | -0.118554 |
+
+A minus B: 232 high-risk cells; 0.469807 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=3602, Low Risk=45028, Medium Risk=752}. B class counts: {High Risk=3370, Low Risk=45245, Medium Risk=767}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Tree cover density +50% relative change; input means 20.909056 → 26.751549. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 13959. Physically clipped cells: 10051.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Land use increase -50% relative change; input means 0.001033 → 0.000476. Categorical land-use-change code: a reduction avoids change in a seed-42 random subset of nonzero coded cells, setting those cells to unchanged (zero). Retained category codes are never fractionally rescaled; this is a stylized prevalence intervention, not an area-weighted land-use forecast. Changed cells: 31. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.","The observed class comparison between hydrological stress and biodiversity stress reveals distinct descriptive associations regarding high-risk cell shares [K2]. 
+
+Hydrological stress is characterized by two climate indicators: Atmospheric aridity increase and Precipitation loss. In the dataset, both metrics exhibit a negative standardized contrast, meaning their mean values are higher in low-risk cells than in high-risk cells. Specifically, the mean Atmospheric aridity increase for high-risk cells is 39.582135%, compared to 54.049953% in low-risk cells (standardized contrast: -0.498019). Similarly, the mean Precipitation loss is lower in high-risk cells (0.803842) than in low-risk cells (1.028235), with a standardized contrast of -0.325971.
+
+In contrast, biodiversity stress—represented by the annual species richness index—shows a positive standardized contrast. The mean Biodiversity value for high-risk cells is 151.202727, which is higher than the mean of 140.015915 observed in low-risk cells (standardized contrast: 0.616280). These associations describe the distribution of existing risk labels and do not establish causal links, predictive importance, or measured changes in ecosystem resilience.
+
+**Computed Comparison Table**
+
+| Alternative | Role | High-Risk Mean | Low-Risk Mean | Standardized Contrast | Direction |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Hydrological Stress** | Atmospheric aridity increase | 39.582135 | 54.049953 | -0.498019 | higher_in_low_risk |
+| | Precipitation loss | 0.803842 | 1.028235 | -0.325971 | higher_in_low_risk |
+| **Biodiversity Stress** | Biodiversity | 151.202727 | 140.015915 | 0.616280 | higher_in_high_risk |
+
+**Assumptions and Constraints**
+*   **Shared Baseline:** Reference period 1971-2010.
+*   **Explicit Quantities:** Values represent observed means from the population (n=49,382).
+*   **Relative Changes:** Not applicable for this descriptive mode; no synthetic scenarios were simulated.
+*   **Climate Indicators:** Temperature, aridity, and precipitation loss.
+*   **Physical Clipping/Out-of-Support:** No values were clipped or excluded from the calculation.
+*   **Causality:** No direct or exclusive causation or validated mitigation efficacy is established.
+*   **Resilience:** No numerical resilience change or group causal score was computed.
+
+**Verified comparison [K2]**
+
+A: Compare hydrological stress
+
+B: biodiversity stress in terms of ecosystem resilience.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| A | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."

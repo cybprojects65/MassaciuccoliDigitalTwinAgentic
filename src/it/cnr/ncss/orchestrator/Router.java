@@ -56,8 +56,13 @@ public class Router {
               ecosystem risk when ...", and "Assess ecosystem risk under a scenario ..." requests belong
               here, including when a magnitude is missing or says substantially/significantly.
               Quantified requests are simulated; missing magnitudes require clarification in this task.
-            RISK_COMPARISON: Compare TWO OR MORE scenarios, pressures or interventions for risk.
-              Several simultaneous changes within one scenario belong to RISK_VARIATION.
+             RISK_COMPARISON: Compare TWO OR MORE scenarios, pressures or interventions for risk.
+              Includes comparing bare-variable contributions (biodiversity OR tree cover), climate versus
+              biodiversity drivers, hydrological versus biodiversity resilience, restoration/conservation,
+              and the relative effectiveness of two interventions. This task chooses paired numerical
+              scenarios or descriptive class comparisons as appropriate. Directed unspecified changes
+              use the authorised 50% relative default. Several simultaneous changes within ONE scenario
+              belong to RISK_VARIATION; shared changes in TWO alternatives remain RISK_COMPARISON.
             ENM: Species-specific habitat suitability, habitat drivers, fragmentation, connectivity,
               suitable habitat extent or ecological niche model performance (including AUC).
             CHAT: Greetings and general ecosystem explanations without a dataset analysis request.

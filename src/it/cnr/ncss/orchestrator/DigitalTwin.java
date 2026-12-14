@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?";
+		String query = "Are multiple environmental drivers equally important for Alcedo atthis?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

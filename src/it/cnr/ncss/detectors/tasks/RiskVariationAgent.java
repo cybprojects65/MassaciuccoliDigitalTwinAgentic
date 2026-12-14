@@ -21,9 +21,20 @@ public final class RiskVariationAgent {
         BY_UNITS change. RANGE(role,mode,from,to) proposes explicit endpoints: RANGE_UNITS for
         temperature anomalies and tree-cover percentages; RANGE_PERCENT for biodiversity as percentages
         of each observed cell's index. Percent BY 20 is different from FROM 30 TO 70 percentage points.
-        Propose ALL requested variables. Use negative values for decreases and positive for increases.
-        Half means a 50 percent reduction. Do not invent a magnitude for substantial/significant/increased
-        without a number. CLARIFY asks for missing quantities and must not run a partial scenario.
+        Propose ALL requested variables. Use the exact role, mode and quantities from
+        PLAN.requested_changes and the allowed schema; their numeric enums are authoritative.
+        Values ALWAYS express the requested input direction: negative for decreases, positive for increases.
+        Example: precipitation decreases by 10% requires CHANGE PRECIPITATION BY_PERCENT value -10.
+        Never send +10, -0.1 or +0.1 for that request. The execution tool alone maps -10 to a +10%
+        relative change of the stored precipitation-LOSS proxy. Do not pre-invert loss indicators.
+        Half means a 50 percent reduction. USER-AUTHORISED DEFAULT: when a direction is specified
+        without a numeric magnitude (including substantially or significantly), propose BY_PERCENT
+        +50 for increases or -50 for decreases. PLAN.default_assumptions identifies these choices.
+        This includes temperature: default +50 means a relative increase of the stored temperature
+        anomaly, never +50 Celsius degrees. Preserve every explicit magnitude and endpoint; default
+        only the unspecified roles in a mixed scenario. State the assumptions clearly in the report.
+        CLARIFY remains for unknown directions or incomplete/ambiguous numeric ranges, not missing
+        magnitudes that have a stated direction. Never simulate only part of a requested scenario.
         CLEAR(role) removes a mistaken proposal before replacement. CHECK validates the complete scenario,
         reports transformations and out-of-training-range cells. MODEL prepares/caches the existing Weka
         random forest and diagnoses held-out label reproduction; RUN predicts observed, reference and
@@ -42,7 +53,7 @@ public final class RiskVariationAgent {
         """;
     public RiskVariationAgent(DataAgent.Selector selector,DataAgent.Answerer answerer,Loader loader,int maxSteps){if(maxSteps<8||maxSteps>24)throw new IllegalArgumentException("Invalid scenario step limit");this.selector=selector;this.answerer=answerer;this.loader=loader;this.maxSteps=maxSteps;}
     public Result run(String question){
-        String id=UUID.randomUUID().toString();Map<String,Object> trace=new LinkedHashMap<>();List<Map<String,Object>> events=new ArrayList<>();trace.put("request_id",id);trace.put("protocol","java-risk-variation-agent-v1");trace.put("question",question);trace.put("events",events);
+        String id=UUID.randomUUID().toString();Map<String,Object> trace=new LinkedHashMap<>();List<Map<String,Object>> events=new ArrayList<>();trace.put("request_id",id);trace.put("protocol","java-risk-variation-agent-v3");trace.put("question",question);trace.put("events",events);
         ScenarioEngine engine=null;Map<String,Map<String,Object>> evidence=new LinkedHashMap<>();Set<String> seen=new HashSet<>();String feedback="";int errors=0;
         try{
             if(question==null||question.isBlank()||question.length()>16000)throw new IllegalArgumentException("Provide a scenario question of 1-16000 characters");
@@ -57,7 +68,7 @@ public final class RiskVariationAgent {
                     if(!allowed)throw new IllegalArgumentException("Select an action from the current allowed schema");
                     if(engine==null){if(!action.equals("CATALOG"))throw new IllegalArgumentException("Inspect CATALOG first");engine=loader.load(question);trace.put("source_sha256",engine.data().hash());trace.put("dataset_rows",engine.data().rows());}
                     if(action.equals("CLARIFY")){if(engine.missingQuantities().isEmpty())throw new IllegalArgumentException("No missing magnitude: propose and check the explicit scenario");
-                        String answer="Please specify the amount of change for "+String.join(", ",engine.missingQuantities())+" (degrees for temperature; percentages for the other variables). No scenario was simulated.";trace.put("plan",engine.plan());return result(answer,"needs_clarification",id,trace);}
+                        String answer="Please clarify the change for "+String.join(", ",engine.missingQuantities())+" (provide an increase/decrease direction or complete numeric endpoints). A directed change with no amount uses the 50% relative default. No scenario was simulated.";trace.put("plan",engine.plan());return result(answer,"needs_clarification",id,trace);}
                     if(action.equals("FINISH")){engine.result();return finish(question,engine,evidence,events,id,trace);}
                     String key=DataAgent.json(a)+":"+DataAgent.json(engine.plan());if(!seen.add(key))throw new IllegalArgumentException("This successful action is already available; inspect its observation and select another action");
                     Map<String,Object> output;
@@ -68,7 +79,7 @@ public final class RiskVariationAgent {
                         case "CLEAR"->engine.clear(Role.valueOf(a.get("role")));case "CHECK"->engine.check();case "MODEL"->engine.prepare();case "RUN"->engine.run();default->throw new IllegalArgumentException("Unknown tool");};}
                     catch(Exception ex){seen.remove(key);throw ex;}
                     Map<String,Object> observation=Map.of("tool",action,"ok",true,"data",output);String reference="S"+(evidence.size()+1);evidence.put(reference,observation);event.put("observation_id",reference);event.put("observation",observation);feedback="";errors=0;
-                }catch(Exception ex){if(ex instanceof InterruptedException){Thread.currentThread().interrupt();throw ex;}event.put("rejection",error(ex));feedback=error(ex);if(++errors>=3)throw new IllegalStateException("Three consecutive scenario decisions failed: "+feedback);}
+                }catch(Exception ex){if(ex instanceof InterruptedException){Thread.currentThread().interrupt();throw ex;}event.put("rejection",error(ex));feedback=error(ex);System.out.println("[RISK-VARIATION-AGENT] decision_rejected="+feedback);if(++errors>=3)throw new IllegalStateException("Three consecutive scenario decisions failed: "+feedback);}
             }
             if(engine!=null&&engine.ran()){trace.put("completion_reason","Decision limit reached after verified RUN; returning executed report");return finish(question,engine,evidence,events,id,trace);}
             throw new IllegalStateException("Scenario action limit reached without an executed result");
@@ -79,6 +90,7 @@ public final class RiskVariationAgent {
         String reference=evidence.entrySet().stream().filter(e->e.getValue().get("tool").equals("RUN")&&e.getValue().get("data")==result).map(Map.Entry::getKey).findFirst().orElseThrow();
         String narrative=null;String prompt="Write a concise scientific interpretation of the executed scenario below. Cite ["+reference+"]. Explain what the predicted high-risk cell shares mean. "
             +"Do not invent numbers, causal effects or calibrated physical rainfall/PET changes. Clearly identify indicator proxies, held-fixed variables, physical clipping and out-of-support inputs when present. "
+            +"If default_assumptions is nonempty, say those magnitudes were ASSUMED under the user's 50 percent relative-change policy. Never describe them as user-specified numbers. "
             +"Reference and scenario may both be hypothetical FROM/TO conditions. Do not treat class labels as calibrated probabilities. Do not recommend reducing biodiversity or vegetation to lower risk. "
             +"A verified numeric report and scientific limitations will be appended. Return prose, not JSON.\nQUESTION:\n"+DataAgent.json(question)+"\nOBSERVATION "+reference+":\n"+DataAgent.json(result);
         for(int attempt=1;attempt<=2;attempt++){
@@ -96,7 +108,7 @@ public final class RiskVariationAgent {
         StringBuilder text=new StringBuilder("**Executed scenario ["+id+"]**\n\nPredicted high-risk cell share: "+fmt(r.get("reference_high_risk_share_percent"))+"% in the reference and "+fmt(r.get("scenario_high_risk_share_percent"))+"% in the scenario; change "+fmt(r.get("high_risk_share_change_percentage_points"))+" percentage points. Relative change in predicted high-risk cell count: "+(r.get("relative_high_risk_count_change_percent")==null?"undefined (the reference count is zero)":fmt(r.get("relative_high_risk_count_change_percent"))+"%")+".\n\nReference class counts: "+r.get("reference_predicted_class_counts")+". Scenario class counts: "+r.get("scenario_predicted_class_counts")+".\n\n");
         @SuppressWarnings("unchecked") Map<String,Object> c=(Map<String,Object>)r.get("scenario_check");
         @SuppressWarnings("unchecked") List<Map<String,Object>> transformations=(List<Map<String,Object>>)c.get("transformations");
-        for(Map<String,Object> t:transformations){text.append(t.get("feature")).append(": ").append(t.get("mode")).append(" ");if(t.get("mode").toString().startsWith("RANGE"))text.append(t.get("from")).append(" to ").append(t.get("to"));else text.append(t.get("value"));text.append("; input means ").append(fmt(t.get("reference_mean"))).append(" → ").append(fmt(t.get("scenario_mean"))).append("; physically clipped cells ").append(t.get("physically_clipped_cells")).append(". ").append(t.get("semantics")).append("\n\n");}
+        for(Map<String,Object> t:transformations){if("assumed_default".equals(t.get("magnitude_source")))text.append("Assumed ").append(((Number)t.get("value")).doubleValue()>0?"+":"").append(fmt(t.get("value"))).append("% relative change (amount unspecified): ");text.append(t.get("feature")).append(": ").append(t.get("mode")).append(" ");if(t.get("mode").toString().startsWith("RANGE"))text.append(t.get("from")).append(" to ").append(t.get("to"));else text.append(t.get("value"));text.append("; input means ").append(fmt(t.get("reference_mean"))).append(" → ").append(fmt(t.get("scenario_mean"))).append("; physically clipped cells ").append(t.get("physically_clipped_cells")).append(". ").append(t.get("semantics")).append("\n\n");}
         text.append("Out-of-training-range cells: reference ").append(((Map<?,?>)c.get("reference_outside_support")).get("distinct_cells")).append("; scenario ").append(((Map<?,?>)c.get("scenario_outside_support")).get("distinct_cells")).append(". These inputs are retained; random forests do not reliably extrapolate.\n\n");
         Map<?,?> m=(Map<?,?>)r.get("model");text.append("Held-out label-reproduction accuracy: ").append(fmt(m.get("held_out_accuracy"))).append("; macro F1: ").append(fmt(m.get("held_out_macro_f1"))).append(". Final fit uses all records.");return text.toString();
     }
@@ -114,10 +126,8 @@ public final class RiskVariationAgent {
             else{
                 if(!e.changedRoles().isEmpty())options.add(branch("CLEAR",Map.of("role",Map.of("type","string","enum",e.changedRoles().stream().map(Enum::name).toList()))));
                 if(!e.pendingRoles().isEmpty()){
-                    Map<String,Object> pending=Map.of("type","string","enum",e.pendingRoles().stream().map(Enum::name).toList());
-                    Map<String,Object> n=Map.of("type","number");
-                    options.add(branch("CHANGE",Map.of("role",pending,"mode",Map.of("type","string","enum",List.of("BY_PERCENT","BY_UNITS")),"value",n)));
-                    options.add(branch("RANGE",Map.of("role",pending,"mode",Map.of("type","string","enum",List.of("RANGE_UNITS","RANGE_PERCENT")),"from",n,"to",n)));
+                    for(Change requested:e.requestedChanges())if(e.pendingRoles().contains(requested.role()))
+                        options.add(branch(requested.mode().startsWith("RANGE")?"RANGE":"CHANGE",ScenarioRequest.argumentSchema(requested)));
                 } else if(!e.checked()) options.add(branch("CHECK",Map.of()));
                 else if(!e.prepared()) options.add(branch("MODEL",Map.of()));
                 else if(!e.ran()) options.add(branch("RUN",Map.of()));
