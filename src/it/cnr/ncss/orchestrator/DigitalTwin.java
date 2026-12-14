@@ -132,7 +132,8 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "Which environmental variables are available in the dataset?";
+		String query = "Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.";
+		//String query = "Which environmental variables are explicitly included in the dataset?";
 		
 		DigitalTwin dt = new DigitalTwin();
 

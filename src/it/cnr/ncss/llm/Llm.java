@@ -135,10 +135,8 @@ public class Llm {
 
     /** Bounded plain-text reporting, separate from small JSON tool decisions. */
     public String sendBoundedText(String query, int outputTokens) throws Exception {
-        if (outputTokens < 1 || outputTokens > 4096) {
-            throw new IllegalArgumentException("Invalid text generation limits");
-        }
-        return sendInternal(query, null, outputTokens);
+        return LlmBoundedText.generate(modelInUse.name, outputTokens,
+                tokens -> sendInternal(query, null, tokens));
     }
 
     private String sendInternal(String query, Object schema, Integer outputTokens) throws Exception {
@@ -161,7 +159,9 @@ public class Llm {
 		req.options.put("top_p", Double.parseDouble(config.getProperty("top_p")));
 		req.options.put("seed", 42);
 		req.think = false;
-        if (schema != null) req.format = schema;
+        if (schema != null) {
+            req.format = LlmHttpTransport.compatibleSchema(schema, modelInUse.name);
+        }
         if (outputTokens != null) {
             req.options.put("num_predict", outputTokens);
             req.options.put("temperature", 0.0);
@@ -181,40 +181,28 @@ public class Llm {
 		System.out.println("[LLM] JSON request chars: " + json.length());
 		System.out.println("[LLM] JSON request bytes UTF-8: " + json.getBytes(StandardCharsets.UTF_8).length);
 		
-		HttpRequest request = HttpRequest.newBuilder().uri(URI.create(llm_url))
-				.header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofString(json)).build();
-
-		System.out.println("[LLM] sending query");
-		long t0 = System.currentTimeMillis();
-
-		if (outputTokens != null) {
-            request = HttpRequest.newBuilder().uri(URI.create(llm_url))
-                    .timeout(java.time.Duration.ofSeconds(60))
-                    .header("Content-Type", "application/json")
-                    .POST(HttpRequest.BodyPublishers.ofString(json)).build();
-        }
-        HttpResponse<String> response = client.send(request, HttpResponse.BodyHandlers.ofString());
-
-		long t1 = System.currentTimeMillis();
-		System.out.println("[LLM] answer generated in " + (t1 - t0) + "ms");
-
-		String jsonResponse = response.body();
-        if (outputTokens != null && (response.statusCode() < 200 || response.statusCode() >= 300)) {
-            throw new IllegalStateException("Structured LLM request returned HTTP " + response.statusCode());
-        }
+        System.out.println("[LLM] sending query");
+        long t0 = System.currentTimeMillis();
+        // Retain the full allowed-action schema in the prompt. A gateway 502 gets
+        // one schema-free JSON-mode retry; task-specific parsers still validate every action.
+        LlmHttpTransport.JsonFallback fallback = schema == null ? null : () -> {
+            req.format = "json";
+            return mapper.writeValueAsString(req);
+        };
+        LlmHttpTransport.Result transport = LlmHttpTransport.send(client, llm_url, json,
+                outputTokens != null, fallback, modelInUse.token);
+        long t1 = System.currentTimeMillis();
+        System.out.println("[LLM] answer generated in " + (t1 - t0) + "ms");
+        if (transport.jsonFallbackUsed()) System.out.println("[LLM] response_format=json (native-schema compatibility fallback)");
+        String jsonResponse = transport.body();
 		OllamaResponse responseObj = parseOllamaResponse(jsonResponse);
         if (outputTokens != null && (!responseObj.done || "length".equals(responseObj.done_reason)
                 || responseObj.response == null || responseObj.response.isBlank())) {
             System.out.println("[LLM-BOUNDED-REJECTED] " + jsonResponse);
-            throw new IllegalStateException("Bounded LLM response was incomplete or empty");
+            throw new LlmBoundedText.Incomplete(responseObj.done, responseObj.done_reason,
+                    outputTokens, responseObj.response);
         }
 
-		if (response.statusCode() < 200 || response.statusCode() >= 300) {
-		    throw new RuntimeException(
-		        "LLM server returned HTTP " + response.statusCode() + ": " + response.body()
-		    );
-		}
-		
 		if (!responseObj.done) {
 
 			System.out.println("Issue with llm server: " + responseObj.done_reason);

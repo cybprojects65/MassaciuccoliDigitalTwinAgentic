@@ -32,7 +32,7 @@ public class GBIFManager {
 	private final ObjectMapper mapper;
 
 	public GBIFManager() {
-		this.http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20)).build();
+		this.http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(60)).build();
 		this.mapper = new ObjectMapper();
 	}
 

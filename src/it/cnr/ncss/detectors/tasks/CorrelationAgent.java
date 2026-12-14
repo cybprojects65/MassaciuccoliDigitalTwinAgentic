@@ -131,7 +131,7 @@ public final class CorrelationAgent {
     private String finish(String question, Map<String,Map<String,Object>> observations, List<Map<String,Object>> events) throws Exception {
         Map<String,Object> supported = new LinkedHashMap<>();
         observations.forEach((id, value) -> {if (Boolean.TRUE.equals(value.get("ok"))) supported.put(id, value);});
-        String prompt = "Answer the correlation question from the successful observations below. Return a short scientific answer, not JSON. "
+        String prompt = "Answer the correlation question from the successful observations below. Return a concise scientific answer of at most 350 words, not JSON. "
                 + "State the selected source/target variable meanings and, when computed, the coefficient, sign, method and paired sample size. "
                 + "For rankings, identify the requested strongest associations from the ranked result, preserving negative signs. "
                 + "A strongest weak association remains weak; do not call it a dominant causal driver. Separate different measures. "
@@ -150,7 +150,19 @@ public final class CorrelationAgent {
         if (prompt.getBytes(StandardCharsets.UTF_8).length > 28000) throw new IllegalStateException("Correlation final prompt exceeds budget");
         for (int attempt = 1; attempt <= 2; attempt++) {
             Map<String,Object> event = new LinkedHashMap<>(); event.put("phase", "answer"); event.put("attempt", attempt); event.put("prompt", prompt); events.add(event);
-            String draft = answerer.answer(prompt); event.put("model_response", draft);
+            String draft;
+            try {
+                draft = answerer.answer(prompt);
+            } catch (Exception ex) {
+                if (ex instanceof InterruptedException) Thread.currentThread().interrupt();
+                event.put("rejection", error(ex));
+                if (ex instanceof it.cnr.ncss.llm.LlmBoundedText.Incomplete incomplete) {
+                    event.put("generation_attempts", incomplete.generationAttempts());
+                    event.put("partial_model_response", incomplete.partialResponse());
+                }
+                throw ex;
+            }
+            event.put("model_response", draft);
             // Reuse DATA's tested numeric/metadata checks using temporary reference aliases.
             Map<String,Object> aliases = new LinkedHashMap<>(); supported.forEach((id,value) -> aliases.put("D" + id.substring(1), value));
             String aliased = draft == null ? null : draft.replaceAll("\\bC([0-9]+)\\b", "D$1");

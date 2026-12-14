@@ -1,6 +1,7 @@
 package it.cnr.ncss.orchestrator;
 
 import java.io.BufferedWriter;
+import java.io.FileWriter;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -22,7 +23,7 @@ import java.util.List;
 	        List<String> queries = Files.readAllLines(
 	            benchmark, StandardCharsets.UTF_8
 	        );
-
+	        
 	        try (BufferedWriter writer = Files.newBufferedWriter(
 	                benchmarkResults, StandardCharsets.UTF_8)) {
 
@@ -46,6 +47,8 @@ import java.util.List;
 	                    "(?s)<think>.*?</think>", ""
 	                ).trim();
 
+	                //Files.write(Paths.get("myfile.txt"), "the text".getBytes(), StandardOpenOption.APPEND);
+	                
 	                writer.write(csvField(query));
 	                writer.write(',');
 	                writer.write(csvField(response));
