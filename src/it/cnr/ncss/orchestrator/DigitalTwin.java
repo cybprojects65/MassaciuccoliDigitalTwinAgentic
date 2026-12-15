@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "Which environmental variables are available in the dataset?";
+		String query = "Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?";
 		//String query = "Which environmental variables are explicitly included in the dataset?";
 		
 		DigitalTwin dt = new DigitalTwin();

@@ -1,9 +1,17 @@
-Which environmental variables are available in the dataset?
-Which environmental variables are explicitly included in the dataset?
-Which environmental stressors are explicitly measured in the dataset?
-Which variables in the dataset capture the main ecological dynamics of the basin?
-Which aspects of ecosystem functioning are represented in the dataset?
-Which ecological variables are represented in the dataset?
-Which ecological variables are available in the dataset for ecosystem assessment?
 Which environmental variables are most strongly associated with biodiversity in the Massaciuccoli basin?
 How does land-use change affect biodiversity in the Massaciuccoli basin?
+How does temperature change affect biodiversity in the Massaciuccoli ecosystem?
+How does evapotranspiration change affect biodiversity in the Massaciuccoli basin?
+How does tree cover affect biodiversity in the Massaciuccoli basin?
+Does temperature directly cause biodiversity loss in the basin?
+Does tree cover alone control biodiversity?
+Does precipitation directly cause biodiversity loss?
+Which environmental variable contributes most to biodiversity change?
+What factors drive changes in vegetation productivity?
+Which environmental variables are most strongly associated with evapotranspiration change?
+Which environmental variables are most strongly associated with precipitation change in the basin?
+How does precipitation affect species richness?
+What factors drive tree cover dynamics in the basin?
+What factors drive biodiversity patterns in the lake ecosystem?
+How does tree cover affect species richness?
+How does evapotranspiration affect biodiversity?
