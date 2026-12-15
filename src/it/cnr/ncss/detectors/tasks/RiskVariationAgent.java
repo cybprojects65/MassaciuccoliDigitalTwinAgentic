@@ -17,7 +17,7 @@ public final class RiskVariationAgent {
     private static final String INSTRUCTIONS="""
         You manage RISK VARIATION. Choose one small JSON tool action from the allowed schema.
         CATALOG inspects the full numeric dataset, variable meanings, and risk labels.
-        DESCRIBE(role) inspects one variable. CHANGE(role,mode,value) proposes a signed BY_PERCENT or
+        DESCRIBE(role) inspects an unread variable that is still pending in the requested scenario. CHANGE(role,mode,value) proposes a signed BY_PERCENT or
         BY_UNITS change. RANGE(role,mode,from,to) proposes explicit endpoints: RANGE_UNITS for
         temperature anomalies and tree-cover percentages; RANGE_PERCENT for biodiversity as percentages
         of each observed cell's index. Percent BY 20 is different from FROM 30 TO 70 percentage points.
@@ -35,7 +35,7 @@ public final class RiskVariationAgent {
         only the unspecified roles in a mixed scenario. State the assumptions clearly in the report.
         CLARIFY remains for unknown directions or incomplete/ambiguous numeric ranges, not missing
         magnitudes that have a stated direction. Never simulate only part of a requested scenario.
-        CLEAR(role) removes a mistaken proposal before replacement. CHECK validates the complete scenario,
+        Successful validated proposals are retained. Once all requested roles are proposed, CHECK validates the complete scenario,
         reports transformations and out-of-training-range cells. MODEL prepares/caches the existing Weka
         random forest and diagnoses held-out label reproduction; RUN predicts observed, reference and
         scenario datasets with that same fitted model. FINISH reports the executed current scenario.
@@ -53,24 +53,24 @@ public final class RiskVariationAgent {
         """;
     public RiskVariationAgent(DataAgent.Selector selector,DataAgent.Answerer answerer,Loader loader,int maxSteps){if(maxSteps<8||maxSteps>24)throw new IllegalArgumentException("Invalid scenario step limit");this.selector=selector;this.answerer=answerer;this.loader=loader;this.maxSteps=maxSteps;}
     public Result run(String question){
-        String id=UUID.randomUUID().toString();Map<String,Object> trace=new LinkedHashMap<>();List<Map<String,Object>> events=new ArrayList<>();trace.put("request_id",id);trace.put("protocol","java-risk-variation-agent-v3");trace.put("question",question);trace.put("events",events);
-        ScenarioEngine engine=null;Map<String,Map<String,Object>> evidence=new LinkedHashMap<>();Set<String> seen=new HashSet<>();String feedback="";int errors=0;
+        String id=UUID.randomUUID().toString();Map<String,Object> trace=new LinkedHashMap<>();List<Map<String,Object>> events=new ArrayList<>();trace.put("request_id",id);trace.put("protocol","java-risk-variation-agent-v4");trace.put("question",question);trace.put("events",events);
+        ScenarioEngine engine=null;Map<String,Map<String,Object>> evidence=new LinkedHashMap<>();Set<String> seen=new HashSet<>();Set<Role> described=EnumSet.noneOf(Role.class);String feedback="";int errors=0;
         try{
             if(question==null||question.isBlank()||question.length()>16000)throw new IllegalArgumentException("Provide a scenario question of 1-16000 characters");
             for(int step=1;step<=maxSteps;step++){
-                Map<String,Object> schema=schema(engine);String prompt=INSTRUCTIONS+"\nALLOWED ACTION SCHEMA:\n"+DataAgent.json(schema)+"\nPLAN:\n"+DataAgent.json(engine==null?Map.of():engine.plan())+"\nOBSERVATIONS:\n"+DataAgent.json(evidence)+"\nFEEDBACK:\n"+feedback+"\nQUESTION:\n"+DataAgent.json(question);
+                Map<String,Object> schema=schema(engine,described);String prompt=INSTRUCTIONS+"\nALLOWED ACTION SCHEMA:\n"+DataAgent.json(schema)+"\nPLAN:\n"+DataAgent.json(engine==null?Map.of():engine.plan())+"\nOBSERVATIONS:\n"+DataAgent.json(evidence)+"\nFEEDBACK:\n"+feedback+"\nQUESTION:\n"+DataAgent.json(question);
                 if(prompt.getBytes(StandardCharsets.UTF_8).length>60000)throw new IllegalStateException("Scenario prompt budget exceeded; evidence was not silently truncated");
                 Map<String,Object> event=new LinkedHashMap<>();event.put("step",step);event.put("prompt",prompt);events.add(event);
                 try{
                     String raw=selector.select(prompt,schema);event.put("model_response",raw);Map<String,String> a=parse(raw);String action=a.get("action");event.put("action",a);
                     @SuppressWarnings("unchecked") List<Map<String,Object>> choices=(List<Map<String,Object>>)schema.get("oneOf");
-                    boolean allowed=choices.stream().anyMatch(b->((Map<?,?>)((Map<?,?>)b.get("properties")).get("action")).get("enum").equals(List.of(action)));
-                    if(!allowed)throw new IllegalArgumentException("Select an action from the current allowed schema");
+                    boolean allowed=choices.stream().anyMatch(b->matches(b,a));
+                    if(!allowed)throw new IllegalArgumentException("Select an action AND its arguments from the current allowed schema; completed and unrelated lookups are unavailable");
                     if(engine==null){if(!action.equals("CATALOG"))throw new IllegalArgumentException("Inspect CATALOG first");engine=loader.load(question);trace.put("source_sha256",engine.data().hash());trace.put("dataset_rows",engine.data().rows());}
                     if(action.equals("CLARIFY")){if(engine.missingQuantities().isEmpty())throw new IllegalArgumentException("No missing magnitude: propose and check the explicit scenario");
                         String answer="Please clarify the change for "+String.join(", ",engine.missingQuantities())+" (provide an increase/decrease direction or complete numeric endpoints). A directed change with no amount uses the 50% relative default. No scenario was simulated.";trace.put("plan",engine.plan());return result(answer,"needs_clarification",id,trace);}
                     if(action.equals("FINISH")){engine.result();return finish(question,engine,evidence,events,id,trace);}
-                    String key=DataAgent.json(a)+":"+DataAgent.json(engine.plan());if(!seen.add(key))throw new IllegalArgumentException("This successful action is already available; inspect its observation and select another action");
+                    String key=DataAgent.json(new TreeMap<>(a))+(action.equals("DESCRIBE")?"":":"+DataAgent.json(engine.plan()));if(!seen.add(key))throw new IllegalArgumentException("This successful action is already available; inspect its observation and select another action");
                     Map<String,Object> output;
                     try{output=switch(action){
                         case "CATALOG"->engine.data().catalog();case "DESCRIBE"->engine.data().describe(Role.valueOf(a.get("role")));
@@ -78,6 +78,7 @@ public final class RiskVariationAgent {
                         case "RANGE"->engine.change(new Change(Role.valueOf(a.get("role")),a.get("mode"),0,number(a,"from"),number(a,"to")));
                         case "CLEAR"->engine.clear(Role.valueOf(a.get("role")));case "CHECK"->engine.check();case "MODEL"->engine.prepare();case "RUN"->engine.run();default->throw new IllegalArgumentException("Unknown tool");};}
                     catch(Exception ex){seen.remove(key);throw ex;}
+                    if(action.equals("DESCRIBE"))described.add(Role.valueOf(a.get("role")));
                     Map<String,Object> observation=Map.of("tool",action,"ok",true,"data",output);String reference="S"+(evidence.size()+1);evidence.put(reference,observation);event.put("observation_id",reference);event.put("observation",observation);feedback="";errors=0;
                 }catch(Exception ex){if(ex instanceof InterruptedException){Thread.currentThread().interrupt();throw ex;}event.put("rejection",error(ex));feedback=error(ex);System.out.println("[RISK-VARIATION-AGENT] decision_rejected="+feedback);if(++errors>=3)throw new IllegalStateException("Three consecutive scenario decisions failed: "+feedback);}
             }
@@ -97,6 +98,7 @@ public final class RiskVariationAgent {
             Map<String,Object> event=new LinkedHashMap<>();events.add(event);event.put("phase","answer");event.put("attempt",attempt);event.put("prompt",prompt);
             try{String draft=answerer.answer(prompt);event.put("model_response",draft);Map<String,Object> aliases=Map.of("D"+reference.substring(1),Map.of("tool","RUN","ok",true,"data",result));
                 String rejection=DataAgent.answerRejection(draft==null?null:draft.replaceAll("\\bS([0-9]+)\\b","D$1"),aliases);
+                if(rejection!=null)rejection=rejection.replaceAll("\\bD([0-9]+)\\b","S$1");
                 if(rejection==null&&draft.toLowerCase(Locale.ROOT).matches("(?s).*(directly causes|proves that|guarantees|will certainly|alone controls|confirms causality).*"))rejection="Do not claim causal proof";
                 if(rejection==null){narrative=draft.strip();break;}event.put("rejection",rejection);prompt+="\nCORRECTION: "+rejection+"; use only the executed result.";
             }catch(Exception ex){if(ex instanceof InterruptedException)Thread.currentThread().interrupt();event.put("rejection",error(ex));}
@@ -116,24 +118,39 @@ public final class RiskVariationAgent {
     private static Result result(String answer,String status,String id,Map<String,Object> trace){trace.put("answer",answer);trace.put("status",status);return new Result(answer,status,id,trace);}
     private static String error(Exception e){return e.getClass().getSimpleName()+": "+String.valueOf(e.getMessage());}
     private static double number(Map<String,String> a,String key){double x=Double.parseDouble(a.get(key));if(!Double.isFinite(x))throw new IllegalArgumentException("Finite quantities required");return x;}
-    private static Map<String,Object> schema(ScenarioEngine e){
-        List<Map<String,Object>> options=new ArrayList<>();
-        if(e==null)options.add(branch("CATALOG",Map.of()));
-        else{
-            Map<String,Object> role=Map.of("type","string","enum",Arrays.stream(Role.values()).map(Enum::name).toList());
-            options.add(branch("DESCRIBE",Map.of("role",role)));
-            if(!e.missingQuantities().isEmpty())options.add(branch("CLARIFY",Map.of()));
-            else{
-                if(!e.changedRoles().isEmpty())options.add(branch("CLEAR",Map.of("role",Map.of("type","string","enum",e.changedRoles().stream().map(Enum::name).toList()))));
-                if(!e.pendingRoles().isEmpty()){
-                    for(Change requested:e.requestedChanges())if(e.pendingRoles().contains(requested.role()))
-                        options.add(branch(requested.mode().startsWith("RANGE")?"RANGE":"CHANGE",ScenarioRequest.argumentSchema(requested)));
-                } else if(!e.checked()) options.add(branch("CHECK",Map.of()));
-                else if(!e.prepared()) options.add(branch("MODEL",Map.of()));
-                else if(!e.ran()) options.add(branch("RUN",Map.of()));
-                if(e.ran())options.add(branch("FINISH",Map.of()));
+    /** Membership checks mirror the schema even when the provider does not enforce it. */
+    private static boolean matches(Map<String,Object> branch,Map<String,String> action){
+        Map<?,?> properties=(Map<?,?>)branch.get("properties");
+        if(!properties.keySet().equals(action.keySet()))return false;
+        for(var field:action.entrySet()){
+            Map<?,?> definition=(Map<?,?>)properties.get(field.getKey());
+            if(definition.get("enum") instanceof List<?> values){
+                boolean member=values.stream().anyMatch(value->{
+                    if(value instanceof Number number){
+                        try{return new java.math.BigDecimal(number.toString()).compareTo(new java.math.BigDecimal(field.getValue()))==0;}
+                        catch(NumberFormatException ex){return false;}
+                    }
+                    return value.equals(field.getValue());
+                });
+                if(!member)return false;
             }
         }
+        return true;
+    }
+    private static Map<String,Object> schema(ScenarioEngine e,Set<Role> described){
+        List<Map<String,Object>> options=new ArrayList<>();
+        if(e==null)options.add(branch("CATALOG",Map.of()));
+        else if(!e.missingQuantities().isEmpty())options.add(branch("CLARIFY",Map.of()));
+        else if(!e.pendingRoles().isEmpty()){
+            List<String> unread=e.pendingRoles().stream().filter(role->!described.contains(role)).map(Enum::name).toList();
+            if(!unread.isEmpty())options.add(branch("DESCRIBE",Map.of("role",Map.of("type","string","enum",unread))));
+            for(Change requested:e.requestedChanges())if(e.pendingRoles().contains(requested.role()))
+                options.add(branch(requested.mode().startsWith("RANGE")?"RANGE":"CHANGE",ScenarioRequest.argumentSchema(requested)));
+        }
+        else if(!e.checked())options.add(branch("CHECK",Map.of()));
+        else if(!e.prepared())options.add(branch("MODEL",Map.of()));
+        else if(!e.ran())options.add(branch("RUN",Map.of()));
+        else options.add(branch("FINISH",Map.of()));
         return Map.of("oneOf",options);
     }
     private static Map<String,Object> branch(String name,Map<String,Object> args){Map<String,Object> p=new LinkedHashMap<>();p.put("action",Map.of("type","string","enum",List.of(name)));p.putAll(args);return Map.of("type","object","properties",p,"required",new ArrayList<>(p.keySet()),"additionalProperties",false);}

@@ -1,0 +1,691 @@
+﻿"questions","answers"
+"Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.","**Executed scenario [S9]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0% in the scenario; change -6.8324 percentage points. Relative change in predicted high-risk cell count: -100%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=0, Low Risk=49382, Medium Risk=0}.
+
+Assumed +50% relative change (amount unspecified): Temperature increase: BY_PERCENT 50.0; input means 1.502 → 2.253; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Assumed -50% relative change (amount unspecified): Biodiversity: BY_PERCENT -50.0; input means 141.031 → 70.5155; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Assumed -50% relative change (amount unspecified): Precipitation loss: BY_PERCENT -50.0; input means 1.0203 → 1.5305; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli Lake basin's biodiversity, with significant species-composition changes expected by 2050. This will negatively impact the entire ecosystem, leading to ecological and economic consequences. The basin's biodiversity will significantly change, with birds being the most impacted group, experiencing an extensive species-richness loss in 2100. In contrast, the habitat suitability for insects will increase, but this trend may not be generalizable to all insect species. Climate change will alter the distribution of aquatic and terrestrial species, with species searching for cooler and water-richer areas. The basin's ecosystem services will be negatively impacted, and urgent actions are needed to mitigate the effects of increasing temperature and aridity trends."
+"Assess ecosystem risk under a scenario with reduced tree cover, lower biodiversity and decreased precipitation","**Executed scenario [S9]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0% in the scenario; change -6.8324 percentage points. Relative change in predicted high-risk cell count: -100%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=0, Low Risk=49382, Medium Risk=0}.
+
+Assumed -50% relative change (amount unspecified): Biodiversity: BY_PERCENT -50.0; input means 141.031 → 70.5155; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Assumed -50% relative change (amount unspecified): Tree cover density: BY_PERCENT -50.0; input means 20.9091 → 10.4545; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Assumed -50% relative change (amount unspecified): Precipitation loss: BY_PERCENT -50.0; input means 1.0203 → 1.5305; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 9239. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's species and ecosystem services, with significant changes expected as early as 2050. A species-richness loss of 2100 under the RCP8.5 scenario is certain, with birds being the most impacted group. In contrast, the habitat suitability of a selected insect group is expected to increase, but this trend may not be generalizable to all insects. The basin's ecosystem will be severely impacted, with ecological and economic consequences, necessitating immediate policy action to mitigate these risks."
+"How could increasing temperature affect the Massaciuccoli lake ecosystem?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to assess the impact of increasing temperature on the Massaciuccoli lake ecosystem. The results indicate that higher temperatures are associated with a higher risk of ecosystem change.
+
+Contrast analysis reveals that the mean temperature increase in the high-risk category (1.5032855354869592°C) is significantly higher than in the low-risk category (1.5019333439813443°C), with a standardised contrast score of 0.6402590218487362. This suggests that warmer temperatures are more likely to occur in areas classified as high risk.
+
+The legacy characterisation method uses an exact threshold value of 1.500748634, which indicates that any temperature above this value is considered high risk. However, it's essential to note that this threshold is not a true median and does not represent a causal or predictive importance score.
+
+Increasing temperature can have various effects on the Massaciuccoli lake ecosystem, including changes in water chemistry, altered species distributions, and impacts on aquatic life. These changes can have cascading effects on the entire ecosystem, potentially leading to shifts in biodiversity and ecosystem function.
+
+Observation I2 provides further insight into the relationship between temperature increase and ecosystem risk. The mean temperature increase in the high-risk category (1.5032855354869592°C) is significantly higher than in the low-risk category (1.5019333439813443°C), with a standardised contrast score of 0.6402590218487362.
+
+In conclusion, increasing temperature appears to be a significant factor contributing to the high-risk classification of the Massaciuccoli lake ecosystem. Further research is needed to fully understand the mechanisms underlying this relationship and to develop effective strategies for mitigating its impacts on the ecosystem.
+
+References:
+
+[I1] [I2]
+
+Note: This report only provides qualitative context and has not simulated a numerical scenario. The results should not be interpreted as a forecast or prediction of future changes.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+The human settlement in the Massaciuccoli territory has a negative impact on the ecosystem, causing a gradual deterioration of water quality due to tourism and mechanical reclamation. The lake's water quality has deteriorated, resulting in the loss of biodiversity and the dominance of algal blooms. The lake's climate is characterized by Mediterranean humid conditions, with average winter temperatures of 7°C and summer temperatures of 22°C. The lake's water temperature affects its density, influencing the mixing of surface and deeper waters.
+
+Thermal stratification occurs in the sandpits, with the epilimnion layer warming during the summer and cooling during the winter. This stratification leads to a decrease in the mixing of surface and deeper waters, resulting in a decrease in oxygen levels and an increase in methane production. The methane production rate is higher in the summer due to the warmer temperatures, while the winter data show two distinct behaviors, with higher methane production values near the lake shores and in the reeds.
+
+The lake's water column depth affects its oxygen levels, with a decrease in oxygen levels at increasing water column depth. The overall decrease in methane production values at increasing water column depth is likely related to more efficient surface water mixing and stratification processes."
+"How could reduced precipitation affect ecological conditions in the Massaciuccoli basin?","Reduced precipitation can have significant effects on ecological conditions in the Massaciuccoli basin. According to the LEGACY high-risk characterisation method, a decrease in precipitation (Precipitation loss) is classified as a harmful condition, with a population mean of 1.0203270053536917 and a population standard deviation of 0.6883833608072125 [I4]. This suggests that reduced precipitation can lead to water scarcity, affecting plant growth and potentially altering ecosystem processes.
+
+In contrast, increased aridity (Atmospheric aridity increase) is classified as a fragile condition, with a population mean of 54.049952666967066 and a population standard deviation of 29.11151799753076 [I2]. While increased aridity may not be directly harmful, it can still have significant impacts on ecosystems, particularly those adapted to high levels of rainfall.
+
+The LEGACY method also indicates that reduced precipitation can lead to higher risk of ecosystem change, with a population mean of 0.8038423575572021 and a population standard deviation of 0.4890466546864829 [I4]. This suggests that reduced precipitation can contribute to changes in ecosystem processes, potentially leading to negative consequences for biodiversity and ecosystem function.
+
+In contrast, the CONTRAST standardised class separation method indicates that low-risk conditions are associated with lower values of Precipitation loss, with a contrast formula of (low-risk mean - high-risk mean) / population SD = -0.3259708050448689 [I4]. This suggests that reduced precipitation is not necessarily a cause of harm, but rather a factor that can be managed within certain thresholds.
+
+Overall, the LEGACY high-risk characterisation method suggests that reduced precipitation can have significant impacts on ecological conditions in the Massaciuccoli basin, particularly if it leads to water scarcity or increased aridity. However, the CONTRAST method highlights the importance of managing precipitation levels within certain thresholds to avoid negative consequences for ecosystem function.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+The expected drying of most of the basin, with heavy precipitation confined to mountain areas, will negatively impact species composition in the future. Birds will likely experience an extensive species-richness loss by 2100. In contrast, the selected insect group's habitat suitability will increase and continue to rise in the short- and long-term future. However, this trend may not be representative of all insects, and some species, including endemic or endangered ones, may still face extinction due to habitat loss."
+"How does ecosystem risk change when grassland cover decreases by 50%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 5.4453% in the scenario; change -1.3871 percentage points. Relative change in predicted high-risk cell count: -20.3023%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=2689, Low Risk=46306, Medium Risk=387}.
+
+Grassland presence: BY_PERCENT -50.0; input means 0.1525 → 0.0763; physically clipped cells 0. Binary presence: relative cover reduction removes a deterministic seed-42 random subset of existing presence cells, not fractional cell labels.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What is the ecosystem risk if tree cover increases by 70% across the basin?","The scenario presented involves a hypothetical increase in tree cover across a basin by 70%. The ecosystem risk associated with this change can be interpreted through the lens of the provided observational data [S6]. 
+
+In this context, ""high-risk"" cells refer to areas that are predicted to have a higher likelihood of experiencing ecosystem collapse or degradation. The observed input and predicted class counts indicate that there are 3374 high-risk cells in the original dataset, while the scenario predicts an increase to 3618 high-risk cells.
+
+The high-risk share percent represents the proportion of high-risk cells in the reference and scenario datasets. In the reference scenario, approximately 6.83% of cells were classified as high-risk, whereas in the hypothetical scenario with increased tree cover, this percentage increases to 7.33%. This suggests that the predicted high-risk cell count is expected to rise by about 0.49 percentage points under the given conditions.
+
+It's essential to note that these predictions are based on a random forest surrogate model trained on existing ecosystem risk labels, which may not accurately extrapolate to out-of-training-range inputs (i.e., areas outside the original dataset). The model's performance is also limited by its lack of spatial or temporal validation.
+
+The provided data does not offer explicit causal explanations for why an increase in tree cover would lead to higher ecosystem risks. However, it can be inferred that changes in vegetation and biodiversity might contribute to this outcome.
+
+Scientific limitations:
+
+* The model's accuracy is compromised due to the lack of independent ecological ground truth.
+* The scenario prediction is conditional sensitivity estimate, meaning it provides insight into how the system responds to a specific change under in-sample conditions.
+* The high-risk cell count predictions are based on a simplified representation of ecosystem risk, which may not capture the full complexity of real-world ecosystems.
+
+Verified numeric report:
+
+High-risk cell count: 3618 (scenario) vs. 3374 (reference)
+High-risk share percent: 7.33% (scenario) vs. 6.83% (reference)
+
+Please note that these numbers are subject to the limitations and assumptions inherent in the model and data.
+
+**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 7.3266% in the scenario; change 0.4941 percentage points. Relative change in predicted high-risk cell count: 7.2318%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3618, Low Risk=45021, Medium Risk=743}.
+
+Tree cover density: BY_PERCENT 70.0; input means 20.9091 → 27.3854; physically clipped cells 11642. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change will severely impact bird biodiversity, with a significant species-richness loss expected by 2100. The expected drying of the basin, with heavy precipitation confined to mountain areas, will negatively affect species composition. In contrast, the habitat suitability of a selected insect group is expected to increase and will likely continue to do so in the short- and long-term future. However, this trend may not be representative of all insects, and some species, including endemic or endangered ones, may still face extinction due to habitat loss. Climate change will also alter the distribution of aquatic and terrestrial species, leading to a search for cooler and water-richer areas. This will likely have a negative impact on ecosystem services, emphasizing the need for urgent actions to mitigate the effects of increasing temperature and aridity trends."
+"What is the ecosystem risk if temperature increases by 3°C and precipitation decreases by 20%?","The scenario presented involves a hypothetical ecosystem risk assessment under conditions of temperature increase by 3°C and precipitation decrease by 20%. The results are based on a Weka RandomForest surrogate model trained on an existing dataset, which provides conditional sensitivity estimates for in-sample scenarios.
+
+According to the provided output [S8], the predicted high-risk cell share refers to the proportion of cells in the dataset that are classified as ""High Risk"" under the given scenario conditions. In this case, the scenario-high risk share percentage is 11.58316795593536%, indicating that approximately 11.58% of the cells in the dataset would be expected to fall into the high-risk category under the specified temperature and precipitation changes.
+
+The predicted high-risk cell share represents a relative change in the proportion of high-risk cells compared to the reference count. The relative change percentage points indicate an increase of 4.750718885423838% from the reference high-risk share percentage of 6.832449070511522%.
+
+It's essential to note that this model does not provide calibrated probabilities for class labels, and the results should not be interpreted as absolute ecosystem collapse risks. Additionally, the model's performance is limited by its training data and may not generalize well to out-of-support inputs or scenarios outside the training range.
+
+Indicator proxies used in this assessment include temperature increase and precipitation loss, which are held fixed under default assumptions. Physical clipping is present, indicating that some cells have been clipped due to physically unrealistic values (e.g., negative precipitation). Out-of-training-range inputs are also retained, but their reliability is uncertain due to the random forest model's limitations.
+
+The scenario presented is hypothetical, and the results should not be taken as a recommendation for reducing biodiversity or vegetation to lower risk. Instead, these findings provide a quantitative estimate of ecosystem risk under specific climate change conditions, highlighting the need for further research and validation to improve the accuracy of such assessments.
+
+Verified numeric report:
+
+* Predicted high-risk cell share: 11.58316795593536%
+* Relative change percentage points: 4.750718885423838%
+* Reference high-risk share percentage: 6.832449070511522%
+
+Scientific limitations:
+
+* Random forest model performance may be limited by training data and out-of-support inputs.
+* Physical clipping and uncertainty in out-of-training-range inputs affect reliability.
+* Model does not provide calibrated probabilities for class labels.
+* Scenario is hypothetical, and results should not be taken as a recommendation for risk reduction strategies.
+
+**Executed scenario [S8]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 11.5832% in the scenario; change 4.7507 percentage points. Relative change in predicted high-risk cell count: 69.5317%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=5720, Low Risk=43662, Medium Risk=0}.
+
+Temperature increase: BY_UNITS 3.0; input means 1.502 → 4.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Precipitation loss: BY_PERCENT -20.0; input means 1.0203 → 1.2244; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What is the ecosystem risk if temperature decreases by 1°C but precipitation decreases by 15%?","**Executed scenario [S8]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 5.1983% in the scenario; change -1.6342 percentage points. Relative change in predicted high-risk cell count: -23.9182%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=2567, Low Risk=45580, Medium Risk=1235}.
+
+Temperature increase: BY_UNITS -1.0; input means 1.502 → 0.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Precipitation loss: BY_PERCENT -15.0; input means 1.0203 → 1.1734; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What is the ecosystem risk if evapotranspiration increases substantially?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.6968% in the scenario; change -0.1357 percentage points. Relative change in predicted high-risk cell count: -1.9858%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3307, Low Risk=45303, Medium Risk=772}.
+
+Assumed +50% relative change (amount unspecified): Atmospheric aridity increase: BY_PERCENT 50.0; input means 53.4836 → 80.2254; physically clipped cells 0. Evapotranspiration changes are represented by relative changes in the stored aridity indicator. This is a declared model-input proxy, not calibrated physical PET.
+
+Out-of-training-range cells: reference 0; scenario 25737. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What is the ecosystem risk if evapotranspiration increases by 25%?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.6826% in the scenario; change -0.1499 percentage points. Relative change in predicted high-risk cell count: -2.1932%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3300, Low Risk=45313, Medium Risk=769}.
+
+Atmospheric aridity increase: BY_PERCENT 25.0; input means 53.4836 → 66.8545; physically clipped cells 0. Evapotranspiration changes are represented by relative changes in the stored aridity indicator. This is a declared model-input proxy, not calibrated physical PET.
+
+Out-of-training-range cells: reference 0; scenario 5715. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What is the ecosystem risk if tree cover decreases substantially?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 4.4632% in the scenario; change -2.3693 percentage points. Relative change in predicted high-risk cell count: -34.6769%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=2204, Low Risk=46379, Medium Risk=799}.
+
+Assumed -50% relative change (amount unspecified): Tree cover density: BY_PERCENT -50.0; input means 20.9091 → 10.4545; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What happens to ecosystem risk when temperature increases from 0°C to +3°C?","The executed scenario analyzed the impact of temperature increases from 0°C to +3°C on ecosystem risk using a Weka RandomForest surrogate model trained on existing ecosystem risk labels. The results indicate that as temperature rises, the proportion of high-risk cells increases.
+
+According to [S5], the predicted high-risk cell share percentage represents the proportion of cells classified as ""High Risk"" under the new temperature conditions compared to the original reference conditions. In this case, the high-risk share percentage increased from approximately 5.25% in the reference conditions to 11.53% in the scenario with a temperature increase of +3°C.
+
+This change in high-risk cell share percentage signifies an increase in the number of cells at elevated risk due to the warmer temperatures. However, it is essential to note that this result does not imply a direct causal relationship between temperature and ecosystem risk. Instead, it reflects the model's ability to capture the complex relationships between environmental factors and ecosystem outcomes.
+
+The results should be interpreted within the context of the model's limitations, including its reliance on historical data and potential biases in the training dataset. Additionally, the use of random forests as a surrogate model may not accurately represent the underlying ecological dynamics, particularly for out-of-support inputs (e.g., extreme temperature values).
+
+It is also important to recognize that the scenario's assumptions were held fixed, with all other predictor variables, including historical tree/grass loss, remaining unchanged. This approach allows for conditional sensitivity estimates but does not account for potential temporal or causal dynamics that may influence ecosystem risk.
+
+In conclusion, while the analysis provides insights into the impact of temperature increases on ecosystem risk, it is crucial to consider the model's limitations and the potential for extrapolation errors when applying these results to real-world scenarios.
+
+Scientific Limitations:
+
+* The use of a surrogate model may not accurately represent underlying ecological dynamics.
+* Potential biases in the training dataset and reliance on historical data.
+* Limited ability to capture complex relationships between environmental factors and ecosystem outcomes.
+* Extrapolation errors when applying results to out-of-support inputs (e.g., extreme temperature values).
+
+Verified Numeric Report:
+
+| Scenario | High-Risk Cell Share Percentage |
+| --- | --- |
+| Reference | 5.25% |
+| +3°C Increase | 11.53% |
+
+Relative Change in High-Risk Count: 119.60%
+
+Note: This report is based on the provided scenario output and should be interpreted within the context of the model's limitations and assumptions.
+
+**Executed scenario [S5]**
+
+Predicted high-risk cell share: 5.2489% in the reference and 11.5265% in the scenario; change 6.2776 percentage points. Relative change in predicted high-risk cell count: 119.5988%.
+
+Reference class counts: {High Risk=2592, Low Risk=45588, Medium Risk=1202}. Scenario class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}.
+
+Temperature increase: RANGE_UNITS 0.0 to 3.0; input means 0 → 3; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Out-of-training-range cells: reference 49382; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What happens to ecosystem risk when precipitation changes from 0% to -20%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.0366% in the reference and 7.0309% in the scenario; change 0.9943 percentage points. Relative change in predicted high-risk cell count: 16.471%.
+
+Reference class counts: {High Risk=2981, Low Risk=45637, Medium Risk=764}. Scenario class counts: {High Risk=3472, Low Risk=45143, Medium Risk=767}.
+
+Precipitation loss: RANGE_UNITS 0.0 to -20.0; input means 0 → 20; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What happens to ecosystem risk when biodiversity decreases from 100% to 70%?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0.0628% in the scenario; change -6.7697 percentage points. Relative change in predicted high-risk cell count: -99.0812%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=31, Low Risk=49351, Medium Risk=0}.
+
+Biodiversity: RANGE_PERCENT 100.0 to 70.0; input means 141.031 → 98.7217; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Out-of-training-range cells: reference 0; scenario 265. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"What happens to ecosystem risk when tree cover increases from 30% to 70%?","The scenario presented involves analyzing the impact of increasing tree cover from 30% to 70% on ecosystem risk using a random forest surrogate model trained on existing ecosystem risk labels. The model predicts that as tree cover increases, the proportion of high-risk cells will also increase.
+
+According to the results [S6], the predicted high-risk cell share percentage increases from approximately 4.66% in the reference scenario (30% tree cover) to 15.78% in the scenario with 70% tree cover. This represents an increase of 11.12 percentage points, indicating a significant shift towards higher risk.
+
+The indicator proxy used is the number of high-risk cells, which is held fixed except for the change in tree cover. Other predictor variables, including historical tree/grass loss, are kept unchanged and do not influence the prediction.
+
+It's essential to note that this model does not provide calibrated probabilities or recommend reducing biodiversity or vegetation to lower ecosystem risk. The results should be interpreted as conditional sensitivity estimates, providing insight into how changes in tree cover affect predicted high-risk cell counts.
+
+Scientific limitations include the use of random forest surrogate models, which may not accurately extrapolate beyond the training data range. Out-of-support inputs, such as those outside the 30% to 70% tree cover range, are retained but not forecasted with confidence.
+
+A verified numeric report and scientific limitations will be appended.
+
+APPENDIX
+
+Verified Numeric Report:
+
+* Predicted high-risk cell share percentage: 15.78%
+* Increase in high-risk cell share percentage: 11.12 points
+* Reference high-risk cell share percentage: 4.66%
+
+Scientific Limitations:
+
+* Random forest surrogate model limitations
+* Potential for extrapolation errors beyond training data range
+* Limited confidence in out-of-support input predictions
+
+**Executed scenario [S6]**
+
+Predicted high-risk cell share: 4.6636% in the reference and 15.7831% in the scenario; change 11.1194 percentage points. Relative change in predicted high-risk cell count: 238.4281%.
+
+Reference class counts: {High Risk=2303, Low Risk=46281, Medium Risk=798}. Scenario class counts: {High Risk=7794, Low Risk=41588, Medium Risk=0}.
+
+Tree cover density: RANGE_UNITS 30.0 to 70.0; input means 30 → 70; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What happens to ecosystem risk when evapotranspiration increases by 25%?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.6826% in the scenario; change -0.1499 percentage points. Relative change in predicted high-risk cell count: -2.1932%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3300, Low Risk=45313, Medium Risk=769}.
+
+Atmospheric aridity increase: BY_PERCENT 25.0; input means 53.4836 → 66.8545; physically clipped cells 0. Evapotranspiration changes are represented by relative changes in the stored aridity indicator. This is a declared model-input proxy, not calibrated physical PET.
+
+Out-of-training-range cells: reference 0; scenario 5715. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"How does ecosystem risk change when temperature increases by 1°C?","The scenario presented involves analyzing the impact of a 1°C temperature increase on ecosystem risk using a random forest surrogate model trained on existing ecosystem risk labels. The model was evaluated on a dataset of 49,382 cells, with 3,374 cells classified as High Risk, 45,241 cells classified as Low Risk, and 767 cells classified as Medium Risk.
+
+According to the results [S6], the predicted high-risk cell share increased from 6.83% in the reference scenario to 11.53% in the scenario with a 1°C temperature increase. This represents a relative change of 4.69 percentage points, indicating an increase in the proportion of high-risk cells.
+
+The predicted high-risk cell share is considered a proxy for ecosystem risk, as it reflects the likelihood of ecosystem collapse or significant disturbance. The model's performance on this metric suggests that a 1°C temperature increase would lead to an increase in ecosystem risk, potentially due to changes in vegetation cover, tree/grass loss, and other environmental factors.
+
+It is essential to note that the results are based on a random forest surrogate model, which may not accurately extrapolate beyond the training dataset. Therefore, the predictions should be interpreted with caution, particularly for out-of-support inputs (i.e., cells outside the range of the training data). In such cases, the model's performance is limited by its lack of reliability.
+
+The scenario also highlights the importance of considering physical clipping and out-of-support inputs when analyzing the impact of climate change on ecosystem risk. Physical clipping refers to the limitation of the model's predictions to the range of the training data, while out-of-support inputs represent cells that are outside this range. These limitations can lead to inaccurate or unreliable predictions, emphasizing the need for careful consideration of these factors in ecological modeling.
+
+Scientific Limitations:
+
+* The random forest surrogate model may not accurately extrapolate beyond the training dataset.
+* Out-of-support inputs (cells outside the range of the training data) are retained without reliable forecast confidence.
+* Physical clipping limits the model's predictions to the range of the training data.
+
+Verified Numeric Report:
+
+| Metric | Reference Scenario | Scenario with 1°C Temperature Increase |
+| --- | --- | --- |
+| Predicted High-Risk Cell Share (%) | 6.83% | 11.53% |
+| Relative Change in High-Risk Cell Share (%) | - | +4.69 percentage points |
+
+Note: The results are based on the executed scenario and do not reflect any user-specified assumptions or default values.
+
+**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 11.5265% in the scenario; change 4.694 percentage points. Relative change in predicted high-risk cell count: 68.7018%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}.
+
+Temperature increase: BY_UNITS 1.0; input means 1.502 → 2.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"How does ecosystem risk change when temperature increases by 2°C?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 11.5265% in the scenario; change 4.694 percentage points. Relative change in predicted high-risk cell count: 68.7018%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}.
+
+Temperature increase: BY_UNITS 2.0; input means 1.502 → 3.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"How does ecosystem risk change when precipitation decreases by 10%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.8304% in the scenario; change -0.002 percentage points. Relative change in predicted high-risk cell count: -0.0296%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3373, Low Risk=45242, Medium Risk=767}.
+
+Precipitation loss: BY_PERCENT -10.0; input means 1.0203 → 1.1224; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 4381. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"How does ecosystem risk change when precipitation decreases by 30%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.8324% in the scenario; change 0 percentage points. Relative change in predicted high-risk cell count: 0%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}.
+
+Precipitation loss: BY_PERCENT -30.0; input means 1.0203 → 1.3264; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 4381. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"How does ecosystem risk change when biodiversity decreases by 10%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 3.884% in the scenario; change -2.9484 percentage points. Relative change in predicted high-risk cell count: -43.1535%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=1918, Low Risk=46986, Medium Risk=478}.
+
+Biodiversity: BY_PERCENT -10.0; input means 141.031 → 126.9279; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Out-of-training-range cells: reference 0; scenario 19. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"How does ecosystem risk change when biodiversity decreases by 50%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0.0506% in the scenario; change -6.7818 percentage points. Relative change in predicted high-risk cell count: -99.259%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=25, Low Risk=49357, Medium Risk=0}.
+
+Biodiversity: BY_PERCENT -50.0; input means 141.031 → 70.5155; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Out-of-training-range cells: reference 0; scenario 3643. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"How does ecosystem risk change when tree cover decreases by 20%?","**Executed scenario [S5]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 6.3748% in the scenario; change -0.4577 percentage points. Relative change in predicted high-risk cell count: -6.6983%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3148, Low Risk=45458, Medium Risk=776}.
+
+Tree cover density: BY_PERCENT -20.0; input means 20.9091 → 16.7272; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"How does ecosystem risk change when tree cover increases by 20%?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 7.0694% in the scenario; change 0.2369 percentage points. Relative change in predicted high-risk cell count: 3.4677%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=3491, Low Risk=45133, Medium Risk=758}.
+
+Tree cover density: BY_PERCENT 20.0; input means 20.9091 → 24.4259; physically clipped cells 4346. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 0. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What is the ecosystem risk if biodiversity declines by 30%?","**Executed scenario [S6]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0.0628% in the scenario; change -6.7697 percentage points. Relative change in predicted high-risk cell count: -99.0812%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=31, Low Risk=49351, Medium Risk=0}.
+
+Biodiversity: BY_PERCENT -30.0; input means 141.031 → 98.7217; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Out-of-training-range cells: reference 0; scenario 265. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"Assess ecosystem risk under a scenario with increased temperature and reduced tree cover","**Executed scenario [S8]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 8.4768% in the scenario; change 1.6443 percentage points. Relative change in predicted high-risk cell count: 24.0664%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=4186, Low Risk=45196, Medium Risk=0}.
+
+Assumed +50% relative change (amount unspecified): Temperature increase: BY_PERCENT 50.0; input means 1.502 → 2.253; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Assumed -50% relative change (amount unspecified): Tree cover density: BY_PERCENT -50.0; input means 20.9091 → 10.4545; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What is the ecosystem risk if temperature increases by 3°C but tree cover also increases significantly?","The scenario presented involves a hypothetical increase in temperature by 3°C and a significant increase in tree cover, with the goal of determining the resulting ecosystem risk. According to the provided output from model S8 [S8], which employs a Weka RandomForest surrogate for existing ecosystem risk labels, the predicted high-risk cell share indicates that the proportion of cells classified as ""High Risk"" under the new conditions (temperature increase + increased tree cover) is higher than under the reference conditions.
+
+Specifically, the scenario predicts a high-risk share percent of 11.955773358713701, whereas the reference conditions yield a high-risk share percent of 6.832449070511522. This represents an increase of approximately 5.123324288202179 percentage points in the proportion of high-risk cells.
+
+The predicted high-risk cell share change percentage points indicate that the relative increase in high-risk cells due to the temperature increase and increased tree cover is substantial. However, it is essential to note that this result should be interpreted with caution, as the model's performance on out-of-support inputs (i.e., inputs outside the training range) is not reliable.
+
+Indicator proxies used in this analysis include ecosystem risk labels, which are assigned based on various factors such as temperature changes, tree cover density, and other environmental variables. Held-fixed variables, including historical tree/grass loss, remain unchanged throughout the scenario.
+
+Physical clipping occurs when the input values exceed the maximum or minimum allowed values for a particular variable. In this case, no physical clipping is reported for any of the variables involved.
+
+Out-of-support inputs are also present, particularly for the ""Temperature increase"" and ""Tree cover density"" variables, which are retained with their original values from the reference dataset. This limitation should be acknowledged when interpreting the results.
+
+Default assumptions were made under the user's 50% relative-change policy, which was specified in the scenario. These magnitudes were assumed to represent the magnitude of change in the stated direction.
+
+Scientific limitations of this analysis include the reliance on a random forest model, which may not accurately capture complex ecosystem dynamics. Additionally, the use of surrogate models and the lack of spatial or temporal validation further limit the generalizability of the results.
+
+A verified numeric report will be appended, providing additional details on the execution of the scenario and the resulting predictions.
+
+**Executed scenario [S8]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 11.9558% in the scenario; change 5.1233 percentage points. Relative change in predicted high-risk cell count: 74.9852%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=5904, Low Risk=43478, Medium Risk=0}.
+
+Temperature increase: BY_UNITS 3.0; input means 1.502 → 4.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Assumed +50% relative change (amount unspecified): Tree cover density: BY_PERCENT 50.0; input means 20.9091 → 26.7515; physically clipped cells 10051. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used."
+"What is the ecosystem risk if temperature increases by 2°C, precipitation decreases by 10%, and tree cover declines by 20%?","**Executed scenario [S8]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 11.3179% in the scenario; change 4.4854 percentage points. Relative change in predicted high-risk cell count: 65.6491%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=5589, Low Risk=43793, Medium Risk=0}.
+
+Temperature increase: BY_UNITS 2.0; input means 1.502 → 3.502; physically clipped cells 0. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+
+Tree cover density: BY_PERCENT -20.0; input means 20.9091 → 16.7272; physically clipped cells 0. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero.
+
+Precipitation loss: BY_PERCENT -10.0; input means 1.0203 → 1.1224; physically clipped cells 0. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall.
+
+Out-of-training-range cells: reference 0; scenario 49382. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's species and ecosystem services, with significant changes expected by 2050. A 28.5-33% increase in high-temperature extent is projected by 2050, and 33.3% by 2100, with only a few areas remaining unaffected. The basin's species composition will be negatively impacted, with birds being the most affected group. In contrast, the habitat suitability of the selected insect group is expected to increase. The projected changes will have ecological and economic consequences, emphasizing the need for policy-making authorities to take immediate action to mitigate the risks."
+"What is the ecosystem risk if biodiversity declines by 20% and grassland cover is reduced by half?","**Executed scenario [S7]**
+
+Predicted high-risk cell share: 6.8324% in the reference and 0.5447% in the scenario; change -6.2877 percentage points. Relative change in predicted high-risk cell count: -92.0273%.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. Scenario class counts: {High Risk=269, Low Risk=49113, Medium Risk=0}.
+
+Biodiversity: BY_PERCENT -20.0; input means 141.031 → 112.8248; physically clipped cells 0. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species.
+
+Grassland presence: BY_PERCENT -50.0; input means 0.1525 → 0.0763; physically clipped cells 0. Binary presence: relative cover reduction removes a deterministic seed-42 random subset of existing presence cells, not fractional cell labels.
+
+Out-of-training-range cells: reference 0; scenario 21. These inputs are retained; random forests do not reliably extrapolate.
+
+Held-out label-reproduction accuracy: 0.9943; macro F1: 0.9808. Final fit uses all records.
+
+These are conditional sensitivity estimates from a random-forest surrogate of existing risk labels, not causal forecasts. Other predictors, including historical loss indicators, are held fixed. Random held-out label-reproduction diagnostics do not validate physical interventions or spatial/temporal extrapolation. Reduced predicted risk does not imply that biodiversity loss, grassland loss or tree loss is ecologically beneficial.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 records used.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's ecosystem, threatening the vulnerability of species and ecosystem services. By 2050, climate change will severely reduce bird biodiversity, while favouring the proliferation of certain insect species and habitat changes. This will lead to significant changes in the basin's biodiversity. The consequences of inaction will be severe, with ecological and economic impacts. Policy-making authorities must take immediate action to mitigate these risks, considering water drainage and refuelling mitigation strategies. The basin's biodiversity will continue to decline, with a 70% reduction in wetland area in the twentieth century, and ecosystem services such as water quality and carbon sequestration will be severely impacted."

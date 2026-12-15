@@ -1,0 +1,149 @@
+﻿"questions","answers"
+"Which environmental variables are available in the dataset?","Variables:
+
+• Reference year (last year) [D2, D3]
+• Percentage of the area where land imperviousness has changed in the past decade [D2, D4]
+• Average percentage of the area covered by trees [D5]
+• Average change (in percentage) in overall tree cover density in the past decade [D6]
+• Percentage of the area covered by grassland [D7]
+• Percentage of grassland vegetation lost in the past decade [D4]
+• Percentage of grassland vegetation gained in the past decade [D4]
+• Percentage of the area that is heavily exploited by human activities [D3]
+• Average days of vegetation growth [D3]
+• Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 [D3]
+• Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 [D3]
+• Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010 [D3]
+• Average species richness (number of different species present) in a 50 m geographic cell [D3]
+• Percentage of the area classified as being at low ecosystem risk [D3]
+• Percentage of the area classified as being at ecosystem risk [D3]
+
+Note: The dataset does not provide information on the total basin area or spatial resolution.
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which environmental variables are explicitly included in the dataset?","Here is a report on the environmental variables explicitly included in the dataset:
+
+• Average percentage of the area covered by trees [D5]: mean = 20.9
+• Percentage of the area where land imperviousness has changed in the past decade [D6]: mean = 21.0
+• Average change (in percentage) in overall tree cover density in the past decade [D4]: mean = 3.0
+• Percentage of the area covered by grassland [D2]: mean = 15.3
+• Percentage of grassland vegetation lost in the past decade [D5]: mean = 6.0
+• Percentage of grassland vegetation gained in the past decade [D5]: mean = 9.1
+• Percentage of the area that is heavily exploited by human activities [D6]: mean = 2.3
+• Average days of vegetation growth [D7]: mean = 101.8
+• Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 [D7]: mean = 1.5
+• Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 [D7]: mean = -0.9
+• Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010 [D7]: mean = 12.5
+• Average species richness (number of different species present) in a 50 m geographic cell [D2]: mean = 141.0
+• Percentage of the area classified as being at low ecosystem risk [D3]: mean = 91.6
+• Percentage of the area classified as being at ecosystem risk [D3]: mean = 8.4
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which environmental stressors are explicitly measured in the dataset?","Environmental Stressors Measured in the Dataset:
+
+* Percentage of the area where land imperviousness has changed in the past decade ([D1])
+* Average percentage of the area covered by trees ([D2])
+* Average change (in percentage) in overall tree cover density in the past decade ([D2])
+* Percentage of the area covered by grassland ([D4])
+* Percentage of grassland vegetation lost in the past decade ([D4])
+* Percentage of grassland vegetation gained in the past decade ([D4])
+* Percentage of the area that is heavily exploited by human activities ([D5])
+* Average days of vegetation growth ([D3])
+* Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 ([D6])
+* Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 ([D7])
+* Average species richness (number of different species present) in a 50 m geographic cell ([D4])
+* Percentage of the area classified as being at low ecosystem risk ([D4])
+* Percentage of the area classified as being at ecosystem risk ([D4])
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which variables in the dataset capture the main ecological dynamics of the basin?","The selected source/target variable meanings are:
+
+* Land imperviousness increase: change in sealing density percentage during the past decade
+* Tree cover density: current level of tree cover percentage
+* Biodiversity: current scenario for the annual species richness index representing the total number of animals potentially present in the spatial cell
+
+From the successful observations, we have a negative correlation between temperature increase [C1] and biodiversity [C2], with a coefficient of -0.042531965114278876. The direction is negative, indicating that as temperature increases, biodiversity decreases.
+
+There is no strong association between land imperviousness increase and biodiversity.
+
+**Interpretation limit:** These observational, bivariate associations do not establish direct causation, exclusive control, causal importance or the effects of an intervention. No adjustment for confounders or spatial dependence was performed.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change will pose severe risks to birds' biodiversity, even under a medium greenhouse gas emission scenario. The distribution of aquatic and terrestrial species will alter, with birds and insects being more resilient, while terrestrial species will search for cooler and water-richer areas. This will lead to a significant change in the basin's biodiversity, negatively impacting ecosystem services. Urgent actions are needed to mitigate the effects of increasing temperature and aridity trends, such as water-refuelling strategies. The basin's biodiversity will likely change, with a complex combination of environmental parameters influencing species distributions."
+"Which aspects of ecosystem functioning are represented in the dataset?","**Dataset Summary**
+
+The dataset provides information on various aspects of ecosystem functioning, including:
+
+* Land imperviousness change
+* Tree cover density and change
+* Grassland vegetation loss and gain
+* Human activities impact
+* Vegetation growth days
+* Temperature change
+* Evaporation change
+* Water from rain
+* Species richness
+* Ecosystem risk classification
+
+**Summary Statistics**
+
+- Mean percentage of area where land imperviousness has changed in the past decade: 21.0 [D4]
+- Mean average percentage of the area covered by trees: 20.9 [D4]
+- Mean average change (in percentage) in overall tree cover density in the past decade: 3.0 [D2, D4]
+- Mean percentage of grassland vegetation lost in the past decade: 6.0 [D5]
+- Mean percentage of grassland vegetation gained in the past decade: 9.1 [D7]
+- Mean percentage of the area classified as being at low ecosystem risk: 91.6 [D3]
+- Mean percentage of the area classified as being at ecosystem risk: 8.4 [D6]
+
+**Observations**
+
+The dataset includes information on various aspects of ecosystem functioning, including land use changes, vegetation health, and species richness. However, it does not provide information on other important ecosystem processes such as nutrient cycling, primary production, or decomposition.
+
+Note that some values are missing due to lack of data, but these have been accounted for when calculating summary statistics.
+
+Source: live_data.csv; 1 CSV records inspected."
+"Which ecological variables are represented in the dataset?","Variables:
+
+• Average percentage of the area covered by trees [D2]
+• Percentage of the area where land imperviousness has changed in the past decade [D2]
+• Average change (in percentage) in overall tree cover density in the past decade [D2]
+• Percentage of the area covered by grassland [D2]
+• Percentage of grassland vegetation lost in the past decade [D2]
+• Percentage of grassland vegetation gained in the past decade [D2]
+• Percentage of the area that is heavily exploited by human activities [D2]
+• Average days of vegetation growth [D2]
+• Average temperature change (in Celsius degrees) with respect to the average temperature between 1971 and 2010 [D2]
+• Average evaporation change (as percentage) with respect to the average evaporation between 1971 and 2010 [D2]
+• Average water from rain (as percentage) with respect to the average evaporation between 1971 and 2010 [D2]
+• Average species richness (number of different species present) in a 50 m geographic cell [D2]
+• Percentage of the area classified as being at low ecosystem risk [D4]
+• Percentage of the area classified as being at ecosystem risk [D5]
+
+Note: The dataset does not provide information on the ecological variables represented, such as basin area or reference year.
+
+Source: live_data.csv; 1 CSV records inspected.
+
+**Ecological context**
+
+To accurately predict a species' preferences, a complete set of environmental parameters related to its subsistence must be identified. This requires the selection of parameter methods, which are essential for estimating the species' ecological niche. Environmental parameters, such as habitat suitability conditions, are used in statistical analysis, machine learning, or expert-defined rules to create predictive functions. A set of environmental parameters is required, which must be homogeneously defined on the analysis area at a specific spatial resolution. Additionally, a set of species observations, including presence locations, is necessary to inform the predictive function."
+"Which ecological variables are available in the dataset for ecosystem assessment?","**Ecosystem Assessment Variables**
+
+The following ecological variables are available in the dataset:
+
+• Average percentage of the area covered by trees [D2, D3]
+• Percentage of grassland vegetation lost in the past decade [D2, D4]
+• Percentage of grassland vegetation gained in the past decade [D2, D5]
+• Average change (in percentage) in overall tree cover density in the past decade [D2, D6]
+• Average species richness (number of different species present) in a 50 m geographic cell [D2, D5]
+• Percentage of the area classified as being at low ecosystem risk [D2, D7]
+• Percentage of the area classified as being at ecosystem risk [D2, D4]
+
+These variables provide insights into changes in land use, vegetation health, and biodiversity over time.
+
+Source: live_data.csv; 1 CSV records inspected.
+
+**Ecological context**
+
+To accurately predict a species' preferences, a complete set of environmental parameters related to its subsistence must be identified. This requires the selection of parameter methods, which are essential for estimating the species' ecological niche. Environmental parameters, such as habitat suitability conditions, are used in statistical analysis, machine learning, or expert-defined rules to create predictive functions. A set of environmental parameters is required, which must be homogeneously defined on the analysis area at a specific spatial resolution. Additionally, a set of species observations, including presence locations, is necessary to inform the predictive function."
