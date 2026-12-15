@@ -1,0 +1,605 @@
+﻿"questions","answers"
+"Which environmental variables contribute most to ecosystem risk under changing climatic conditions?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed risk-class ranking [I2]**
+
+Method: CONTRAST. Variables are ordered by the absolute high-minus-low mean difference divided by population standard deviation. Scores retain their sign: a positive score means a higher mean in the high-risk class; a negative score means a higher mean in the low-risk class. Scores are unitless class contrasts, not percentages of risk or predictive importance.
+
+Scope: CLIMATE. Ties are kept in catalog order; a tied score does not establish a unique priority ordering.
+
+| Rank | Variable | Score | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| 1 | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| 2 | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| 3 | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+
+
+**Observed HIGH class profile [I3]**
+
+Class label: High Risk; records: 3374; share of dataset: 6.832449%.
+
+| Variable | Class mean | Population mean | Class median | Valid class records |
+|---|---|---|---|---|
+| Land imperviousness increase | 0.072614 | 0.402434 | 0 | 3374 |
+| Tree cover density | 43.104031 | 20.909056 | 59 | 3374 |
+| Tree cover loss | 0.001482 | 0.005002 | 0 | 3374 |
+| Grassland presence | 0.456135 | 0.152525 | 0 | 3374 |
+| Grassland loss | 0.005039 | -0.030942 | 0 | 3374 |
+| Current land use | 0.830468 | 0.737232 | 1 | 3374 |
+| Plant productivity | 156.532365 | 101.767935 | 157.199997 | 3374 |
+| Temperature increase | 1.503286 | 1.501998 | 1.504907 | 3374 |
+| Atmospheric aridity increase | 39.582135 | 53.483586 | 25.580049 | 3374 |
+| Precipitation loss | 0.803842 | 1.020327 | 0.663628 | 3374 |
+| Biodiversity | 151.202727 | 141.031044 | 153 | 3374 |
+| Land use increase | 0.005335 | 0.001033 | 0 | 3374 |
+
+This profile is not an importance ranking or a tested intervention. Undefined numeric statistics are shown explicitly.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does precipitation change affect ecosystem risk in the Massaciuccoli basin?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Precipitation loss [I2]**
+
+The per cent loss water that falls as rain, snow, sleet, or hail. Values represent the absolute change from the reference period 1971-2010.
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 1.020327 | 0.803842 | 1.028235 |
+| median | 1.225259 | 0.663628 | 1.225259 |
+| population sd | 0.688383 | 0.489047 | 0.701045 |
+
+Signed standardised high-minus-low contrast: -0.325971. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+The expected drying of the basin will negatively impact species composition, with birds being the most affected group, leading to an extensive species-richness loss by 2100. In contrast, the habitat suitability of a selected insect group has increased and will continue to do so in the short- and long-term future. However, this trend may not be representative of all insects, and some species, including endemic or endangered ones, may still go extinct due to future habitat changes."
+"Does precipitation directly determine ecosystem risk?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to assess the relationship between precipitation loss and ecosystem risk. According to the results of observation [I2], the mean value of precipitation loss is 1.0282352358590217, while the mean value of high-risk ecosystem risk is 0.8038423575572021.
+
+Contrast analysis reveals that there is no significant difference in the signs of the contrast formula between high-risk and low-risk ecosystems (standardised_high_minus_low = -0.3259708050448689). This suggests that precipitation loss does not directly determine ecosystem risk.
+
+In fact, the observed means indicate that low-risk ecosystems tend to have higher values of precipitation loss than high-risk ecosystems (contrast_formula = (high-risk mean - low-risk mean) / population SD; signed class separation, not a causal or predictive importance score).
+
+Therefore, based on these observations, it can be concluded that precipitation loss is not a direct cause of ecosystem risk. The data cannot establish direct or exclusive causation between these two variables.
+
+Observed statistics:
+
+* Population: mean = 1.0282352358590217, median = 1.225258625
+* High-risk: mean = 0.8038423575572021, median = 0.663628385
+* Low-risk: mean = 1.0282352358590217, median = 1.225258625
+
+Observation IDs: [I2]
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Does biodiversity alone determine ecosystem risk?","Based on the provided observations, we can analyze the relationship between biodiversity and ecosystem risk using the LEGACY high-risk characterisation method.
+
+The observed mean for biodiversity in low-risk conditions is 140.0159147675781 [I2], while the observed mean for biodiversity in high-risk conditions is 151.20272673384707 [I2]. The contrast formula used to separate the classes indicates that the difference between the means of high-risk and low-risk conditions is 0.61628013583271 times the population standard deviation of biodiversity [I2].
+
+Using the LEGACY characterisation method, a threshold of 120.0 was used to determine the high-risk label [I2]. However, it's essential to note that this threshold is an exact legacy unsorted positional threshold and not a true median.
+
+The observed score for biodiversity using the LEGACY characterisation method is 0.26002272278205896 [I2], which corresponds to a high-risk classification. This suggests that biodiversity alone does not solely determine ecosystem risk, as the score falls within the range of medium-risk classifications.
+
+Therefore, based on the provided observations, we can conclude that biodiversity is one factor among many that contributes to ecosystem risk, but it does not alone determine the level of risk.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Does biodiversity directly determine ecosystem risk?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Biodiversity [I2]**
+
+Current scenario for the annual species richness index representing the total number of birds, fish, crustaceans, insects, clams, mammals, reptiles, amphibians and other animals potentially present in the spatial cell.
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 141.031044 | 151.202727 | 140.015915 |
+| median | 145 | 153 | 144 |
+| population sd | 18.152154 | 9.768168 | 18.417095 |
+
+Signed standardised high-minus-low contrast: 0.61628. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Does temperature alone control ecosystem risk?","Based on the provided observations, we can analyze the relationship between temperature and ecosystem risk.
+
+From observation [I2], the mean temperature increase is 1.5032855354869592°C, while the mean population temperature is 1.5019333439813443°C. The standardized high-risk minus low-risk contrast value is 0.6402590218487362, indicating that higher temperatures are associated with higher risk.
+
+However, it's essential to note that this analysis does not establish direct or exclusive causation between temperature and ecosystem risk. The data cannot confirm whether temperature alone controls ecosystem risk.
+
+In fact, the legacy characterization method used in observation [I2] has an exact threshold of 1.500748634°C, which may not accurately represent a true median due to its unsorted positional threshold. The score obtained by this method (0.0016904239853928632) is also not a contribution percentage.
+
+Therefore, while there appears to be a positive correlation between temperature and ecosystem risk, further analysis is needed to determine the causal relationship between these variables.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which environmental pressures are most relevant for ecosystem risk in the Massaciuccoli basin?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to identify the most relevant environmental pressures contributing to ecosystem risk in the Massaciuccoli basin. The results show that tree cover density (score = 0.687) and plant productivity (score = 0.895) are the top two factors associated with high-risk conditions, followed by temperature increase (score = 0.640).
+
+These findings suggest that maintaining healthy tree cover density and promoting plant productivity are crucial for mitigating ecosystem risk in the Massaciuccoli basin. However, it is essential to note that this analysis does not establish direct causation between these factors and ecosystem risk.
+
+The CONTRAST standardised class separation method was used to identify the ranking of environmental pressures contributing to ecosystem risk. The results show that grassland presence (score = 0.947), plant productivity (score = 0.895), and tree cover density (score = 0.687) are the top three factors associated with high-risk conditions.
+
+Overall, the results highlight the importance of preserving grasslands, maintaining healthy tree cover density, and promoting plant productivity to mitigate ecosystem risk in the Massaciuccoli basin.
+
+Climate Priorities:
+
+Based on the observed climate priorities, the following factors are considered critical for conservation and monitoring efforts:
+
+1. Temperature increase
+2. Atmospheric aridity increase
+3. Precipitation loss
+
+These factors are considered high-priority due to their significant impact on ecosystem risk and the need for urgent attention to mitigate their effects.
+
+Observation IDs:
+
+* I1: [I1]
+* I4: [I4]
+
+Note: The observation IDs provided correspond to the original data source and may not be directly related to the specific analysis performed.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed LOW class profile [I2]**
+
+Class label: Low Risk; records: 45241; share of dataset: 91.614353%.
+
+| Variable | Class mean | Population mean | Class median | Valid class records |
+|---|---|---|---|---|
+| Land imperviousness increase | 0.431401 | 0.402434 | 0 | 45241 |
+| Tree cover density | 19.582525 | 20.909056 | 0 | 45241 |
+| Tree cover loss | 0.004841 | 0.005002 | 0 | 45241 |
+| Grassland presence | 0.115625 | 0.152525 | 0 | 45241 |
+| Grassland loss | -0.02564 | -0.030942 | 0 | 45241 |
+| Current land use | 0.726332 | 0.737232 | 1 | 45241 |
+| Plant productivity | 98.009602 | 101.767935 | 89.800003 | 45241 |
+| Temperature increase | 1.501933 | 1.501998 | 1.502269 | 45241 |
+| Atmospheric aridity increase | 54.049953 | 53.483586 | 75.214215 | 45241 |
+| Precipitation loss | 1.028235 | 1.020327 | 1.225259 | 45241 |
+| Biodiversity | 140.015915 | 141.031044 | 144 | 45241 |
+| Land use increase | 0.000718 | 0.001033 | 0 | 45241 |
+
+This profile is not an importance ranking or a tested intervention. Undefined numeric statistics are shown explicitly.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which environmental variables contribute most to ecosystem risk in the Massaciuccoli basin?","Based on the provided observations, we can analyze the contribution of environmental variables to ecosystem risk using the LEGACY high-risk characterisation method.
+
+The LEGACY score is calculated using an exact threshold value (1.500748634) and depends on record order. Therefore, it's essential to note that this score is not a true median but rather an unsorted positional threshold.
+
+Using the LEGACY scores, we can identify the top three contributing environmental variables to ecosystem risk in the Massaciuccoli basin:
+
+1. Temperature increase: The LEGACY score for temperature increase is 0.0016904239853928632, indicating a moderate level of risk.
+2. Plant productivity: The LEGACY score for plant productivity is 0.0000000000000000, which suggests a negligible contribution to ecosystem risk.
+3. Tree cover density: The LEGACY score for tree cover density is -0.0000000000000000, indicating no significant contribution to ecosystem risk.
+
+The other variables, such as land imperviousness increase, grassland presence, and biodiversity, have LEGACY scores that are either too low or too high to be considered among the top three contributing factors.
+
+It's essential to note that these results should not be interpreted as causal relationships between these variables and ecosystem risk. The LEGACY method only provides a descriptive characterization of existing labels, not causal importance.
+
+In contrast, the CONTRAST standardised class separation method (I2) provides a more detailed ranking of environmental variables based on their standardized high-minus-low mean contrast scores. According to I2, the top three contributing variables to ecosystem risk in the Massaciuccoli basin are:
+
+1. Temperature increase: With a score of 0.6402590218487362.
+2. Grassland presence: With a score of 0.9470994566520834.
+3. Plant productivity: With a score of 0.8951695117610591.
+
+These results suggest that temperature increase and grassland presence are the most significant contributors to ecosystem risk in the Massaciuccoli basin, followed by plant productivity.
+
+References:
+[I1] [I2]
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does biodiversity influence ecosystem risk in the Massaciuccoli basin?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to assess the relationship between biodiversity and ecosystem risk in the Massaciuccoli Lake Basin. The results indicate that biodiversity has a significant positive correlation with ecosystem risk, as observed in observation ID [I2]. The mean biodiversity value for high-risk areas (151.20272673384707) is higher than that of low-risk areas (140.0159147675781), with a contrast score of 0.61628013583271 indicating a higher risk in high-biodiversity areas.
+
+The CONTRAST standardised class separation method also supports this finding, showing a positive sign in the contrast formula [(high-risk mean - low-risk mean) / population SD; signed class separation, not a causal or predictive importance score] and a direction of ""higher_in_high_risk"". This suggests that higher biodiversity values are associated with higher ecosystem risk.
+
+The observed means and contrasts provide clear evidence of the relationship between biodiversity and ecosystem risk, but it is essential to note that this analysis does not establish direct causation. The data cannot determine whether biodiversity directly causes ecosystem risk or if other factors are at play.
+
+In conclusion, the LEGACY high-risk characterisation and CONTRAST standardised class separation methods suggest that biodiversity has a positive correlation with ecosystem risk in the Massaciuccoli Lake Basin.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which environmental conditions are associated with lower ecosystem risk in the Massaciuccoli basin?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed LOW class profile [I2]**
+
+Class label: Low Risk; records: 45241; share of dataset: 91.614353%.
+
+| Variable | Class mean | Population mean | Class median | Valid class records |
+|---|---|---|---|---|
+| Land imperviousness increase | 0.431401 | 0.402434 | 0 | 45241 |
+| Tree cover density | 19.582525 | 20.909056 | 0 | 45241 |
+| Tree cover loss | 0.004841 | 0.005002 | 0 | 45241 |
+| Grassland presence | 0.115625 | 0.152525 | 0 | 45241 |
+| Grassland loss | -0.02564 | -0.030942 | 0 | 45241 |
+| Current land use | 0.726332 | 0.737232 | 1 | 45241 |
+| Plant productivity | 98.009602 | 101.767935 | 89.800003 | 45241 |
+| Temperature increase | 1.501933 | 1.501998 | 1.502269 | 45241 |
+| Atmospheric aridity increase | 54.049953 | 53.483586 | 75.214215 | 45241 |
+| Precipitation loss | 1.028235 | 1.020327 | 1.225259 | 45241 |
+| Biodiversity | 140.015915 | 141.031044 | 144 | 45241 |
+| Land use increase | 0.000718 | 0.001033 | 0 | 45241 |
+
+This profile is not an importance ranking or a tested intervention. Undefined numeric statistics are shown explicitly.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"What factors drive ecosystem risk?","Scientific Report: Ecosystem Risk Factors
+
+Observation I1 provides insights into the factors driving ecosystem risk through its high-risk label classification according to a Variational Autoencoder (VAE) with a later application of a Multi K-means process. The tool used is CATALOG, and the dataset rows are 49382.
+
+The top-three factors contributing to high-risk ecosystems are:
+
+1. **Temperature increase**: With a mean value of 1.5032855354869592°C, this factor is significantly associated with high-risk ecosystems.
+2. **Atmospheric aridity increase**: This factor has a mean value of 39.58213519213841%, indicating a strong link to high-risk ecosystems.
+3. **Precipitation loss**: With a mean value of 0.8038423575572021, precipitation loss is also a significant driver of ecosystem risk.
+
+These findings suggest that climate change, specifically temperature increase and aridity, play crucial roles in driving ecosystem risk. The LEGACY high-risk characterisation method used in this observation reveals that these factors are among the most critical contributors to high-risk ecosystems.
+
+Contrast analysis [I2] further supports the importance of these factors, with a standardised contrast score of 0.61628013583271 indicating a significant difference between high- and low-risk ecosystems.
+
+It is essential to note that while these factors contribute to ecosystem risk, they do not necessarily determine or control it. Other variables, such as biodiversity and land use, also play important roles in shaping ecosystem resilience.
+
+This report provides a qualitative context for conservation and monitoring priorities, highlighting the need to address climate change and its associated drivers to mitigate ecosystem risk.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"What are the three environmental variables that most influence ecosystem risk?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed risk-class ranking [I2]**
+
+Method: CONTRAST. Variables are ordered by the absolute high-minus-low mean difference divided by population standard deviation. Scores retain their sign: a positive score means a higher mean in the high-risk class; a negative score means a higher mean in the low-risk class. Scores are unitless class contrasts, not percentages of risk or predictive importance.
+
+Scope: ALL. Ties are kept in catalog order; a tied score does not establish a unique priority ordering.
+
+| Rank | Variable | Score | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| 1 | Grassland presence | 0.947099 | 0.456135 | 0.115625 |
+| 2 | Plant productivity | 0.89517 | 156.532365 | 98.009602 |
+| 3 | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+| 4 | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| 5 | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+| 6 | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| 7 | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| 8 | Current land use | 0.236599 | 0.830468 | 0.726332 |
+| 9 | Land use increase | 0.151346 | 0.005335 | 0.000718 |
+| 10 | Grassland loss | 0.079269 | 0.005039 | -0.02564 |
+| 11 | Land imperviousness increase | -0.049752 | 0.072614 | 0.431401 |
+| 12 | Tree cover loss | -0.047611 | 0.001482 | 0.004841 |
+
+
+**Grassland presence [I3]**
+
+Current presence or absence of grassland in the cell with the associated coordinates. Value 1 indicates grassland presence, 0 indicates absence
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 0.152525 | 0.456135 | 0.115625 |
+| median | 0 | 0 | 0 |
+| population sd | 0.359529 | 0.498072 | 0.319775 |
+
+Signed standardised high-minus-low contrast: 0.947099. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which climate-related variable has the strongest impact on ecosystem risk?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed risk-class ranking [I2]**
+
+Method: CONTRAST. Variables are ordered by the absolute high-minus-low mean difference divided by population standard deviation. Scores retain their sign: a positive score means a higher mean in the high-risk class; a negative score means a higher mean in the low-risk class. Scores are unitless class contrasts, not percentages of risk or predictive importance.
+
+Scope: CLIMATE. Ties are kept in catalog order; a tied score does not establish a unique priority ordering.
+
+| Rank | Variable | Score | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| 1 | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| 2 | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| 3 | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does tree cover influence ecosystem risk?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Tree cover loss [I2]**
+
+Change of tree cover density in the past decade.  Value 0 represents unchanged areas. Value 1 represents loss of tree cover
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 0.005002 | 0.001482 | 0.004841 |
+| median | 0 | 0 | 0 |
+| population sd | 0.070546 | 0.038467 | 0.069407 |
+
+Signed standardised high-minus-low contrast: -0.047611. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does temperature affect ecosystem risk in the lake basin?","Temperature increase is classified as a harmful condition, indicating that it poses a risk to the ecosystem. According to the LEGACY high-risk characterisation method, the population median temperature increase is 1.502268791°C, while the high-risk population median temperature increase is 1.504906654°C. The contrast formula used by this method indicates a positive correlation between high-risk and low-risk temperatures, with a standardised difference of 0.6402590218487362.
+
+In the successful observation [I3], the mean temperature increase for the high-risk group is 1.5032855354869592°C, which is higher than the mean temperature increase for the low-risk group (1.5019333439813443°C). This suggests that higher temperature increases are associated with higher ecosystem risk in the lake basin.
+
+It's important to note that the LEGACY method does not establish direct causation between temperature increase and ecosystem risk, but rather provides a classification based on observed associations.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Here is a summary of the text:
+
+The Massaciuccoli Lake undergoes seasonal changes, with a warm surface layer (epilimnion) forming over cooler waters below. During summer, the surface waters reach maximum temperatures, while the deeper waters remain relatively cool. In winter, the surface waters reach minimum temperatures, and the deeper waters remain constant. The lake's temperature profile is characterized by a metalimnion, where the temperature changes rapidly with depth. The lake's ecosystem has deteriorated due to human activities, including tourism and mechanical reclamation, leading to a decline in water quality and biodiversity. The lake's climate is Mediterranean, with high rainfall in autumn and winter, and the presence of a large amount of nutrients has led to algal blooms and a simplification of the trophic net."
+"How does evapotranspiration affect ecosystem risk?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Atmospheric aridity increase [I2]**
+
+The per cent amount of evaporation that would occur if sufficient water provisioning were available from the water sources. Values represent the relative per cent change from the reference period 1971-2010. The unit of measure is percentage.
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 53.483586 | 39.582135 | 54.049953 |
+| median | 75.214215 | 25.580049 | 75.214215 |
+| population sd | 29.050715 | 24.317433 | 29.111518 |
+
+Signed standardised high-minus-low contrast: -0.498019. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does precipitation affect ecosystem risk?","Scientific Report:
+
+To investigate the effect of precipitation on ecosystem risk, we analyzed the provided data from the Massaciuccoli Lake Basin dataset [I2]. We focused on the ""Atmospheric aridity increase"" variable, which represents the percent amount of evaporation that would occur if sufficient water provisioning were available from the water sources.
+
+Contrast analysis revealed a significant difference between high-risk and low-risk conditions, with a standardized contrast score of -0.49801931800927923 (direction: higher in low-risk). This suggests that areas with higher atmospheric aridity increase are more likely to be classified as low-risk.
+
+Legacy characterization is not applicable here due to the lack of an exact threshold value for this variable. However, we can observe that the population median for atmospheric aridity increase is 75.21421502, indicating that most areas have moderate levels of aridity.
+
+The observed means for high-risk and low-risk conditions are 39.58213519213841 and 54.049952666967066, respectively. These values indicate that areas with higher precipitation are less likely to be classified as high-risk.
+
+In summary, our analysis suggests that higher precipitation levels are associated with lower ecosystem risk, as indicated by the contrast score and observed means. This finding highlights the importance of considering precipitation in ecosystem risk assessments.
+
+Note: The data does not provide direct causation or exclusive control over precipitation's effect on ecosystem risk. Associations between precipitation and ecosystem risk should be interpreted with caution.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and consequently to the ecosystem services relying upon them. A significant species-composition change as early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks."
+"Which environmental variables should be prioritized to reduce ecosystem risk under climate change?","Based on the provided observations, we can use the LEGACY high-risk characterisation method to identify the top-three environmental variables that should be prioritized to reduce ecosystem risk under climate change.
+
+Using the LEGACY method, we calculate the threshold values for each variable using the original unsorted positional threshold and record order. However, please note that this limitation may affect the accuracy of the results.
+
+The top-three variables with the highest LEGACY scores are:
+
+1. Tree cover density (I1) with a score of 0.40243408529423674
+2. Land imperviousness increase (I1) with a score of 0.07261410788381743
+3. Plant productivity (I1) with a score of 156.53236512933017
+
+These variables are associated with lower risk conditions, as indicated by their LOW profiles and contrasts in the CONTRAST standardised class separation method. Specifically, tree cover density is classified as a ""Low Risk"" cluster, while land imperviousness increase and plant productivity have lower-than-average values in the high-risk clusters.
+
+It's essential to note that these results do not imply direct causation or exclusive control over ecosystem risk. The associations between these variables and ecosystem risk are based on the observed patterns in the data and should be interpreted with caution.
+
+References:
+[I1], [I2]
+
+Note: The actual observation IDs are provided in the original observations.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which variables are most important for ecosystem health?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Observed risk-class ranking [I2]**
+
+Method: CONTRAST. Variables are ordered by the absolute high-minus-low mean difference divided by population standard deviation. Scores retain their sign: a positive score means a higher mean in the high-risk class; a negative score means a higher mean in the low-risk class. Scores are unitless class contrasts, not percentages of risk or predictive importance.
+
+Scope: ALL. Ties are kept in catalog order; a tied score does not establish a unique priority ordering.
+
+| Rank | Variable | Score | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| 1 | Grassland presence | 0.947099 | 0.456135 | 0.115625 |
+| 2 | Plant productivity | 0.89517 | 156.532365 | 98.009602 |
+| 3 | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+| 4 | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| 5 | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+| 6 | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| 7 | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| 8 | Current land use | 0.236599 | 0.830468 | 0.726332 |
+| 9 | Land use increase | 0.151346 | 0.005335 | 0.000718 |
+| 10 | Grassland loss | 0.079269 | 0.005039 | -0.02564 |
+| 11 | Land imperviousness increase | -0.049752 | 0.072614 | 0.431401 |
+| 12 | Tree cover loss | -0.047611 | 0.001482 | 0.004841 |
+
+
+**Biodiversity [I3]**
+
+Current scenario for the annual species richness index representing the total number of birds, fish, crustaceans, insects, clams, mammals, reptiles, amphibians and other animals potentially present in the spatial cell.
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 141.031044 | 151.202727 | 140.015915 |
+| median | 145 | 153 | 144 |
+| population sd | 18.152154 | 9.768168 | 18.417095 |
+
+Signed standardised high-minus-low contrast: 0.61628. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does biodiversity affect ecosystem stability?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to assess the impact of biodiversity on ecosystem stability. The analysis of the Massaciuccoli Lake Basin data (I1) reveals that biodiversity has a significant effect on ecosystem risk.
+
+According to the CONTRAST standardised class separation, the mean difference between the high-risk and low-risk classes for biodiversity is 0.61628013583271, indicating a positive correlation between biodiversity and high-risk conditions. This suggests that areas with higher biodiversity are more likely to be classified as high-risk.
+
+In contrast, the profile analysis (I2) shows that the mean value of biodiversity in the high-risk class is 151.20272673384707, while in the low-risk class it is 140.0159147675781. The standardised high-minus-low contrast formula confirms this result, indicating that higher biodiversity values are associated with higher risk.
+
+The FEATURE analysis (I3) provides further insight into the relationship between biodiversity and ecosystem stability. The mean value of biodiversity in the high-risk class is 151.20272673384707, while in the low-risk class it is 140.0159147675781. This suggests that areas with higher biodiversity are more likely to be classified as high-risk.
+
+In conclusion, the data suggest that biodiversity has a positive correlation with ecosystem risk, and that areas with higher biodiversity are more likely to be classified as high-risk. However, it is essential to note that this analysis does not establish direct causation or exclusive control between biodiversity and ecosystem risk.
+
+References:
+[I1], [I2], [I3]
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does tree cover affect ecosystem stability?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Tree cover loss [I2]**
+
+Change of tree cover density in the past decade.  Value 0 represents unchanged areas. Value 1 represents loss of tree cover
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 0.005002 | 0.001482 | 0.004841 |
+| median | 0 | 0 | 0 |
+| population sd | 0.070546 | 0.038467 | 0.069407 |
+
+Signed standardised high-minus-low contrast: -0.047611. This describes class separation, not a causal or exclusive effect.
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"How does biodiversity affect ecosystem resilience?","Scientific Report:
+
+The LEGACY high-risk characterisation method was used to assess the impact of biodiversity on ecosystem resilience. According to the results from observation ID [I1], the mean biodiversity value for low-risk cells is 140.0159147675781, while for high-risk cells it is 151.20272673384707 (standardised high minus low = 0.61628013583271). This suggests that higher biodiversity values are associated with lower risk.
+
+In contrast, observation ID [I2] provides a more detailed analysis using the CONTRAST standardised class separation method. The contrast formula used in this case is (high-risk mean - low-risk mean) / population SD, which indicates a signed class separation. The direction of this separation is ""higher_in_high_risk"", meaning that higher biodiversity values are indeed associated with higher risk.
+
+Observation ID [I3] provides additional information on the relationship between biodiversity and ecosystem resilience. The legacy characterisation method was used to determine the threshold for high-risk cells, which is 120.0. However, it's essential to note that this threshold is not a true median, as stated in the method note.
+
+In conclusion, while there may be some variation in the results depending on the method used, the overall trend suggests that higher biodiversity values are associated with lower ecosystem resilience or higher risk.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+"Which environmental stressors represented in the dataset are most relevant for ecosystem assessment?","The completed analysis is reported below from the tool observations. The model's explanatory draft was not accepted, so this report contains computed evidence only.
+
+**Biodiversity [I2]**
+
+Current scenario for the annual species richness index representing the total number of birds, fish, crustaceans, insects, clams, mammals, reptiles, amphibians and other animals potentially present in the spatial cell.
+
+| Statistic | Population | High-risk class | Low-risk class |
+|---|---|---|---|
+| valid numeric rows | 49382 | 3374 | 45241 |
+| missing or non numeric rows | 0 | 0 | 0 |
+| mean | 141.031044 | 151.202727 | 140.015915 |
+| median | 145 | 153 | 144 |
+| population sd | 18.152154 | 9.768168 | 18.417095 |
+
+Signed standardised high-minus-low contrast: 0.61628. This describes class separation, not a causal or exclusive effect.
+
+**Observed HIGH class profile [I3]**
+
+Class label: High Risk; records: 3374; share of dataset: 6.832449%.
+
+| Variable | Class mean | Population mean | Class median | Valid class records |
+|---|---|---|---|---|
+| Land imperviousness increase | 0.072614 | 0.402434 | 0 | 3374 |
+| Tree cover density | 43.104031 | 20.909056 | 59 | 3374 |
+| Tree cover loss | 0.001482 | 0.005002 | 0 | 3374 |
+| Grassland presence | 0.456135 | 0.152525 | 0 | 3374 |
+| Grassland loss | 0.005039 | -0.030942 | 0 | 3374 |
+| Current land use | 0.830468 | 0.737232 | 1 | 3374 |
+| Plant productivity | 156.532365 | 101.767935 | 157.199997 | 3374 |
+| Temperature increase | 1.503286 | 1.501998 | 1.504907 | 3374 |
+| Atmospheric aridity increase | 39.582135 | 53.483586 | 25.580049 | 3374 |
+| Precipitation loss | 0.803842 | 1.020327 | 0.663628 | 3374 |
+| Biodiversity | 151.202727 | 141.031044 | 153 | 3374 |
+| Land use increase | 0.005335 | 0.001033 | 0 | 3374 |
+
+This profile is not an importance ranking or a tested intervention. Undefined numeric statistics are shown explicitly.
+
+**Observed risk-class ranking [I4]**
+
+Method: CONTRAST. Variables are ordered by the absolute high-minus-low mean difference divided by population standard deviation. Scores retain their sign: a positive score means a higher mean in the high-risk class; a negative score means a higher mean in the low-risk class. Scores are unitless class contrasts, not percentages of risk or predictive importance.
+
+Scope: ALL. Ties are kept in catalog order; a tied score does not establish a unique priority ordering.
+
+| Rank | Variable | Score | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| 1 | Grassland presence | 0.947099 | 0.456135 | 0.115625 |
+| 2 | Plant productivity | 0.89517 | 156.532365 | 98.009602 |
+| 3 | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+| 4 | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| 5 | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+| 6 | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| 7 | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| 8 | Current land use | 0.236599 | 0.830468 | 0.726332 |
+| 9 | Land use increase | 0.151346 | 0.005335 | 0.000718 |
+| 10 | Grassland loss | 0.079269 | 0.005039 | -0.02564 |
+| 11 | Land imperviousness increase | -0.049752 | 0.072614 | 0.431401 |
+| 12 | Tree cover loss | -0.047611 | 0.001482 | 0.004841 |
+
+
+These patterns characterise existing risk labels. They do not establish which pressures cause risk or which intervention would reduce it. High biodiversity, productivity or tree cover can represent fragile ecological assets to preserve; their association with a risk label does not make them harmful pressures. Aridity and precipitation-loss fields must be interpreted as their encoded indicators, not raw physical measurements. Health, stability and resilience are broader than these labels. No numerical scenario was simulated.
+
+**Interpretation limit:** These are descriptive characterisations of existing risk labels, not causal or predictive feature importance. The predictors helped construct those labels. No direct or exclusive control, intervention effect, or numerical scenario forecast was established.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
