@@ -1,13 +1,20 @@
-Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.
-Compare increased temperature and reduced tree cover in terms of ecosystem risk
-Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%.
-Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?
-Which contributes more to ecosystem risk: biodiversity or tree cover?
-Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?
-Which scenario is worse: temperature +3°C or precipitation −20%?
-Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%)
-Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.
-Compare climate stress and biodiversity decline as drivers of ecosystem risk.
-Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.
-Which intervention would be more effective: increasing tree cover or reducing land-use change?
-Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.
+Is suitable habitat for Alcedo atthis fragmented or well connected?
+How is habitat connectivity structured for Alcedo atthis?
+Is suitable habitat for Cyprinus carpio fragmented or well connected?
+How is habitat connectivity structured for Cyprinus carpio?
+How reliable is the habitat suitability model for Alcedo atthis?
+What does the AUC value indicate about model performance for Alcedo atthis?
+Can the habitat suitability predictions for Alcedo atthis be considered reliable?
+How reliable is the habitat suitability model for Cyprinus carpio?
+What does the AUC value indicate about model performance for Cyprinus carpio?
+Can the habitat suitability predictions for Cyprinus carpio be considered reliable?
+How widespread is suitable habitat for Alcedo atthis across the basin?
+Does Alcedo atthis occupy a few core habitat areas or many distributed habitats?
+How widespread is suitable habitat for Cyprinus carpio across the basin?
+Does Cyprinus carpio occupy a few core habitat areas or many distributed habitats?
+Is habitat suitability for Alcedo atthis controlled by one dominant environmental driver or multiple drivers?
+Does a single environmental factor dominate habitat suitability for Alcedo atthis?
+Are multiple environmental drivers equally important for Alcedo atthis?
+Is habitat suitability for Cyprinus carpio controlled by one dominant environmental driver or multiple drivers?
+Does a single environmental factor dominate habitat suitability for Cyprinus carpio?
+Are multiple environmental drivers equally important for Cyprinus carpio?

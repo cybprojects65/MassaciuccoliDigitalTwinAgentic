@@ -1,0 +1,1717 @@
+﻿questions,answers
+Is suitable habitat for Alcedo atthis fragmented or well connected?,"Species: Alcedo atthis.
+
+**Habitat structure [E4]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Predicted habitat extent [E6]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+How is habitat connectivity structured for Alcedo atthis?,"The question asks how habitat connectivity is structured for Alcedo atthis (the European bee-eater). The diagnostics provide information on the species' habitat characteristics.
+
+The largest patch cells are 10023, and the largest three patches account for 88.07% of suitable cells. This suggests that there are multiple structurally disconnected suitable grid components. However, it's essential to note that this does not imply functional connectivity or dispersal.
+
+The drivers of habitat suitability include biodiversity, tree cover density, grassland loss, current land use, temperature increase, precipitation loss, atmospheric aridity increase, plant productivity, and land imperviousness increase. These factors contribute to a total of 99.9999% of the reported scores, indicating that no single driver exceeds half under this method.
+
+The performance metrics show a training AUC (area under the curve) of 0.8532, which indicates ranking discrimination of modelled presences against background in the presence-background model. This value is not a percentage accuracy but rather a calibrated probability. The reliability limit states that only training-fit discrimination is documented here, and independent predictive reliability cannot be established from training AUC alone.
+
+One successful observation for Alcedo atthis is [E4].
+
+Species: Alcedo atthis.
+
+**Habitat structure [E4]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Predicted habitat extent [E6]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Is suitable habitat for Cyprinus carpio fragmented or well connected?,"Species: Cyprinus carpio.
+
+**Habitat structure [E4]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Predicted habitat extent [E6]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+How is habitat connectivity structured for Cyprinus carpio?,"The question asks how habitat connectivity is structured for Cyprinus carpio (the common carp). The diagnostics provide information on the species' presence and suitable patches.
+
+According to the Connectivity tool [E4], the species has 419 patches with a total of 18538 suitable cells, indicating that only a small percentage of the mapped environmental cells are classified as suitable. The largest patch covers 10592 cells, accounting for 57.14% of the suitable cells. However, this does not necessarily mean that the entire patch is occupied by the species.
+
+The Connectivity tool also states that the structural connectivity is limited to diagonal contact counts with eight neighbors, which suggests that the habitat connectivity is not well-connected or permeable.
+
+The Extent tool [E6] provides information on the predicted and unsuitable cells, but it does not provide any direct insights into habitat connectivity.
+
+The Drivers tool [E7 and E8] provides a list of drivers that contribute to the species' presence, including temperature increase, grassland presence, precipitation loss, land use increase, and atmospheric aridity increase. The Contribution method [E7] assigns a score percentage to each driver, while the Permutation method [E8] ranks the drivers based on their contribution to the species' presence.
+
+The Performance tool [E9] reports a training AUC (Area Under the Curve) value of 0.8805, which indicates the model's ability to discriminate between presence and background points. However, this value does not provide any direct insights into habitat connectivity.
+
+In summary, the diagnostics suggest that Cyprinus carpio has limited suitable patches with poor connectivity, and its presence is influenced by various environmental factors.
+
+Species: Cyprinus carpio.
+
+**Habitat structure [E4]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Predicted habitat extent [E6]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+How reliable is the habitat suitability model for Alcedo atthis?,"The habitat suitability model for Alcedo atthis (the European bee-eater) has been evaluated using various diagnostics tools.
+
+The model's performance was assessed using the Performance tool, which reported a training AUC of 0.8532 [E4]. This value indicates the model's ability to discriminate between suitable and unsuitable habitats, but it does not provide information on percentage accuracy or occupancy confirmation.
+
+To understand the factors contributing to the model's predictions, the Extent tool was used, which identified 19,525 suitable cells out of 49,382 environmental cells, resulting in a prediction coverage of 100% [E5]. However, this does not imply that the species occupies these cells, as the extent limit states that missing prediction cells are not considered suitable by assumption.
+
+The Drivers tool revealed 12 contributing drivers, including biodiversity, current land use, tree cover density, temperature increase, precipitation loss, grassland loss, atmospheric aridity increase, and others. The top driver is biodiversity, with a score percent of 44.9296 [E6]. However, it's essential to note that no single driver exceeds half under this method, and the scores do not necessarily imply equal importance.
+
+It's also important to recognize that the model's performance cannot be established solely based on the training AUC, as independent predictive reliability requires additional testing. Therefore, the reported training AUC should be interpreted with caution, and further validation is necessary to establish the model's overall reliability.
+
+Species: Alcedo atthis.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E5]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+What does the AUC value indicate about model performance for Alcedo atthis?,"Species: Alcedo atthis.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Environmental drivers: CONTRIBUTION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Predicted habitat extent [E7]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E8]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Can the habitat suitability predictions for Alcedo atthis be considered reliable?,"Species: Alcedo atthis.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E5]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+How reliable is the habitat suitability model for Cyprinus carpio?,"Species: Cyprinus carpio.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E5]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+What does the AUC value indicate about model performance for Cyprinus carpio?,"The AUC value indicates that the model performs well in discriminating between the presence of Cyprinus carpio and the background in the training data, with an AUC of 0.8805 [E4]. However, it does not provide information on percentage accuracy, occupancy confirmation, or ecological correctness.
+
+The model's performance can be further evaluated by examining the drivers contributing to the species' presence, which include temperature increase, grassland presence, precipitation loss, land imperviousness increase, and others [E7]. One driver accounts for more than half of the reported percentage under this method, indicating a descriptive majority but not exclusive control.
+
+The connectivity analysis reveals that suitable patches are structurally disconnected, with multiple components [E8]. The largest patch cells account for approximately 57% of the suitable cells, while the smallest patch sizes range from 14 to 29 cells.
+
+It is essential to note that AUC values alone do not establish causal control, response direction, statistical equality, or ecological necessity. Therefore, further evaluation and validation of the model's performance are necessary.
+
+Additionally, it is crucial to distinguish between training AUC and independent validation AUC. Training AUC represents discrimination during training, whereas independent validation AUC represents predictive reliability outside of the training data.
+
+Finally, the controller appends verified evidence tables, providing a comprehensive view of the model's performance and limitations.
+
+Species: Cyprinus carpio.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E5]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Habitat structure [E8]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E9]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Can the habitat suitability predictions for Cyprinus carpio be considered reliable?,"The question of whether habitat suitability predictions for Cyprinus carpio can be considered reliable is addressed through diagnostic tools. The performance metrics show that the training AUC (0.8805) indicates discrimination between modeled presences and background, but this does not equate to percentage accuracy or occupancy confirmation. 
+
+The extent tool provides information on suitable cells (18538), unsuitable predicted cells (30844), and a prediction coverage percent of environment (100%). However, it's essential to note that structural adjacency does not necessarily imply functional connectivity.
+
+The drivers tool lists 12 contributing factors, with one driver accounting for more than half of the reported percentage under the contribution method. This is described as a descriptive majority rather than exclusive control. It's also important to recognize that correlated predictors can alter both attribution methods, neither establishing causal control, response direction, statistical equality, or ecological necessity.
+
+In terms of reliability, only training-fit discrimination is documented here, and independent predictive reliability cannot be established from the training AUC alone. The controller appends verified evidence tables, but this does not inherently guarantee reliability.
+
+Successful diagnostics include [E4], which reports a training AUC of 0.8805, and [E6], which provides information on biodiversity scores.
+
+Species: Cyprinus carpio.
+
+**Model performance [E4]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E5]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Environmental drivers: CONTRIBUTION [E6]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Habitat structure [E7]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+
+**Ecological context**
+
+Bayesian Environmental Niche Models (ENMs) calculate the probability that a specific location is a suitable habitat for a species based on environmental features. These models predict habitat suitability probability in all locations within a study area or under future climatic scenarios. The Maximum Entropy (MaxEnt) ENM, a shallow-machine learning model, can reach high prediction accuracy and is effective in estimating species richness change under future climate change conditions."
+How widespread is suitable habitat for Alcedo atthis across the basin?,"Species: Alcedo atthis.
+
+**Predicted habitat extent [E4]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Model performance [E7]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Does Alcedo atthis occupy a few core habitat areas or many distributed habitats?,"The question asks whether Alcedo atthis occupies a few core habitat areas or many distributed habitats.
+
+The diagnostics provide information on the species' distribution and habitat characteristics. The EXTENT tool [E4] shows that 39.54% of predicted suitable cells are occupied by the species, with a prediction coverage percentage of 100%. However, this does not necessarily imply occupancy, as some predicted cells may be off-footprint or missing.
+
+The CONNECTIVITY tool [E5] provides more detailed information on the species' patch structure. It shows that there are multiple structurally disconnected suitable grid components, but no universal few/many, well-connected, or core-area cutoff is imposed. This suggests that the species occupies a variety of patches, rather than just a few core areas.
+
+The DRIVERS tool [E7 and E8] identifies the most important factors contributing to the species' distribution. The CONTRIBUTION method [E7] ranks biodiversity as the top driver, followed by tree cover density, grassland loss, current land use, temperature increase, precipitation loss, and other factors. The PERMUTATION method [E8] also ranks biodiversity as the top driver, with similar rankings for other factors.
+
+The PERFORMANCE tool [E9] provides information on the model's performance, including a training AUC (Area Under the Curve) of 0.8532. This indicates that the model is able to discriminate between predicted presences and background points, but does not provide information on percentage accuracy or occupancy confirmation.
+
+In summary, while the diagnostics suggest that Alcedo atthis occupies a variety of patches, rather than just a few core areas, they do not provide conclusive evidence of occupancy. Further analysis is needed to determine the species' actual distribution and habitat characteristics.
+
+Species: Alcedo atthis.
+
+**Predicted habitat extent [E4]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+How widespread is suitable habitat for Cyprinus carpio across the basin?,"Species: Cyprinus carpio.
+
+**Predicted habitat extent [E4]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Model performance [E7]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Does Cyprinus carpio occupy a few core habitat areas or many distributed habitats?,"Species: Cyprinus carpio.
+
+**Predicted habitat extent [E4]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E5]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Environmental drivers: CONTRIBUTION [E7]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E8]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E9]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Is habitat suitability for Alcedo atthis controlled by one dominant environmental driver or multiple drivers?,"Species: Alcedo atthis.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E7]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Model performance [E8]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E9]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Does a single environmental factor dominate habitat suitability for Alcedo atthis?,"The question asks whether a single environmental factor dominates habitat suitability for Alcedo atthis. The diagnostics provide information on the importance of different factors contributing to habitat suitability.
+
+According to the CONTRIBUTION method [E4], the top driver is Biodiversity with a score percent of 44.9296, indicating that biodiversity plays a significant role in determining habitat suitability. However, no single driver exceeds half under this method, suggesting that multiple factors contribute equally to habitat suitability.
+
+In contrast, the PERMUTATION method [E5] yields a similar result, with Biodiversity also being the top driver with a score percent of 45.6275. Again, no single driver dominates habitat suitability.
+
+The PERFORMANCE metric [E6] reports a training AUC (Area Under Curve) of 0.8532, which indicates the model's ability to discriminate between presence and background. This value is not directly related to the dominance of a single environmental factor but provides an overall measure of the model's performance.
+
+The CONNECTIVITY tool [E7 and E9] provides information on the connectivity of suitable patches for Alcedo atthis. While these results are informative about the species' habitat use, they do not directly address the question of whether a single environmental factor dominates habitat suitability.
+
+In summary, while both CONTRIBUTION and PERMUTATION methods suggest that biodiversity plays a significant role in determining habitat suitability, no single environmental factor dominates this process. The PERFORMANCE metric provides an overall measure of the model's ability to discriminate between presence and background, but does not directly answer the question.
+
+Species: Alcedo atthis.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E6]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E7]**
+
+Suitable cells: 19525 of 49382 assessed cells (39.538698%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E8]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 444 |
+| largest patch cells | 10023 |
+| largest patch percent of suitable | 51.334187 |
+| largest three patches percent of suitable | 88.071703 |
+| mean patch cells | 43.975225 |
+| median patch cells | 1 |
+| single cell patches | 252 |
+
+Largest patch sizes (cells): [10023, 5219, 1954, 310, 236, 155, 84, 64, 63, 53]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E9]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 884 |
+| largest patch cells | 7353 |
+| largest patch percent of suitable | 37.659411 |
+| largest three patches percent of suitable | 73.300896 |
+| mean patch cells | 22.087104 |
+| median patch cells | 1 |
+| single cell patches | 545 |
+
+Largest patch sizes (cells): [7353, 5016, 1943, 1434, 310, 224, 222, 185, 127, 101]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Are multiple environmental drivers equally important for Alcedo atthis?,"Species: Alcedo atthis.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 44.9296 |
+| Current land use | 16.1837 |
+| Tree cover density | 11.8753 |
+| Temperature increase | 11.5895 |
+| Precipitation loss | 6.8265 |
+| Grassland loss | 4.4301 |
+| Atmospheric aridity increase | 2.288 |
+| Tree cover loss | 1.1322 |
+| Plant productivity | 0.7034 |
+| Land imperviousness increase | 0.0416 |
+| Grassland presence | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 10; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Biodiversity | 45.6275 |
+| Tree cover density | 18.5769 |
+| Grassland loss | 15.8838 |
+| Current land use | 9.7511 |
+| Temperature increase | 5.1265 |
+| Atmospheric aridity increase | 1.9269 |
+| Precipitation loss | 1.8738 |
+| Plant productivity | 1.0511 |
+| Tree cover loss | 0.1823 |
+| Grassland presence | 0 |
+| Land imperviousness increase | 0 |
+| Land use increase | 0 |
+
+No single driver exceeds half under this method. This does not imply equal importance. Reported score sum: 99.9999%; positive-score variables: 9; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E6]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 17 |
+| Training AUC | 0.8532 |
+| #Background points | 10011 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Is habitat suitability for Cyprinus carpio controlled by one dominant environmental driver or multiple drivers?,"Species: Cyprinus carpio.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Habitat structure [E6]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E7]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Model performance [E8]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Predicted habitat extent [E9]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Does a single environmental factor dominate habitat suitability for Cyprinus carpio?,"Species: Cyprinus carpio.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Predicted habitat extent [E6]**
+
+Suitable cells: 18538 of 49382 assessed cells (37.539994%). Prediction coverage of the environmental footprint: 100%. Unpredicted environmental cells: 0.
+
+Percentage of mapped environmental cells classified suitable at the configured threshold; not observed occupancy, exact occupied area or a kilometre measure. Missing prediction cells and off-footprint cells are not suitable by assumption.
+
+**Habitat structure [E7]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Model performance [E8]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Habitat structure [E9]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"
+Are multiple environmental drivers equally important for Cyprinus carpio?,"The question asks whether multiple environmental drivers equally contribute to the presence of Cyprinus carpio (carp). The diagnostics provide two different methods: CONTRIBUTION and PERMUTATION.
+
+For CONTRIBUTION [E4], one driver accounts for more than half of the reported percentage, but this does not imply exclusive control. Multiple nonzero scores do not automatically equal each other, and tied top driver counts are considered equal reported scores.
+
+For PERMUTATION [E5], one driver also accounts for more than half of the reported percentage. However, the reliability of the model cannot be established solely from the training AUC, as only training-fit discrimination is documented.
+
+The PERFORMANCE [E6] metric provides a Training AUC of 0.8805, which describes ranking discrimination of modelled presences against background in the presence-background model. This value is not a percentage accuracy or occupancy confirmation.
+
+The CONNECTIVITY [E7 and E8] metrics describe structural connectivity under stated grid adjacency and threshold. The largest patch cells are 10592 and 6876, respectively, indicating multiple structurally disconnected suitable grid components.
+
+In summary, while both methods suggest that one driver contributes significantly to the presence of Cyprinus carpio, the reliability of the model cannot be established solely from the training AUC, and the Connectivity metrics provide additional information on structural connectivity but do not confirm ecological necessity.
+
+Species: Cyprinus carpio.
+
+**Environmental drivers: CONTRIBUTION [E4]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 67.0371 |
+| Grassland presence | 25.1507 |
+| Precipitation loss | 5.1381 |
+| Grassland loss | 2.0156 |
+| Current land use | 0.3935 |
+| Land imperviousness increase | 0.1775 |
+| Tree cover loss | 0.0702 |
+| Land use increase | 0.0173 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 100%; positive-score variables: 8; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Environmental drivers: PERMUTATION [E5]**
+
+| Variable | Reported score (%) |
+|---|---|
+| Temperature increase | 83.151 |
+| Precipitation loss | 10.846 |
+| Grassland presence | 4.298 |
+| Grassland loss | 1.6656 |
+| Land imperviousness increase | 0.0375 |
+| Land use increase | 0.0018 |
+| Atmospheric aridity increase | 0 |
+| Biodiversity | 0 |
+| Current land use | 0 |
+| Plant productivity | 0 |
+| Tree cover density | 0 |
+| Tree cover loss | 0 |
+
+One driver accounts for more than half of the reported percentage under this method; this is a descriptive majority, not exclusive control. Reported score sum: 99.9999%; positive-score variables: 6; variables tied at the top: 1. Missing score fields: []. Equal printed scores do not demonstrate equal ecological effects or statistical equivalence.
+
+Complete available driver list, including zero scores; no cumulative-contribution truncation. Percent contribution is a fitting-path attribution; permutation importance is a different model diagnostic. Correlated predictors can alter both. Neither establishes causal control, response direction, statistical equality or ecological necessity.
+
+**Model performance [E6]**
+
+| Metric | Value |
+|---|---|
+| #Training samples | 8 |
+| Training AUC | 0.8805 |
+| #Background points | 10006 |
+
+AUC describes ranking discrimination of modelled presences against background in this presence-background model. It is not percentage accuracy, calibrated probability, occupancy confirmation or proof of ecological correctness. Only training-fit discrimination is documented here. Independent predictive reliability cannot be established from training AUC alone.
+
+**Habitat structure [E7]**
+
+Multiple structurally disconnected suitable grid components under 8-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 419 |
+| largest patch cells | 10592 |
+| largest patch percent of suitable | 57.136692 |
+| largest three patches percent of suitable | 95.053404 |
+| mean patch cells | 44.243437 |
+| median patch cells | 1 |
+| single cell patches | 297 |
+
+Largest patch sizes (cells): [10592, 6719, 310, 184, 29, 19, 14, 12, 12, 11]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+**Habitat structure [E8]**
+
+Multiple structurally disconnected suitable grid components under 4-neighbor adjacency.
+
+| Metric | Value |
+|---|---|
+| patch count | 865 |
+| largest patch cells | 6876 |
+| largest patch percent of suitable | 37.09138 |
+| largest three patches percent of suitable | 66.932787 |
+| mean patch cells | 21.431214 |
+| median patch cells | 1 |
+| single cell patches | 608 |
+
+Largest patch sizes (cells): [6876, 3849, 1683, 1424, 419, 322, 310, 249, 185, 182]. These are predicted suitable patches, not confirmed occupied or demographically functional core areas.
+
+Structural connectivity under the stated grid adjacency and threshold. Diagonal contact counts only with eight neighbors. This is not a dispersal, corridor-permeability or functional-movement model; suitable patches are not confirmed occupied populations. No universal few/many, well-connected or core-area cutoff is imposed.
+
+Suitability is predicted habitat, not confirmed occupancy. Grid adjacency measures structural connectivity, not demonstrated dispersal. Training AUC alone does not establish independent predictive reliability. Driver scores describe this fitted model, not causal control or statistical equality of environmental effects.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv"

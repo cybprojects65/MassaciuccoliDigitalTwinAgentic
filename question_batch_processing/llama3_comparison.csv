@@ -1,0 +1,675 @@
+﻿questions,answers
+Compare a scenario with lower biodiversity against a scenario with increased temperature in terms of ecosystem risk.,"**Verified comparison [K10]**
+
+A: Compare a scenario with lower biodiversity
+
+B: a scenario with increased temperature in terms of ecosystem risk.
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 0.050626 | 11.526467 |
+| Change from reference (percentage points) | -6.781823 | 4.694018 |
+| Relative high-risk count change (%) | -99.25904 | 68.701838 |
+
+A minus B: -5667 high-risk cells; -11.475841 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=25, Low Risk=49357, Medium Risk=0}. B class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Biodiversity -50% relative change; input means 141.031044 → 70.515522. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 3643. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Temperature increase +50% relative change; input means 1.501998 → 2.252996. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's species richness and ecosystem services. A significant species-composition change by 2050 would negatively impact the entire ecosystem, with ecological and economic consequences. The basin's biodiversity will significantly change, with climate change favouring habitat suitability for some insects and altering the distribution of aquatic and terrestrial species. This will lead to a negative impact on ecosystem services, necessitating urgent actions to mitigate the effects of increasing temperature and aridity trends. Water-refuelling strategies are essential to address these changes."
+Compare increased temperature and reduced tree cover in terms of ecosystem risk,"The controller appends the exact computed comparison table and assumptions to the paired scenarios. 
+For this specific scenario, we are comparing increased temperature and reduced tree cover in terms o
+f ecosystem risk.
+
+According to the provided output from the Weka RandomForest surrogate model [K10], the predicted hig
+h-risk cell share for each alternative is as follows:
+
+| Alternative | Predicted High-Risk Cell Share |
+| --- | --- |
+| Increased Temperature (A) | 11.52646713377344% |
+| Reduced Tree Cover (B) | 4.4631647158883805% |
+
+The shared baseline is represented by the reference predicted class counts: {High Risk: 3374, Low Ri
+sk: 45241, Medium Risk: 767}. The scenario predicted class counts are: {High Risk: 5692, Low Risk: 4
+3690, Medium Risk: 0}.
+
+The model assumes a 50% relative change in temperature and tree cover, as specified in the default a
+ssumptions. The comparison metric used is the same fitted model, complete dataset, and observed-inpu
+t reference in both alternatives.
+
+It's essential to note that this analysis does not imply direct or exclusive causation between incre
+ased temperature and reduced tree cover, nor does it establish validated mitigation efficacy. The re
+sults only provide descriptive associations between these factors and ecosystem risk.
+
+In conclusion, the comparison suggests that increased temperature has a higher predicted high-risk c
+ell share than reduced tree cover, indicating a potential increase in ecosystem risk due to rising t
+emperatures. However, further research and validation are necessary to confirm these findings and un
+derstand the underlying relationships between these factors and ecosystem health.
+
+**Verified comparison [K10]**
+
+A: Compare increased temperature
+
+B: reduced tree cover in terms of ecosystem risk
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 4.463165 |
+| Change from reference (percentage points) | 4.694018 | -2.369284 |
+| Relative high-risk count change (%) | 68.701838 | -34.676941 |
+
+A minus B: 3488 high-risk cells; 7.063302 percentage points. Undefined relative changes indicate a z
+ero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=2204, Low Risk=46379, Medium Risk
+=799}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Temperature increase +50% relative change; input means 1.501998 → 2.25
+2996. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and 
+scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute
+ Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably ext
+rapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Tree cover density -50% relative change; input means 20.909056 → 10.45
+4528. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 i
+n the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 1
+4087. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapo
+late. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the vulnerability of species in the Massaciuccoli basin, and co
+nsequently to the ecosystem services relying upon them. A significant species-composition change as 
+early as 2050 would negatively impact the entire ecosystem, with ecological and economic consequence
+s. Policy-making authorities must take immediate action to mitigate these risks."
+Compare ecosystem risk when temperature increases by 2°C versus when precipitation decreases by 10%.,"**Verified comparison [K9]**
+
+A: Compare ecosystem risk when temperature increases by 2°C
+
+B: when precipitation decreases by 10%.
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 6.830424 |
+| Change from reference (percentage points) | 4.694018 | -0.002025 |
+| Relative high-risk count change (%) | 68.701838 | -0.029638 |
+
+A minus B: 2319 high-risk cells; 4.696043 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=3373, Low Risk=45242, Medium Risk=767}.
+
+**Applied changes in A**
+
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Precipitation loss -10% relative change; input means 1.020327 → 1.12236. Precipitation decreases are represented by increases in the stored loss indicator. Percent scenarios change the indicator, not calibrated physical rainfall. Changed cells: 46156. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 4381. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's species and ecosystem services, with significant changes expected by 2050. A 28.5-33% increase in high-temperature cells is projected by 2050, and by 2100, the entire basin will be saturated with high temperatures, reaching altitudes of 300-400m. This will have catastrophic ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks, as proposed by previous studies on eutrophication and drought monitoring."
+Which scenario produces higher ecosystem risk: biodiversity −30% or tree cover −30%?,"**Verified comparison [K11]**
+
+A: Which scenario produces higher ecosystem risk: biodiversity -30%
+
+B: tree cover -30%?
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 0.062776 | 6.040663 |
+| Change from reference (percentage points) | -6.769673 | -0.791786 |
+| Relative high-risk count change (%) | -99.081209 | -11.588619 |
+
+A minus B: -2952 high-risk cells; -5.977887 percentage points. Undefined relative changes indicate a
+ zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=31, Low Risk=49351, Medium Risk=0}. B class counts: {High Risk=2983, Low Risk=45610, Medium Risk=7
+89}.
+
+**Applied changes in A**
+
+Specified: Biodiversity -30% relative change; input means 141.031044 → 98.721731. Potential species-
+richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assign
+ing 70 species. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 265. Values are retained; random forests do not reliably extra
+polate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Tree cover density -30% relative change; input means 20.909056 → 14.636339. Percentage-va
+lued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypotheti
+cal datasets. Relative increases leave zero-cover cells at zero. Changed cells: 14087. Physically cl
+ipped cells: 0.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapo
+late. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli basin's species and ecosystem services, with 
+significant changes expected as early as 2050. The basin's biodiversity will likely decline, with bi
+rds being the most impacted group, and ecosystem services will be negatively affected. Climate chang
+e will alter species distribution, favoring insects but also threatening aquatic and terrestrial spe
+cies. Urgent actions are needed to mitigate the effects of increasing temperature and aridity trends
+, such as water-refuelling strategies. The basin's biodiversity will significantly change, with far-
+reaching ecological and economic consequences."
+Which contributes more to ecosystem risk: biodiversity or tree cover?,"The observed class comparison between biodiversity and tree cover reveals that both contribute to ec
+osystem risk, but with differing magnitudes. According to K4 [K4], the high-risk cell share for biod
+iversity is 151.20272673384707, while for tree cover it is 43.10403082394784. The contrast formula u
+sed to calculate these values indicates that biodiversity has a higher risk in high-risk cells (dire
+ction: higher_in_high_risk) compared to low-risk cells, whereas tree cover has a lower risk in high-
+risk cells (direction: lower_in_high_risk). These results suggest that biodiversity may be more sign
+ificant contributor to ecosystem risk than tree cover, but further analysis is required to confirm t
+his finding.
+
+Note: The original text does not provide a direct comparison between the two variables, but rather p
+resents their individual risk profiles. To answer the question ""Which contributes more to ecosystem 
+risk: biodiversity or tree cover?"", one would need to perform a comparative analysis of their relati
+ve contributions to ecosystem risk, which is not explicitly provided in the given information.
+
+**Verified comparison [K4]**
+
+A: Which contributes more to ecosystem risk: biodiversity
+
+B: tree cover?
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviatio
+n (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive impo
+rtance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+| B | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values 
+in the low-risk class. Features are ordered by absolute contrast within each alternative; no group c
+ontribution score was computed. Climate stress is represented by temperature, aridity and precipitat
+ion-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those gro
+ups are requested. No numerical intervention or scenario was simulated here. These observations cann
+ot establish which strategy is more effective, which variable contributes more causally, or which pr
+essure changes resilience more. Conservation means preserving ecological assets, not an assumed incr
+ease in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered."
+Which has a stronger effect on ecosystem risk: evapotranspiration increase or precipitation decrease?,"The controller appends the exact computed comparison table and assumptions to the output. For paired
+ scenarios, the shared baseline, each alternative, explicit quantities, and assumed 50% relative cha
+nges are distinguished. The metric used is the predicted high-risk cell share, not the probability o
+f ecological collapse.
+
+In this case, we are asked to compare the effect of evapotranspiration increase versus precipitation
+ decrease on ecosystem risk. According to the provided output from the model [K10], the reference pr
+edicted class counts for both alternatives are similar, with a high-risk share percent of approximat
+ely 6.83%. However, the scenario predicted class counts differ slightly between the two alternatives
+.
+
+The transformation applied to the precipitation change is an increase in the stored loss indicator b
+y 50%, while the transformation for evapotranspiration change is a 50% relative variation in the sta
+ted direction. The physically clipped cells and semantics for both transformations are also specifie
+d.
+
+It is essential to note that no direct or exclusive causation or validated mitigation efficacy is es
+tablished, and conservation does not imply a richness increase. Therefore, any conclusions drawn fro
+m this comparison should be interpreted with caution.
+
+In summary, based on the provided output [K10], we can conclude that the effect of evapotranspiratio
+n increase versus precipitation decrease on ecosystem risk cannot be definitively determined without
+ further analysis.
+
+**Verified comparison [K10]**
+
+A: Which has a stronger effect on ecosystem risk: evapotranspiration increase
+
+B: precipitation decrease?
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 6.696772 | 6.741323 |
+| Change from reference (percentage points) | -0.135677 | -0.091126 |
+| Relative high-risk count change (%) | -1.985774 | -1.333729 |
+
+A minus B: -22 high-risk cells; -0.044551 percentage points. Undefined relative changes indicate a z
+ero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=3307, Low Risk=45303, Medium Risk=772}. B class counts: {High Risk=3329, Low Risk=45286, Medium Ri
+sk=767}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Atmospheric aridity increase +50% relative change; input means 53.4835
+86 → 80.225378. Evapotranspiration changes are represented by relative changes in the stored aridity
+ indicator. This is a declared model-input proxy, not calibrated physical PET. Changed cells: 48640.
+ Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 25737. Values are retained; random forests do not reliably ext
+rapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Precipitation loss -50% relative change; input means 1.020327 → 1.5304
+91. Precipitation decreases are represented by increases in the stored loss indicator. Percent scena
+rios change the indicator, not calibrated physical rainfall. Changed cells: 46156. Physically clippe
+d cells: 0.
+
+Out-of-training-range scenario cells: 5715. Values are retained; random forests do not reliably extr
+apolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered.
+
+**Ecological context**
+
+The water level in the Massaciuccoli basin is at its lowest during the driest and warmest season, re
+sulting in an increase in Electrical Conductivity (EC). The surface water exhibits high chemical het
+erogeneity, with hydrochemical facies changing from Ca-HCO3 to Ca-SO4 and Na-Cl. Groundwater, on the
+ other hand, is relatively homogeneous. Climate change poses severe risks to the basin's ecosystem, 
+with significant species-composition changes expected as early as 2050, leading to ecological and ec
+onomic consequences. The basin's vulnerability to climate change necessitates immediate policy actio
+n to mitigate risks and protect ecosystem services."
+Which scenario is worse: temperature +3°C or precipitation −20%?,"**Verified comparison [K11]**
+
+A: Which scenario is worse: temperature +3°C
+
+B: precipitation -20%?
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 6.830424 |
+| Change from reference (percentage points) | 4.694018 | -0.002025 |
+| Relative high-risk count change (%) | 68.701838 | -0.029638 |
+
+A minus B: 2319 high-risk cells; 4.696043 percentage points. Undefined relative changes indicate a z
+ero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=3373, Low Risk=45242, Medium Risk
+=767}.
+
+**Applied changes in A**
+
+Specified: Temperature increase +3 input units; input means 1.501998 → 4.501998. Degrees change the 
+stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly
+ values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+ Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably ext
+rapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Precipitation loss -20% relative change; input means 1.020327 → 1.224392. Precipitation d
+ecreases are represented by increases in the stored loss indicator. Percent scenarios change the ind
+icator, not calibrated physical rainfall. Changed cells: 46156. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 4381. Values are retained; random forests do not reliably extr
+apolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered."
+Compare a scenario with increased tree cover (70%) and one with reduced biodiversity (−30%),"**Verified comparison [K9]**
+
+A: Compare a scenario with increased tree cover (70%)
+
+B: one with reduced biodiversity (-30%)
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 7.326556 | 0.062776 |
+| Change from reference (percentage points) | 0.494107 | -6.769673 |
+| Relative high-risk count change (%) | 7.231772 | -99.081209 |
+
+A minus B: 3587 high-risk cells; 7.26378 percentage points. Undefined relative changes indicate a zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Risk=3618, Low Risk=45021, Medium Risk=743}. B class counts: {High Risk=31, Low Risk=49351, Medium Risk=0}.
+
+**Applied changes in A**
+
+Specified: Tree cover density +70% relative change; input means 20.909056 → 27.385365. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 in the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 13959. Physically clipped cells: 11642.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Biodiversity -30% relative change; input means 141.031044 → 98.721731. Potential species-richness proxy. From 100% to 70% means each observed cell's value scaled from 1.0 to 0.7; not assigning 70 species. Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 265. Values are retained; random forests do not reliably extrapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset records; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Species richness is projected to decrease by 79.1% for all species, 99.9% for birds, and 82.07% for the combined species from 2016 to 2100 under RCP8.5. In contrast, insect species richness is projected to increase by 33.2% and 39.1% from 1950 to 2016 and 1999 to 2016, respectively. Bird species richness is expected to decrease by 98.3% in 2050 and 99.9% in 2100 under RCP4.5 and RCP8.5, respectively. The similarity and agreement between species distributions in 2016 and future scenarios are low, indicating habitat loss and distribution change. Insect species richness shows a full similarity between 1950 and 1999 scenarios but low similarity with the 2016 scenario, likely due to species gaining new habitats while losing a few areas."
+Compare a scenario with temperature +2°C and a scenario with temperature +2°C but increased tree cover.,"The controller appends the exact computed comparison table and assumptions to provide a risk assessm
+ent of paired scenarios. The metric used is the predicted high-risk cell share, which is distinct fr
+om the probability of ecological collapse.
+
+In this case, two scenarios are compared: one with temperature +2°C and another with temperature +2°
+C but increased tree cover. The observed class comparison report provides descriptive associations b
+etween the scenarios, without computing numerical intervention, group causal score, or measured resi
+lience change.
+
+The dataset rows indicate that 49382 cells were considered in the analysis. The reference predicted 
+class counts for High Risk, Low Risk, and Medium Risk are 3374, 45241, and 767, respectively. The sc
+enario predicted class counts for High Risk, Low Risk, and Medium Risk are 5692, 43690, and 0, respe
+ctively.
+
+The high-risk share percentage points for both scenarios are 11.52646713377344 and 11.95577335871370
+1, respectively. The relative high-risk count change percentage is 68.70183758150563 for the first s
+cenario and 74.98518079430943 for the second scenario.
+
+It is essential to note that conservation does not imply a richness increase, and reducing biodivers
+ity, trees, or grassland to reduce a risk label is not recommended. No direct or exclusive causation
+ or validated mitigation efficacy is established in this analysis.
+
+[K12]
+
+**Verified comparison [K12]**
+
+A: Compare a scenario with temperature +2°C
+
+B: a scenario with temperature +2°C but increased tree cover.
+
+Alternative B has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 11.526467 | 11.955773 |
+| Change from reference (percentage points) | 4.694018 | 5.123324 |
+| Relative high-risk count change (%) | 68.701838 | 74.985181 |
+
+A minus B: -212 high-risk cells; -0.429306 percentage points. Undefined relative changes indicate a 
+zero high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=5692, Low Risk=43690, Medium Risk=0}. B class counts: {High Risk=5904, Low Risk=43478, Medium Risk
+=0}.
+
+**Applied changes in A**
+
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the 
+stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly
+ values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+ Changed cells: 49382. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably ext
+rapolate. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Specified: Temperature increase +2 input units; input means 1.501998 → 3.501998. Degrees change the 
+stored temperature-change/anomaly variable; from 0 to 3 sets reference and scenario to those anomaly
+ values. Relative percentages apply to that stored anomaly, not to absolute Celsius air temperature.
+ Changed cells: 49382. Physically clipped cells: 0.
+
+Assumed (amount unspecified): Tree cover density +50% relative change; input means 20.909056 → 26.75
+1549. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 i
+n the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 1
+3959. Physically clipped cells: 10051.
+
+Out-of-training-range scenario cells: 49382. Values are retained; random forests do not reliably ext
+rapolate. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered.
+
+**Ecological context**
+
+Temperature trends will continue to increase annually, with mountain areas experiencing lower temper
+atures and high-temperature cells saturating the basin by 2100. High-temperature cells will reach al
+titudes of 300-400m under RCP4.5 and RCP8.5 scenarios. By 2050, the high-temperature extent will inc
+rease by 28.5% and 33% in the two RCP scenarios, and by 33.3% in all 2100 scenarios. Only a few cell
+s will remain unaffected by high temperatures by 2050."
+Compare climate stress and biodiversity decline as drivers of ecosystem risk.,"**Verified comparison [K4]**
+
+A: Compare climate stress
+
+B: biodiversity decline as drivers of ecosystem risk.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Temperature increase | 0.640259 | 1.503286 | 1.501933 |
+| A | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| A | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered.
+
+**Ecological context**
+
+Climate change poses severe risks to the Massaciuccoli Lake basin's biodiversity, with significant species-composition changes expected as early as 2050. This will negatively impact the entire ecosystem, leading to ecological and economic consequences. Policy-making authorities must take immediate action to mitigate these risks. Climate change will alter the distribution of aquatic and terrestrial species, favoring habitat suitability for some insects, but posing severe risks to birds' biodiversity. The basin's biodiversity will significantly change, likely having a negative impact on ecosystem services. Urgent actions are needed to address the increasing temperature and aridity trends, such as water-refuelling strategies."
+Compare tree-cover restoration and biodiversity conservation as risk mitigation strategies.,"**Verified comparison [K4]**
+
+A: Compare tree cover restoration
+
+B: biodiversity conservation as risk mitigation strategies.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Tree cover density | 0.687071 | 43.104031 | 19.582525 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."
+Which intervention would be more effective: increasing tree cover or reducing land-use change?,"**Verified comparison [K11]**
+
+A: Which intervention would be more effective: increasing tree cover
+
+B: reducing land use change?
+
+Alternative A has the higher predicted high-risk cell share under the specified assumptions.
+
+| Metric | A | B |
+|---|---|---|
+| Reference high-risk share (%) | 6.832449 | 6.832449 |
+| Scenario high-risk share (%) | 7.294156 | 6.824349 |
+| Change from reference (percentage points) | 0.461707 | -0.0081 |
+| Relative high-risk count change (%) | 6.757558 | -0.118554 |
+
+A minus B: 232 high-risk cells; 0.469807 percentage points. Undefined relative changes indicate a ze
+ro high-risk reference count.
+
+Reference class counts: {High Risk=3374, Low Risk=45241, Medium Risk=767}. A class counts: {High Ris
+k=3602, Low Risk=45028, Medium Risk=752}. B class counts: {High Risk=3370, Low Risk=45245, Medium Ri
+sk=767}.
+
+**Applied changes in A**
+
+Assumed (amount unspecified): Tree cover density +50% relative change; input means 20.909056 → 26.75
+1549. Percentage-valued tree density: BY 70% multiplies by 1.70; FROM 30% TO 70% assigns 30 and 70 i
+n the two hypothetical datasets. Relative increases leave zero-cover cells at zero. Changed cells: 1
+3959. Physically clipped cells: 10051.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapo
+late. Other predictors, including historical loss indicators, are held fixed.
+
+**Applied changes in B**
+
+Assumed (amount unspecified): Land use increase -50% relative change; input means 0.001033 → 0.00047
+6. Categorical land-use-change code: a reduction avoids change in a seed-42 random subset of nonzero
+ coded cells, setting those cells to unchanged (zero). Retained category codes are never fractionall
+y rescaled; this is a stylized prevalence intervention, not an area-weighted land-use forecast. Chan
+ged cells: 31. Physically clipped cells: 0.
+
+Out-of-training-range scenario cells: 0. Values are retained; random forests do not reliably extrapo
+late. Other predictors, including historical loss indicators, are held fixed.
+
+Both alternatives use the same fitted model and the complete observed-input baseline. Held-out label
+-reproduction accuracy: 0.994329; macro F1: 0.980784. The final model is refit on all dataset record
+s; the random hold-out test is not spatial or intervention validation.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity est
+imates, not causal effects or validated intervention benefits. Health, stability and resilience are 
+broader than the available risk labels. A lower predicted high-risk share does not imply that losing
+ biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxie
+s, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and interventio
+n effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv
+; 49382 dataset records considered."
+Compare hydrological stress and biodiversity stress in terms of ecosystem resilience.,"**Verified comparison [K4]**
+
+A: Compare hydrological stress
+
+B: biodiversity stress in terms of ecosystem resilience.
+
+Method: observed signed high-minus-low class-mean difference divided by population standard deviation (CONTRAST). These are unitless class-separation scores, not percentages of risk or predictive importance.
+
+| Alternative | Variable | Signed contrast | High-risk mean | Low-risk mean |
+|---|---|---|---|---|
+| A | Atmospheric aridity increase | -0.498019 | 39.582135 | 54.049953 |
+| A | Precipitation loss | -0.325971 | 0.803842 | 1.028235 |
+| B | Biodiversity | 0.61628 | 151.202727 | 140.015915 |
+
+Positive contrasts mean higher values in the high-risk class; negative contrasts mean higher values in the low-risk class. Features are ordered by absolute contrast within each alternative; no group contribution score was computed. Climate stress is represented by temperature, aridity and precipitation-loss indicators; hydrological stress by aridity and precipitation-loss indicators when those groups are requested. No numerical intervention or scenario was simulated here. These observations cannot establish which strategy is more effective, which variable contributes more causally, or which pressure changes resilience more. Conservation means preserving ecological assets, not an assumed increase in species richness.
+
+These comparisons describe existing risk-label patterns or conditional random-forest sensitivity estimates, not causal effects or validated intervention benefits. Health, stability and resilience are broader than the available risk labels. A lower predicted high-risk share does not imply that losing biodiversity, trees or grassland is ecologically beneficial. Climate indicator scenarios are proxies, not calibrated physical rainfall or PET forecasts. Spatial/temporal extrapolation and intervention effects have not been independently validated.
+
+Source: Massaciuccoli Lake Basin data and results for ecosystem risk assessment_VAE_only_numeric.csv; 49382 dataset records considered."

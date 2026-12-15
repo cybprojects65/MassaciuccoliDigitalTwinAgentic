@@ -132,7 +132,7 @@ public class DigitalTwin {
 		
 		//FAULTY QUERIES:
 		
-		String query = "Assess ecosystem risk under a scenario with increased temperature, reduced precipitation and lower biodiversity.";
+		String query = "Is suitable habitat for Alcedo atthis fragmented or well connected?";
 		//String query = "Which environmental variables are explicitly included in the dataset?";
 		
 		DigitalTwin dt = new DigitalTwin();

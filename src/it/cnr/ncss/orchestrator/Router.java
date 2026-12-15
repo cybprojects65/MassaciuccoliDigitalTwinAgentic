@@ -82,6 +82,7 @@ public class Router {
             Return only a JSON object with the single field task. No reasons, arrays or extra fields.
             """;
 
+
     @FunctionalInterface
     interface RouteSelector { String select(String prompt) throws Exception; }
     @FunctionalInterface
